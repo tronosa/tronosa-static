@@ -1,3 +1,6 @@
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
+
 import { describe, expect, it } from "vitest";
 
 import {
@@ -5,84 +8,91 @@ import {
   footerLegalPages,
 } from "@/components/navigation/Footer/footer.config";
 
-describe("footer navigation configuration", () => {
-  it("preserves the expected group order", () => {
-    expect(footerGroups.map((group) => group.id)).toEqual([
-      "company",
-      "products",
-      "partners",
-      "information",
-    ]);
-  });
+import { locales } from "@/i18n/config";
 
-  it("uses unique navigation group identifiers", () => {
+import { loadContentRegistry } from "@/lib/content/content-loader";
+
+type FooterMessages = {
+  groups: Record<string, string>;
+  links: Record<string, string>;
+};
+
+const pages = footerGroups.flatMap((group) => [...group.pages]);
+
+function readFooterMessages(locale: (typeof locales)[number]): FooterMessages {
+  const path = resolve(process.cwd(), "src/dictionaries", `${locale}.json`);
+
+  const dictionary = JSON.parse(readFileSync(path, "utf8")) as {
+    Footer: FooterMessages;
+  };
+
+  return dictionary.Footer;
+}
+
+describe("Footer navigation configuration", () => {
+  it("uses unique group identifiers", () => {
     const ids = footerGroups.map((group) => group.id);
 
     expect(new Set(ids).size).toBe(ids.length);
   });
 
-  it("uses unique page identifiers", () => {
-    const ids = footerGroups.flatMap((group) =>
-      group.pages.map((page) => page.id),
-    );
+  it("does not configure empty groups", () => {
+    for (const group of footerGroups) {
+      expect(group.pages.length).toBeGreaterThan(0);
+    }
+  });
+
+  it("uses unique destination identifiers", () => {
+    const ids = [...pages, ...footerLegalPages].map((page) => page.id);
 
     expect(new Set(ids).size).toBe(ids.length);
   });
 
-  it("includes home as the first company link", () => {
-    expect(footerGroups[0].pages[0].id).toBe("home");
-  });
-
-  it("includes the journal in the company group", () => {
-    const ids = footerGroups[0].pages.map((page) => page.id);
-
-    expect(ids).toContain("blog");
-  });
-
-  it("includes only the main products page", () => {
-    expect(footerGroups[1].pages).toEqual([
-      {
-        id: "products",
-        translationKey: "allProducts",
-      },
-    ]);
-  });
-
-  it("includes the main partnership page first", () => {
-    expect(footerGroups[2].pages[0].id).toBe("partners");
-  });
-
-  it("includes all configured partnership pages", () => {
-    expect(footerGroups[2].pages.map((page) => page.id)).toEqual([
-      "partners",
-      "horeca",
-      "private-label",
-      "corporate-water",
-      "distribution",
-    ]);
-  });
-
-  it("includes store locator and contact information", () => {
-    expect(footerGroups[3].pages.map((page) => page.id)).toEqual([
-      "store-locator",
-      "contact",
-    ]);
-  });
-
-  it("keeps legal pages separate from primary navigation", () => {
-    const navigationIds = new Set<string>(
-      footerGroups.flatMap((group) => group.pages.map((page) => page.id)),
+  it("references existing content destinations", () => {
+    const pageIds = new Set(
+      loadContentRegistry()
+        .filter((entry) => entry.kind === "page")
+        .map((entry) => entry.data.id),
     );
 
-    for (const page of footerLegalPages) {
-      expect(navigationIds.has(page.id)).toBe(false);
+    for (const page of pages) {
+      expect(
+        pageIds.has(page.id),
+        `Unknown footer destination: ${page.id}`,
+      ).toBe(true);
     }
   });
 
-  it("includes the configured legal pages", () => {
-    expect(footerLegalPages.map((page) => page.id)).toEqual([
-      "privacy-policy",
-      "cookie-policy",
-    ]);
+  it.each(locales)("provides valid group translations in %s", (locale) => {
+    const messages = readFooterMessages(locale);
+
+    for (const group of footerGroups) {
+      const label = messages.groups[group.translationKey];
+
+      expect(
+        typeof label,
+        `Missing Footer.groups.${group.translationKey} in ${locale}`,
+      ).toBe("string");
+
+      expect(label?.trim()).toBeTruthy();
+    }
   });
+
+  it.each(locales)(
+    "provides valid destination translations in %s",
+    (locale) => {
+      const messages = readFooterMessages(locale);
+
+      for (const page of [...pages, ...footerLegalPages]) {
+        const label = messages.links[page.translationKey];
+
+        expect(
+          typeof label,
+          `Missing Footer.links.${page.translationKey} in ${locale}`,
+        ).toBe("string");
+
+        expect(label?.trim()).toBeTruthy();
+      }
+    },
+  );
 });

@@ -6,11 +6,16 @@ import type { Locale } from "@/i18n/config";
 
 import type { ContentEntry, PageEntry } from "@/lib/content/registry";
 
-const { getPublishedContentMock } = vi.hoisted(() => ({
+const { getPublishedContentMock, getTranslationsMock } = vi.hoisted(() => ({
   getPublishedContentMock: vi.fn<() => ContentEntry[]>(),
+  getTranslationsMock: vi.fn(),
 }));
 
 vi.mock("server-only", () => ({}));
+
+vi.mock("next-intl/server", () => ({
+  getTranslations: getTranslationsMock,
+}));
 
 vi.mock("@/lib/content/registry", () => ({
   getPublishedContent: getPublishedContentMock,
@@ -19,12 +24,48 @@ vi.mock("@/lib/content/registry", () => ({
 vi.mock("@/components/navigation/navigation.config", () => ({
   navigationItems: [
     {
+      kind: "group",
+      id: "company",
+      translationKey: "company",
+      children: [
+        {
+          id: "test-parent",
+          translationKey: "parent",
+          descriptionKey: "parent",
+          icon: "droplets",
+        },
+        {
+          id: "test-child",
+          translationKey: "child",
+          placement: "featured",
+        },
+        {
+          id: "missing-page",
+          translationKey: "missing",
+        },
+      ],
+    },
+    {
+      kind: "link",
       id: "home",
       translationKey: "home",
     },
     {
-      id: "test-parent",
-      translationKey: "parent",
+      kind: "link",
+      id: "store-locator",
+      translationKey: "storeLocator",
+      emphasis: "primary",
+    },
+    {
+      kind: "group",
+      id: "empty-group",
+      translationKey: "empty",
+      children: [
+        {
+          id: "unavailable-page",
+          translationKey: "unavailable",
+        },
+      ],
     },
   ],
 }));
@@ -52,107 +93,236 @@ function createPage(locale: Locale, id: string, slug: string): PageEntry {
 
 describe("getNavigationItems", () => {
   beforeEach(() => {
-    getPublishedContentMock.mockReset();
+    vi.resetAllMocks();
+
     getPublishedContentMock.mockReturnValue([]);
+
+    getTranslationsMock.mockImplementation(
+      async ({ locale }: { locale: Locale }) =>
+        (key: string) =>
+          `${locale}:${key}`,
+    );
   });
 
-  it("returns no navigation items when content is unavailable", () => {
-    expect(getNavigationItems("en")).toEqual([]);
-  });
-
-  it("preserves the explicitly configured navigation order", () => {
+  it("resolves navigation entries in configuration order", async () => {
     getPublishedContentMock.mockReturnValue([
-      createPage("en", "test-parent", "parent"),
+      createPage("en", "store-locator", "where-to-buy"),
+      createPage("en", "test-child", "test-parent/child"),
       createPage("en", "home", ""),
+      createPage("en", "test-parent", "test-parent"),
     ]);
 
-    expect(getNavigationItems("en").map(({ id }) => id)).toEqual([
+    const items = await getNavigationItems("en");
+
+    expect(items.map(({ id }) => id)).toEqual([
+      "company",
       "home",
-      "test-parent",
+      "store-locator",
     ]);
   });
 
-  it("does not add nested pages as independent navigation items", () => {
+  it("resolves group children in configuration order", async () => {
     getPublishedContentMock.mockReturnValue([
-      createPage("en", "test-parent", "parent"),
-      createPage("en", "test-child", "parent/child"),
+      createPage("en", "test-child", "test-parent/child"),
+      createPage("en", "test-parent", "test-parent"),
     ]);
 
-    expect(getNavigationItems("en")).toEqual([
+    const items = await getNavigationItems("en");
+
+    expect(items).toHaveLength(1);
+
+    const group = items[0];
+
+    expect(group?.kind).toBe("group");
+
+    if (group?.kind !== "group") {
+      throw new Error("Expected navigation group.");
+    }
+
+    expect(group.children.map(({ id }) => id)).toEqual([
+      "test-parent",
+      "test-child",
+    ]);
+  });
+
+  it("resolves localized labels and descriptions", async () => {
+    getPublishedContentMock.mockReturnValue([
+      createPage("en", "test-parent", "test-parent"),
+    ]);
+
+    expect(await getNavigationItems("en")).toEqual([
       {
-        id: "test-parent",
-        translationKey: "parent",
-        href: "/parent",
-        relatedPaths: ["/parent/child"],
+        kind: "group",
+        id: "company",
+        label: "en:company",
+        children: [
+          {
+            id: "test-parent",
+            href: "/test-parent",
+            relatedPaths: [],
+            label: "en:parent",
+            description: "en:parentDescription",
+            icon: "droplets",
+            placement: "default",
+          },
+        ],
       },
     ]);
-  });
 
-  it("includes descendants at multiple nesting levels", () => {
-    getPublishedContentMock.mockReturnValue([
-      createPage("en", "test-parent", "parent"),
-      createPage("en", "test-child", "parent/child"),
-      createPage("en", "test-nested", "parent/child/nested"),
-    ]);
-
-    expect(getNavigationItems("en")[0]?.relatedPaths).toEqual([
-      "/parent/child",
-      "/parent/child/nested",
-    ]);
-  });
-
-  it("does not match unrelated paths with a similar prefix", () => {
-    getPublishedContentMock.mockReturnValue([
-      createPage("en", "test-parent", "parent"),
-      createPage("en", "another-page", "parent-extra/child"),
-    ]);
-
-    expect(getNavigationItems("en")[0]?.relatedPaths).toEqual([]);
-  });
-
-  it("does not associate all website paths with the homepage", () => {
-    getPublishedContentMock.mockReturnValue([
-      createPage("en", "home", ""),
-      createPage("en", "test-parent", "parent"),
-      createPage("en", "test-child", "parent/child"),
-    ]);
-
-    expect(getNavigationItems("en")[0]).toEqual({
-      id: "home",
-      translationKey: "home",
-      href: "/",
-      relatedPaths: [],
+    expect(getTranslationsMock).toHaveBeenCalledWith({
+      locale: "en",
+      namespace: "Navigation",
     });
   });
 
-  it("includes only content belonging to the requested locale", () => {
+  it.each(["sr-Cyrl", "sr-Latn", "en"] as const)(
+    "resolves navigation for locale %s",
+    async (locale) => {
+      getPublishedContentMock.mockReturnValue([
+        createPage(locale, "test-parent", "localized-parent"),
+      ]);
+
+      const items = await getNavigationItems(locale);
+
+      expect(items[0]).toMatchObject({
+        kind: "group",
+        label: `${locale}:company`,
+        children: [
+          {
+            href: "/localized-parent",
+            label: `${locale}:parent`,
+          },
+        ],
+      });
+    },
+  );
+
+  it("excludes destinations from other locales", async () => {
     getPublishedContentMock.mockReturnValue([
-      createPage("en", "test-parent", "parent"),
-      createPage("en", "test-child", "parent/child"),
-      createPage("sr-Latn", "test-parent", "drugi-roditelj"),
-      createPage("sr-Latn", "test-child", "drugi-roditelj/dete"),
+      createPage("sr-Latn", "test-parent", "test-parent"),
+      createPage("sr-Cyrl", "store-locator", "gde-kupiti"),
     ]);
 
-    expect(getNavigationItems("en")).toEqual([
+    expect(await getNavigationItems("en")).toEqual([]);
+  });
+
+  it("excludes missing navigation destinations", async () => {
+    getPublishedContentMock.mockReturnValue([
+      createPage("en", "test-parent", "test-parent"),
+    ]);
+
+    const items = await getNavigationItems("en");
+
+    expect(items).toHaveLength(1);
+
+    expect(items[0]).toMatchObject({
+      children: [
+        {
+          id: "test-parent",
+        },
+      ],
+    });
+
+    const group = items[0];
+
+    if (group?.kind !== "group") {
+      throw new Error("Expected navigation group.");
+    }
+
+    expect(group.children).toHaveLength(1);
+  });
+
+  it("removes groups without available destinations", async () => {
+    getPublishedContentMock.mockReturnValue([
+      createPage("en", "store-locator", "where-to-buy"),
+    ]);
+
+    expect(await getNavigationItems("en")).toEqual([
       {
-        id: "test-parent",
-        translationKey: "parent",
-        href: "/parent",
-        relatedPaths: ["/parent/child"],
+        kind: "link",
+        id: "store-locator",
+        href: "/where-to-buy",
+        label: "en:storeLocator",
+        relatedPaths: [],
+        placement: "default",
+        emphasis: "primary",
       },
     ]);
   });
 
-  it("omits configured items without corresponding published content", () => {
-    getPublishedContentMock.mockReturnValue([createPage("en", "home", "")]);
+  it("preserves configured link placement", async () => {
+    getPublishedContentMock.mockReturnValue([
+      createPage("en", "test-child", "test-parent/child"),
+    ]);
 
-    expect(getNavigationItems("en")).toEqual([
+    const items = await getNavigationItems("en");
+
+    expect(items[0]).toMatchObject({
+      children: [
+        {
+          id: "test-child",
+          placement: "featured",
+        },
+      ],
+    });
+  });
+
+  it("collects descendant paths for parent destinations", async () => {
+    getPublishedContentMock.mockReturnValue([
+      createPage("en", "test-parent", "test-parent"),
+      createPage("en", "test-child", "test-parent/child"),
+      createPage("en", "nested", "test-parent/child/nested"),
+      createPage("en", "unrelated", "test-parent-other"),
+      createPage("sr-Latn", "foreign", "test-parent/foreign"),
+    ]);
+
+    const items = await getNavigationItems("en");
+
+    expect(items[0]).toMatchObject({
+      children: [
+        {
+          id: "test-parent",
+          relatedPaths: ["/test-parent/child", "/test-parent/child/nested"],
+        },
+        {
+          id: "test-child",
+          relatedPaths: ["/test-parent/child/nested"],
+        },
+      ],
+    });
+  });
+
+  it("does not assign descendant paths to the home destination", async () => {
+    getPublishedContentMock.mockReturnValue([
+      createPage("en", "home", ""),
+      createPage("en", "unrelated", "unrelated"),
+    ]);
+
+    const items = await getNavigationItems("en");
+
+    expect(items).toEqual([
       {
+        kind: "link",
         id: "home",
-        translationKey: "home",
         href: "/",
+        label: "en:home",
         relatedPaths: [],
+        placement: "default",
+        emphasis: "default",
       },
     ]);
+  });
+
+  it("omits optional properties when they are not configured", async () => {
+    getPublishedContentMock.mockReturnValue([createPage("en", "home", "")]);
+
+    const items = await getNavigationItems("en");
+
+    expect(items[0]).not.toHaveProperty("description");
+    expect(items[0]).not.toHaveProperty("icon");
+  });
+
+  it("returns an empty navigation when no destinations are available", async () => {
+    expect(await getNavigationItems("en")).toEqual([]);
   });
 });

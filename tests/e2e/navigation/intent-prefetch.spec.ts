@@ -6,67 +6,46 @@ import {
   type Request,
 } from "@playwright/test";
 
+import { navigationItems } from "@/components/navigation/navigation.config";
+
+import type { NavigationItemConfig } from "@/components/navigation/navigation.types";
+
+import { footerGroups } from "@/components/navigation/Footer/footer.config";
+
+import { locales } from "@/i18n/config";
+
+import { getBuiltContentTestRoutes } from "../../shared/routes";
+
 const PREFETCH_TIMEOUT_MS = 10_000;
+
 const OBSERVATION_WINDOW_MS = 1_500;
 
-const LOCALES = [
-  {
-    locale: "sr-Cyrl",
-    homePath: "/",
-    targetLabel: "Наша прича",
-    targetPath: "/nasa-prica",
-  },
-  {
-    locale: "sr-Latn",
-    homePath: "/sr-Latn",
-    targetLabel: "Naša priča",
-    targetPath: "/sr-Latn/nasa-prica",
-  },
-  {
-    locale: "en",
-    homePath: "/en",
-    targetLabel: "Our Story",
-    targetPath: "/en/our-story",
-  },
-] as const;
+const items: readonly NavigationItemConfig[] = navigationItems;
+
+const routes = getBuiltContentTestRoutes();
+
+function normalize(pathname: string): string {
+  return pathname.replace(/\/+$/, "") || "/";
+}
 
 function isPrefetchRequest(request: Request): boolean {
   const headers = request.headers();
 
   return (
-    headers["rsc"] === "1" &&
+    headers.rsc === "1" &&
     (headers["next-router-prefetch"] === "1" ||
       headers["next-router-segment-prefetch"] !== undefined)
   );
 }
 
 function isRoutePrefetch(request: Request, destination: URL): boolean {
-  const requestUrl = new URL(request.url());
+  const url = new URL(request.url());
 
   return (
     isPrefetchRequest(request) &&
-    requestUrl.origin === destination.origin &&
-    requestUrl.pathname === destination.pathname
+    url.origin === destination.origin &&
+    normalize(url.pathname) === normalize(destination.pathname)
   );
-}
-
-async function getDestination(
-  link: Locator,
-  expectedPath: string,
-): Promise<URL> {
-  await expect(link).toHaveCount(1);
-  await expect(link).toBeVisible();
-  await expect(link).toHaveAttribute("href", expectedPath);
-
-  const href = await link.evaluate(
-    (element: HTMLAnchorElement) => element.href,
-  );
-
-  const destination = new URL(href);
-
-  expect(destination.pathname).toBe(expectedPath);
-
-  return destination;
 }
 
 function observePrefetchRequests(page: Page): Request[] {
@@ -81,186 +60,233 @@ function observePrefetchRequests(page: Page): Request[] {
   return requests;
 }
 
-function getHeaderLink(page: Page, label: string): Locator {
-  return page.getByRole("banner").getByRole("link", {
-    name: label,
-    exact: true,
-  });
+function getLink(container: Locator, pathname: string): Locator {
+  const path = normalize(pathname);
+
+  return container
+    .locator(
+      path === "/" ? 'a[href="/"]' : `a[href="${path}"], a[href="${path}/"]`,
+    )
+    .filter({ visible: true });
 }
 
-function getFooterLink(page: Page, label: string): Locator {
-  return page.locator("footer [data-footer-navigation]").getByRole("link", {
-    name: label,
-    exact: true,
-  });
+async function getDestination(
+  link: Locator,
+  expectedPathname: string,
+): Promise<URL> {
+  await expect(link).toHaveCount(1);
+
+  await expect(link).toBeVisible();
+
+  const href = await link.evaluate(
+    (element: HTMLAnchorElement) => element.href,
+  );
+
+  const destination = new URL(href);
+
+  expect(normalize(destination.pathname)).toBe(normalize(expectedPathname));
+
+  return destination;
 }
 
-async function focusUsingKeyboard(page: Page, locator: Locator): Promise<void> {
-  await expect(locator).toBeVisible();
+async function visit(page: Page, pathname: string) {
+  const response = await page.goto(pathname, {
+    waitUntil: "load",
+  });
 
-  for (let attempt = 0; attempt < 40; attempt += 1) {
-    await page.keyboard.press("Tab");
+  expect(response?.status()).toBe(200);
+}
 
-    const focused = await locator.evaluate(
-      (element) => document.activeElement === element,
+test.describe("Navigation intent prefetch", () => {
+  test.use({
+    viewport: {
+      width: 1440,
+      height: 900,
+    },
+  });
+
+  for (const locale of locales) {
+    const localePages = routes.filter(
+      (route) => route.locale === locale && route.kind === "page",
     );
 
-    if (focused) {
-      return;
+    const home = localePages.find((route) => route.id === "home");
+
+    if (!home) {
+      throw new Error(`Missing homepage for ${locale}`);
     }
+
+    const destinations = items.flatMap((item) => {
+      const links = item.kind === "group" ? item.children : [item];
+
+      return links.flatMap((link) => {
+        const route = localePages.find(
+          (entry) => entry.id === link.id && entry.id !== home.id,
+        );
+
+        if (!route) {
+          return [];
+        }
+
+        return [
+          {
+            pathname: route.pathname,
+            id: route.id,
+            groupId: item.kind === "group" ? item.id : undefined,
+          },
+        ];
+      });
+    });
+
+    const footerIds = new Set<string>(
+      footerGroups.flatMap((group) => group.pages.map((entry) => entry.id)),
+    );
+
+    const footerDestinations = localePages.filter(
+      (route) => route.id !== home.id && footerIds.has(route.id),
+    );
+
+    test.describe(locale, () => {
+      test("does not prefetch during initial load", async ({ page }) => {
+        const requests = observePrefetchRequests(page);
+
+        await visit(page, home.pathname);
+
+        await expect(page.getByRole("banner")).toBeVisible();
+
+        await page.waitForTimeout(OBSERVATION_WINDOW_MS);
+
+        expect(requests.map((request) => request.url())).toEqual([]);
+      });
+
+      test("does not prefetch when scrolling to the footer", async ({
+        page,
+      }) => {
+        const requests = observePrefetchRequests(page);
+
+        await visit(page, home.pathname);
+
+        await page.getByRole("contentinfo").scrollIntoViewIfNeeded();
+
+        await page.waitForTimeout(OBSERVATION_WINDOW_MS);
+
+        expect(requests.map((request) => request.url())).toEqual([]);
+      });
+
+      for (const item of items) {
+        if (item.kind !== "group") {
+          continue;
+        }
+
+        const available = destinations.some(
+          (destination) => destination.groupId === item.id,
+        );
+
+        if (!available) {
+          continue;
+        }
+
+        test(`opening ${item.id} does not prefetch its destinations`, async ({
+          page,
+        }) => {
+          const requests = observePrefetchRequests(page);
+
+          await visit(page, home.pathname);
+
+          const trigger = page.locator(
+            `[data-desktop-navigation] button[data-navigation-group="${item.id}"]`,
+          );
+
+          await trigger.hover();
+
+          await expect(trigger).toHaveAttribute("aria-expanded", "true");
+
+          await page.waitForTimeout(OBSERVATION_WINDOW_MS);
+
+          expect(requests.map((request) => request.url())).toEqual([]);
+        });
+      }
+
+      for (const destination of destinations) {
+        for (const intent of ["hover", "focus"] as const) {
+          test(`prefetches ${destination.id} on ${intent}`, async ({
+            page,
+          }) => {
+            await visit(page, home.pathname);
+
+            const navigation = page.locator("[data-desktop-navigation]");
+
+            if (destination.groupId) {
+              const trigger = navigation.locator(
+                `button[data-navigation-group="${destination.groupId}"]`,
+              );
+
+              await trigger.hover();
+
+              await expect(trigger).toHaveAttribute("aria-expanded", "true");
+            }
+
+            const link = getLink(navigation, destination.pathname);
+
+            const url = await getDestination(link, destination.pathname);
+
+            const [request] = await Promise.all([
+              page.waitForRequest(
+                (candidate) => isRoutePrefetch(candidate, url),
+                {
+                  timeout: PREFETCH_TIMEOUT_MS,
+                },
+              ),
+
+              intent === "hover" ? link.hover() : link.focus(),
+            ]);
+
+            expect(isPrefetchRequest(request)).toBe(true);
+
+            if (intent === "focus") {
+              await expect(link).toBeFocused();
+            }
+
+            await link.click();
+
+            await expect
+              .poll(() => normalize(new URL(page.url()).pathname))
+              .toBe(normalize(destination.pathname));
+          });
+        }
+      }
+
+      for (const destination of footerDestinations) {
+        test(`does not prefetch footer destination ${destination.id}`, async ({
+          page,
+        }) => {
+          const requests = observePrefetchRequests(page);
+
+          await visit(page, home.pathname);
+
+          const footer = page.locator("footer [data-footer-navigation]");
+
+          const link = getLink(footer, destination.pathname);
+
+          await link.scrollIntoViewIfNeeded();
+
+          const url = await getDestination(link, destination.pathname);
+
+          await link.hover();
+
+          await link.focus();
+
+          await expect(link).toBeFocused();
+
+          await page.waitForTimeout(OBSERVATION_WINDOW_MS);
+
+          expect(
+            requests
+              .filter((request) => isRoutePrefetch(request, url))
+              .map((request) => request.url()),
+          ).toEqual([]);
+        });
+      }
+    });
   }
-
-  throw new Error("Navigation link could not be reached using keyboard Tab.");
-}
-
-for (const { locale, homePath, targetLabel, targetPath } of LOCALES) {
-  test.describe(`Intent prefetch - ${locale}`, () => {
-    test.use({
-      viewport: {
-        width: 1440,
-        height: 900,
-      },
-    });
-
-    test("does not prefetch routes on initial page load", async ({ page }) => {
-      const requests = observePrefetchRequests(page);
-
-      await page.goto(homePath, {
-        waitUntil: "load",
-      });
-
-      await expect(page.getByRole("banner")).toBeVisible();
-
-      await page.waitForTimeout(OBSERVATION_WINDOW_MS);
-
-      expect(requests.map((request) => request.url())).toEqual([]);
-    });
-
-    test("does not prefetch routes when scrolling", async ({ page }) => {
-      const requests = observePrefetchRequests(page);
-
-      await page.goto(homePath, {
-        waitUntil: "load",
-      });
-
-      const footer = page.getByRole("contentinfo");
-
-      await footer.scrollIntoViewIfNeeded();
-
-      await expect(footer).toBeVisible();
-
-      await page.waitForTimeout(OBSERVATION_WINDOW_MS);
-
-      expect(requests.map((request) => request.url())).toEqual([]);
-    });
-
-    test("prefetches the destination on navigation link hover", async ({
-      page,
-    }) => {
-      await page.goto(homePath, {
-        waitUntil: "load",
-      });
-
-      const link = getHeaderLink(page, targetLabel);
-
-      const destination = await getDestination(link, targetPath);
-
-      const [request] = await Promise.all([
-        page.waitForRequest(
-          (candidate) => isRoutePrefetch(candidate, destination),
-          {
-            timeout: PREFETCH_TIMEOUT_MS,
-          },
-        ),
-        link.hover(),
-      ]);
-
-      expect(isPrefetchRequest(request)).toBe(true);
-
-      expect(new URL(request.url()).pathname).toBe(targetPath);
-    });
-
-    test("prefetches the destination on keyboard focus", async ({ page }) => {
-      await page.goto(homePath, {
-        waitUntil: "load",
-      });
-
-      const link = getHeaderLink(page, targetLabel);
-
-      const destination = await getDestination(link, targetPath);
-
-      const [request] = await Promise.all([
-        page.waitForRequest(
-          (candidate) => isRoutePrefetch(candidate, destination),
-          {
-            timeout: PREFETCH_TIMEOUT_MS,
-          },
-        ),
-        focusUsingKeyboard(page, link),
-      ]);
-
-      await expect(link).toBeFocused();
-
-      expect(isPrefetchRequest(request)).toBe(true);
-
-      expect(new URL(request.url()).pathname).toBe(targetPath);
-    });
-
-    test("preserves localized navigation after prefetch", async ({ page }) => {
-      await page.goto(homePath, {
-        waitUntil: "load",
-      });
-
-      const link = getHeaderLink(page, targetLabel);
-
-      const destination = await getDestination(link, targetPath);
-
-      await Promise.all([
-        page.waitForRequest(
-          (request) => isRoutePrefetch(request, destination),
-          {
-            timeout: PREFETCH_TIMEOUT_MS,
-          },
-        ),
-        link.hover(),
-      ]);
-
-      await link.click();
-
-      await expect(page).toHaveURL(destination.href);
-
-      await expect(link).toHaveAttribute("aria-current", "page");
-    });
-
-    test("does not prefetch footer links on hover or focus", async ({
-      page,
-    }) => {
-      const requests = observePrefetchRequests(page);
-
-      await page.goto(homePath, {
-        waitUntil: "load",
-      });
-
-      const link = getFooterLink(page, targetLabel);
-
-      await expect(link).toBeVisible();
-
-      await link.scrollIntoViewIfNeeded();
-
-      const destination = await getDestination(link, targetPath);
-
-      await link.hover();
-      await link.focus();
-
-      await expect(link).toBeFocused();
-
-      await page.waitForTimeout(OBSERVATION_WINDOW_MS);
-
-      const destinationRequests = requests.filter((request) =>
-        isRoutePrefetch(request, destination),
-      );
-
-      expect(destinationRequests.map((request) => request.url())).toEqual([]);
-    });
-  });
-}
+});

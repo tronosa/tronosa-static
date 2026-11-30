@@ -5,6 +5,8 @@ import type { MouseEvent } from "react";
 
 import * as Dialog from "@radix-ui/react-dialog";
 
+import { usePathname } from "@/i18n/navigation";
+
 import { cn } from "@/lib/cn";
 
 import {
@@ -14,9 +16,15 @@ import {
 
 import type { MobileNavigationDialogProps } from "./types";
 
-const DESKTOP_MEDIA_QUERY = "(min-width: 1024px)";
+const DESKTOP_MEDIA_QUERY = "(min-width: 1280px)";
 
-export function MobileNavigationDialog({
+export function MobileNavigationDialog(props: MobileNavigationDialogProps) {
+  const pathname = usePathname();
+
+  return <MobileNavigationDialogContent key={pathname} {...props} />;
+}
+
+function MobileNavigationDialogContent({
   children,
   title,
   openLabel,
@@ -27,11 +35,11 @@ export function MobileNavigationDialog({
   useEffect(() => {
     const mediaQuery = window.matchMedia(DESKTOP_MEDIA_QUERY);
 
-    const handleBreakpointChange = () => {
+    function handleBreakpointChange() {
       if (mediaQuery.matches) {
         setOpen(false);
       }
-    };
+    }
 
     mediaQuery.addEventListener("change", handleBreakpointChange);
 
@@ -43,7 +51,14 @@ export function MobileNavigationDialog({
   }, []);
 
   function handleContentClick(event: MouseEvent<HTMLDivElement>) {
-    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
+    if (
+      event.defaultPrevented ||
+      event.button !== 0 ||
+      event.metaKey ||
+      event.ctrlKey ||
+      event.shiftKey ||
+      event.altKey
+    ) {
       return;
     }
 
@@ -55,13 +70,17 @@ export function MobileNavigationDialog({
 
     const link = target.closest("a[href]");
 
-    if (
-      link &&
-      !link.hasAttribute("download") &&
-      link.getAttribute("target") !== "_blank"
-    ) {
-      setOpen(false);
+    if (!link || link.hasAttribute("download")) {
+      return;
     }
+
+    const linkTarget = link.getAttribute("target");
+
+    if (linkTarget && linkTarget !== "_self") {
+      return;
+    }
+
+    setOpen(false);
   }
 
   function handleCloseAutoFocus(event: Event) {
@@ -75,11 +94,13 @@ export function MobileNavigationDialog({
       <Dialog.Trigger asChild>
         <button
           type="button"
-          aria-label={open ? closeLabel : openLabel}
+          aria-label={openLabel}
+          data-mobile-navigation-trigger
           className={mobileNavigationTriggerVariants()}
         >
           <svg
             aria-hidden="true"
+            focusable="false"
             width="24"
             height="24"
             viewBox="0 0 24 24"
@@ -94,12 +115,27 @@ export function MobileNavigationDialog({
       </Dialog.Trigger>
 
       <Dialog.Portal>
+        <Dialog.Overlay
+          className={cn(
+            "fixed inset-0 z-100",
+            "bg-background",
+            "xl:hidden",
+            "motion-reduce:animate-none",
+            "motion-reduce:transition-none",
+          )}
+        />
+
         <Dialog.Content
           aria-modal="true"
           aria-describedby={undefined}
+          data-mobile-navigation-dialog
           onCloseAutoFocus={handleCloseAutoFocus}
           onClickCapture={handleContentClick}
-          className={cn(mobileNavigationPanelVariants())}
+          className={cn(
+            mobileNavigationPanelVariants(),
+            "motion-reduce:animate-none!",
+            "motion-reduce:transition-none!",
+          )}
         >
           <div
             className={cn(
@@ -123,6 +159,7 @@ export function MobileNavigationDialog({
               <button
                 type="button"
                 aria-label={closeLabel}
+                data-mobile-navigation-close
                 className={cn(
                   "inline-flex size-11 shrink-0",
                   "items-center justify-center",
@@ -138,6 +175,7 @@ export function MobileNavigationDialog({
               >
                 <svg
                   aria-hidden="true"
+                  focusable="false"
                   width="22"
                   height="22"
                   viewBox="0 0 24 24"
@@ -157,16 +195,12 @@ export function MobileNavigationDialog({
               "min-h-0 flex-1",
               "overflow-y-auto overscroll-contain",
               "px-5 pb-8 pt-6 sm:px-8",
+              "pb-[max(2rem,env(safe-area-inset-bottom))]",
               "[-webkit-overflow-scrolling:touch]",
             )}
           >
             {children}
           </div>
-
-          {/* <div
-            aria-hidden="true"
-            className="h-4 shrink-0 border-t border-border/40"
-          /> */}
         </Dialog.Content>
       </Dialog.Portal>
     </Dialog.Root>

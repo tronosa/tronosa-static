@@ -20,12 +20,17 @@ export const footerAccordionHeadingVariants = cva(["min-w-0"]);
 export const footerAccordionDesktopHeadingVariants = cva([
   "hidden min-w-0 items-center gap-4",
   "lg:mb-4 lg:flex",
+  "noscript:flex",
+  "noscript:mb-4",
+  "noscript:pt-6",
+  "lg:noscript:pt-0",
 ]);
 
 export const footerAccordionTriggerVariants = cva([
   "min-h-16 gap-4",
   "py-4",
   "lg:hidden",
+  "noscript:hidden",
 ]);
 
 export const footerAccordionNumberVariants = cva([

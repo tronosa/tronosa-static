@@ -11,6 +11,11 @@
   --brand-ivory: #f8f6ef;
   --brand-graphite: #252a28;
 
+  /* Turquoise palette */
+  --brand-turquoise: #007d88;
+  --brand-turquoise-deep: #00636d;
+  --brand-turquoise-light: #e5f3f4;
+
   /* Water palette */
   --brand-water-deep: #214c60;
   --brand-water: #a8cdd4;
@@ -26,8 +31,10 @@
   --surface: #fffdf8;
   --surface-muted: var(--brand-stone);
 
-  --primary: var(--brand-forest);
-  --primary-foreground: var(--brand-ivory);
+  --primary: var(--brand-turquoise);
+  --primary-foreground: #ffffff;
+  --primary-hover: var(--brand-turquoise-deep);
+  --primary-subtle: var(--brand-turquoise-light);
 
   --accent: var(--brand-mineral);
   --accent-foreground: var(--brand-forest);
@@ -35,7 +42,7 @@
   --accent-warm: var(--brand-bronze);
 
   --border: #d8d5c9;
-  --focus-ring: var(--brand-forest);
+  --focus-ring: var(--brand-turquoise-deep);
 
   /* Product colors */
   --product-surface: var(--brand-water-light);
@@ -58,7 +65,7 @@
   --type-display: clamp(2.75rem, 5vw, 4.5rem);
   --type-h1: clamp(2.25rem, 4vw, 3.5rem);
   --type-h2: clamp(1.75rem, 3vw, 2.5rem);
-  --type-h3: clamp(1.375rem, 2vw, 1.75rem);
+  --type-h3: clamp(1.375rem, 2.5vw, 1.75rem);
   --type-h4: clamp(1.125rem, 1.5vw, 1.375rem);
   --type-lead: clamp(1.125rem, 1.5vw, 1.25rem);
 
@@ -91,6 +98,8 @@
 
   --color-primary: var(--primary);
   --color-primary-foreground: var(--primary-foreground);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-subtle: var(--primary-subtle);
 
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
@@ -107,6 +116,10 @@
   --color-brand-bronze: var(--brand-bronze);
   --color-brand-ivory: var(--brand-ivory);
   --color-brand-graphite: var(--brand-graphite);
+
+  --color-brand-turquoise: var(--brand-turquoise);
+  --color-brand-turquoise-deep: var(--brand-turquoise-deep);
+  --color-brand-turquoise-light: var(--brand-turquoise-light);
 
   --color-brand-water-deep: var(--brand-water-deep);
   --color-brand-water: var(--brand-water);

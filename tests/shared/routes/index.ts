@@ -1,4 +1,7 @@
-export { getContentTestRoutes } from "./content-routes";
+export {
+  getContentTestRoutes,
+  getBuiltContentTestRoutes,
+} from "./content-routes";
 
 export { getNegativeTestRoutes } from "./negative-routes";
 

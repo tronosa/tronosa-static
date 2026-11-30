@@ -7,7 +7,22 @@
     "ourWater": "Naša voda",
     "partners": "Za partnere",
     "storeLocator": "Gde kupiti",
-    "ourStory": "Naša priča"
+    "ourStory": "Naša priča",
+    "company": "Upoznajte nas",
+    "community": "Čuvamo ono što vredi",
+    "partnersOverview": "Pregled saradnje",
+    "horeca": "HoReCa",
+    "privateLabel": "Private Label",
+    "corporateWater": "Voda za kompanije",
+    "distribution": "Distribucija i veleprodaja",
+    "ourWaterDescription": "Poreklo i karakter naše vode.",
+    "ourStoryDescription": "Kraj iz kojeg dolazimo.",
+    "communityDescription": "Ljudi, priroda i zajednica.",
+    "partnersOverviewDescription": "Dobri poslovi počinju dobrim izborom.",
+    "horecaDescription": "Za restorane, kafiće i hotele.",
+    "privateLabelDescription": "Voda sa identitetom vašeg brenda.",
+    "corporateWaterDescription": "Za poslovne prostore i događaje.",
+    "distributionDescription": "Za distributivne i prodajne partnere."
   },
   "Footer": {
     "brand": "TRONOŠA",
