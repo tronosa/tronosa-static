@@ -1,0 +1,71 @@
+{
+  "id": "store-locator",
+  "slug": "where-to-buy",
+  "status": "published",
+  "seo": {
+    "title": "Where to Buy Tronoša | Retail Locations",
+    "description": "Find Tronoša water retail locations by city and location, or send us an inquiry about availability.",
+    "canonical": null,
+    "index": true,
+    "follow": true
+  },
+  "content": {
+    "sections": [
+      {
+        "id": "store-locator-hero",
+        "type": "text-hero",
+        "content": {
+          "title": "Find Tronoša.",
+          "description": "You know which water you want. All that remains is to find where it is available. Choose a city or search for retail locations.",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "store-locator-map",
+        "type": "distribution-map",
+        "content": {
+          "title": "Search retail locations",
+          "description": "The availability of individual packaging formats may vary from one location to another.",
+          "showLegend": true,
+          "showLocationList": true
+        }
+      },
+      {
+        "id": "store-locator-contact",
+        "type": "content-section",
+        "content": {
+          "width": "medium",
+          "blocks": [
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "Can't find Tronoša in your city?"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Tell us where you would like to find it. Your inquiry helps us better understand where there is interest in Tronoša."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "link",
+                  "text": "Send an availability inquiry",
+                  "pageId": "contact"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

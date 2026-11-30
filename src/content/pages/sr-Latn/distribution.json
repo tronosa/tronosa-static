@@ -1,0 +1,69 @@
+{
+  "id": "distribution",
+  "slug": "za-partnere/distribucija-i-veleprodaja",
+  "status": "published",
+  "seo": {
+    "title": "Distribucija i veleprodaja vode Tronoša",
+    "description": "Postanite potencijalni distributivni ili maloprodajni partner Tronoše. Pošaljite upit o asortimanu i uslovima saradnje.",
+    "canonical": null,
+    "index": true,
+    "follow": true
+  },
+  "content": {
+    "sections": [
+      {
+        "id": "distribution-hero",
+        "type": "text-hero",
+        "content": {
+          "title": "Od našeg kraja do vaših kupaca.",
+          "description": "Tronoša gradi prepoznatljivost na jasnom poreklu, pitkom ukusu i savremenom identitetu. Želimo da raste tamo gde postoji stvarna prilika da je kupci upoznaju, pronađu i ponovo izaberu.",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "distribution-statement",
+        "type": "editorial-statement",
+        "content": {
+          "layout": "statement",
+          "title": "Rast koji ima smisla za obe strane",
+          "description": "Otvoreni smo za razgovor sa distributerima, veleprodajama i maloprodajnim partnerima o dostupnom asortimanu, tržištu i mogućnostima saradnje. Važno nam je da se dogovor zasniva na realnim potrebama i kapacitetima."
+        }
+      },
+      {
+        "id": "distribution-business-inquiry",
+        "type": "business-inquiry-form",
+        "content": {
+          "title": "Upoznajmo vaše tržište",
+          "description": "Recite nam koje područje pokrivate, kojim kanalima prodaje poslujete i koja pakovanja vas zanimaju. To je polazna tačka za razgovor o komercijalnim i logističkim uslovima.",
+          "partnershipType": "distribution",
+          "anchorId": "business-inquiry"
+        }
+      },
+      {
+        "id": "distribution-faq",
+        "type": "faq",
+        "content": {
+          "title": "Najčešća pitanja",
+          "items": [
+            {
+              "question": "Ko može da pošalje distributivni upit?",
+              "answer": "Distributeri, veleprodaje i maloprodajni partneri zainteresovani za saradnju sa Tronošom."
+            },
+            {
+              "question": "Koji podaci su potrebni za distributivni upit?",
+              "answer": "Podaci o kompaniji, teritoriji koju pokrivate, kanalima prodaje, okvirnim količinama i željenim pakovanjima."
+            },
+            {
+              "question": "Da li mogu da pošaljem upit za određeno tržište?",
+              "answer": "U poslovnom upitu navedite područje na kojem poslujete kako bismo razmotrili mogućnosti saradnje."
+            },
+            {
+              "question": "Kako se definišu komercijalni i logistički uslovi?",
+              "answer": "O uslovima saradnje razgovaramo na osnovu dostupnog asortimana, tržišta, realnih potreba i kapaciteta."
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

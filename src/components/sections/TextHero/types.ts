@@ -5,6 +5,8 @@ import type {
   textHeroSectionSchema,
 } from "./text-hero.schema";
 
-export type TextHeroProps = z.infer<typeof textHeroContentSchema>;
+export type TextHeroProps = z.infer<typeof textHeroContentSchema> & {
+  className?: string;
+};
 
 export type TextHeroSection = z.infer<typeof textHeroSectionSchema>;

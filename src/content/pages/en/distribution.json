@@ -1,0 +1,69 @@
+{
+  "id": "distribution",
+  "slug": "for-partners/distribution-and-wholesale",
+  "status": "published",
+  "seo": {
+    "title": "Tronoša Water Distribution and Wholesale",
+    "description": "Become a potential distribution or retail partner of Tronoša. Send an inquiry about the product range and partnership terms.",
+    "canonical": null,
+    "index": true,
+    "follow": true
+  },
+  "content": {
+    "sections": [
+      {
+        "id": "distribution-hero",
+        "type": "text-hero",
+        "content": {
+          "title": "From our region to your customers.",
+          "description": "Tronoša builds recognition on its clear origin, pleasant taste and contemporary identity. We want it to grow where there is a genuine opportunity for customers to discover it, find it and choose it again.",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "distribution-statement",
+        "type": "editorial-statement",
+        "content": {
+          "layout": "statement",
+          "title": "Growth that makes sense for both sides",
+          "description": "We are open to discussions with distributors, wholesalers and retail partners about the available product range, the market and partnership opportunities. It is important to us that any agreement is based on realistic needs and capacities."
+        }
+      },
+      {
+        "id": "distribution-business-inquiry",
+        "type": "business-inquiry-form",
+        "content": {
+          "title": "Let us get to know your market",
+          "description": "Tell us which area you cover, which sales channels you operate through and which packaging formats interest you. This is the starting point for discussing commercial and logistical terms.",
+          "partnershipType": "distribution",
+          "anchorId": "business-inquiry"
+        }
+      },
+      {
+        "id": "distribution-faq",
+        "type": "faq",
+        "content": {
+          "title": "Frequently asked questions",
+          "items": [
+            {
+              "question": "Who can submit a distribution inquiry?",
+              "answer": "Distributors, wholesalers and retail partners interested in working with Tronoša."
+            },
+            {
+              "question": "What information is needed for a distribution inquiry?",
+              "answer": "Company details, the territory you cover, sales channels, estimated quantities and preferred packaging formats."
+            },
+            {
+              "question": "Can I submit an inquiry for a specific market?",
+              "answer": "Include the area in which you operate in your business inquiry so we can consider partnership opportunities."
+            },
+            {
+              "question": "How are commercial and logistical terms defined?",
+              "answer": "Partnership terms are discussed based on the available product range, market, realistic needs and capacities."
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

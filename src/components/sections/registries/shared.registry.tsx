@@ -5,6 +5,31 @@ import type { SharedSection } from "@/content/schemas/section.schema";
 import type { SectionRegistry } from "./types";
 
 export const sharedSectionRegistry = {
+  "editorial-statement": async (section) => {
+    const { EditorialStatement } = await import("../EditorialStatement");
+
+    return <EditorialStatement {...section.content} />;
+  },
+
+  "business-inquiry-form": async (section) => {
+    const { BusinessInquiryForm } = await import("../BusinessInquiryForm");
+
+    return <BusinessInquiryForm {...section.content} />;
+  },
+
+  "editorial-link-collection": async (section) => {
+    const { EditorialLinkCollection } =
+      await import("../EditorialLinkCollection");
+
+    return <EditorialLinkCollection {...section.content} />;
+  },
+
+  "editorial-hero": async (section) => {
+    const { EditorialHero } = await import("../EditorialHero");
+
+    return <EditorialHero {...section.content} />;
+  },
+
   "product-introduction": async (section) => {
     const { ProductIntroduction } = await import("../ProductIntroduction");
 

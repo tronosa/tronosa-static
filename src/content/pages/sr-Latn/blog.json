@@ -5,6 +5,7 @@
   "seo": {
     "title": "Priče sa izvora | Tronoša",
     "description": "Čitajte priče o vodi, prirodi, kulturnom nasleđu, ljudima i novostima iz Tronoše.",
+    "canonical": null,
     "index": true,
     "follow": true
   },

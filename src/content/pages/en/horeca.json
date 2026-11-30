@@ -1,0 +1,82 @@
+{
+  "id": "horeca",
+  "slug": "for-partners/horeca",
+  "status": "published",
+  "seo": {
+    "title": "Tronoša for HoReCa | Water for Restaurants and Hotels",
+    "description": "Tronoša for hospitality establishments: discover our water range and send us a partnership inquiry.",
+    "canonical": null,
+    "index": true,
+    "follow": true
+  },
+  "content": {
+    "sections": [
+      {
+        "id": "horeca-hero",
+        "type": "text-hero",
+        "content": {
+          "title": "A detail that belongs at a well-set table.",
+          "description": "Guests may not remember every detail of their visit, but they will remember how they felt. From the first sip to the last, carefully selected products contribute to the experience you create. Tronoša is natural spring water with a clear origin and character.",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "horeca-statement",
+        "type": "editorial-statement",
+        "content": {
+          "layout": "columns",
+          "title": "For different ways of welcoming guests",
+          "items": [
+            {
+              "title": "Restaurants and cafés",
+              "description": "Still and sparkling water to accompany a meal, a coffee or a conversation."
+            },
+            {
+              "title": "Hotels and accommodation",
+              "description": "Packaging formats suited to the needs of guests and spaces."
+            },
+            {
+              "title": "Events and catering",
+              "description": "Water as part of a well-organised gathering."
+            }
+          ]
+        }
+      },
+      {
+        "id": "horeca-business-inquiry",
+        "type": "business-inquiry-form",
+        "content": {
+          "title": "An offer tailored to your establishment",
+          "description": "Wondering which formats suit the way you serve your guests? Send us basic information about your establishment and its needs so we can consider available products and partnership terms.",
+          "partnershipType": "horeca",
+          "anchorId": "business-inquiry"
+        }
+      },
+      {
+        "id": "horeca-faq",
+        "type": "faq",
+        "content": {
+          "title": "Frequently asked questions",
+          "items": [
+            {
+              "question": "Who is the HoReCa offer intended for?",
+              "answer": "Restaurants, cafés, hotels, other hospitality establishments and event organisers."
+            },
+            {
+              "question": "Are still and sparkling water available?",
+              "answer": "Tronoša offers both varieties. Available packaging formats for your establishment can be discussed based on your business inquiry."
+            },
+            {
+              "question": "What information should I include in my inquiry?",
+              "answer": "Your establishment type, location, estimated quantity, preferred packaging formats and contact details."
+            },
+            {
+              "question": "How can I find out about partnership terms?",
+              "answer": "Send a business inquiry so we can consider available products and partnership opportunities for your establishment."
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

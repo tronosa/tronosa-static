@@ -118,10 +118,10 @@
     "index": {
       "readArticle": "Read the story",
       "opening": {
-        "eyebrow": "Tronoša — Journal",
-        "title": "<line>Nature.</line> <accent>Water.</accent> <line>Life.</line>",
-        "description": "Three worlds. Countless stories. A space to explore nature, water and everything that connects us.",
-        "caption": "A space for curiosity",
+        "eyebrow": "Stories from the Spring",
+        "title": "<line>Some stories are</line> <accent>worth passing on.</accent>",
+        "description": "About the places that shape us, the people who preserve what matters, and the small discoveries that make everyday life more interesting. Welcome to Stories from the Spring.",
+        "caption": "Stories from the Spring",
         "image": {
           "src": "/images/placeholder.webp",
           "alt": ""
@@ -288,5 +288,66 @@
       "triggerAccessible": "More about this product: {product}",
       "close": "Close"
     }
+  },
+  "BusinessInquiryForm": {
+    "fields": {
+      "company": {
+        "label": "Company",
+        "placeholder": "Company name"
+      },
+      "name": {
+        "label": "Contact person",
+        "placeholder": "Full name"
+      },
+      "phone": {
+        "label": "Phone",
+        "placeholder": "+381"
+      },
+      "city": {
+        "label": "City",
+        "placeholder": "City where you operate"
+      },
+      "partnershipType": {
+        "label": "Partnership type",
+        "placeholder": "Select a partnership type"
+      },
+      "message": {
+        "placeholder": "Tell us more about your business and requirements."
+      }
+    },
+    "partnershipTypes": {
+      "horeca": "HoReCa",
+      "private-label": "Private Label",
+      "corporate-water": "Water for Businesses",
+      "distribution": "Distribution and Wholesale"
+    },
+    "validation": {
+      "company": {
+        "tooShort": "The company name must contain at least 2 characters.",
+        "tooLong": "The company name cannot exceed 120 characters.",
+        "invalid": "Enter a valid company name."
+      },
+      "name": {
+        "invalid": "Enter a valid full name."
+      },
+      "phone": {
+        "invalid": "Enter a valid phone number.",
+        "tooLong": "The phone number cannot exceed 30 characters."
+      },
+      "city": {
+        "tooShort": "The city name must contain at least 2 characters.",
+        "tooLong": "The city name cannot exceed 100 characters.",
+        "invalid": "Enter a valid city name."
+      },
+      "partnershipType": {
+        "invalid": "Select a partnership type."
+      },
+      "message": {
+        "tooLong": "The message cannot exceed 2000 characters."
+      }
+    },
+    "submit": "Send a business inquiry",
+    "success": "Your business inquiry has been sent successfully. Thank you for your interest in working with us.",
+    "optional": "optional"
   }
 }

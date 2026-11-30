@@ -2,6 +2,12 @@ import { expect, test, type Locator, type Page } from "@playwright/test";
 
 import type { Locale } from "@/i18n/config";
 
+import { navigationItems } from "@/components/navigation/navigation.config";
+
+import srCyrl from "@/dictionaries/sr-Cyrl.json";
+import srLatn from "@/dictionaries/sr-Latn.json";
+import en from "@/dictionaries/en.json";
+
 import {
   getContentTestRoutes,
   getNegativeTestRoutes,
@@ -9,46 +15,35 @@ import {
 
 type CurrentValue = "page" | "location";
 
-type NavigationPageId =
-  "home" | "our-story" | "products" | "blog" | "contact" | "our-water";
+type NavigationPageId = (typeof navigationItems)[number]["id"];
 
 type NavigationExpectation = {
   label: string;
+  pathname: string;
   current: CurrentValue;
 } | null;
 
-const NAVIGATION_LABELS = {
-  "sr-Cyrl": {
-    home: "Почетна",
-    "our-story": "Наша прича",
-    "our-water": "Наша вода",
-    products: "Производи",
-    blog: "Приче са извора",
-    contact: "Контакт",
-  },
-  "sr-Latn": {
-    home: "Početna",
-    "our-story": "Naša priča",
-    "our-water": "Naša voda",
-    products: "Proizvodi",
-    blog: "Priče sa izvora",
-    contact: "Kontakt",
-  },
-  en: {
-    home: "Home",
-    "our-story": "Our Story",
-    "our-water": "Our Water",
-    products: "Products",
-    blog: "Stories from the Spring",
-    contact: "Contact",
-  },
-} as const satisfies Record<Locale, Record<NavigationPageId, string>>;
+type NavigationDestination = {
+  id: NavigationPageId;
+  label: string;
+  pathname: string;
+};
 
-const MOBILE_MENU_LABELS = {
-  "sr-Cyrl": "Отвори мени",
-  "sr-Latn": "Otvori meni",
-  en: "Open menu",
-} as const satisfies Record<Locale, string>;
+const DICTIONARIES = {
+  "sr-Cyrl": srCyrl,
+  "sr-Latn": srLatn,
+  en,
+} as const satisfies Record<
+  Locale,
+  {
+    Navigation: Record<string, string>;
+    Header: {
+      mobileMenu: {
+        openLabel: string;
+      };
+    };
+  }
+>;
 
 const contentRoutes = getContentTestRoutes();
 
@@ -56,35 +51,98 @@ const negativeRoutes = getNegativeTestRoutes(contentRoutes);
 
 type ContentRoute = (typeof contentRoutes)[number];
 
-function isNavigationPageId(id: string): id is NavigationPageId {
-  return Object.hasOwn(NAVIGATION_LABELS.en, id);
+function normalizePathname(pathname: string): string {
+  return pathname.replace(/\/+$/, "") || "/";
+}
+
+function getNavigationLabel(locale: Locale, translationKey: string): string {
+  const translations: Record<string, string> = DICTIONARIES[locale].Navigation;
+
+  const label = translations[translationKey];
+
+  if (!label?.trim()) {
+    throw new Error(
+      `Missing navigation translation "${translationKey}" for locale "${locale}".`,
+    );
+  }
+
+  return label;
+}
+
+function getNavigationDestinations(locale: Locale): NavigationDestination[] {
+  return navigationItems.flatMap((item) => {
+    const route = contentRoutes.find(
+      (entry) =>
+        entry.kind === "page" &&
+        entry.id === item.id &&
+        entry.locale === locale,
+    );
+
+    if (!route) {
+      return [];
+    }
+
+    return [
+      {
+        id: item.id,
+        label: getNavigationLabel(locale, item.translationKey),
+        pathname: normalizePathname(route.pathname),
+      },
+    ];
+  });
+}
+
+const navigationDestinations = {
+  "sr-Cyrl": getNavigationDestinations("sr-Cyrl"),
+  "sr-Latn": getNavigationDestinations("sr-Latn"),
+  en: getNavigationDestinations("en"),
+} satisfies Record<Locale, NavigationDestination[]>;
+
+function isDescendantPath(pathname: string, parentPathname: string): boolean {
+  const current = normalizePathname(pathname);
+  const parent = normalizePathname(parentPathname);
+
+  if (parent === "/" || current === parent) {
+    return false;
+  }
+
+  return current.startsWith(`${parent}/`);
 }
 
 function getExpectedNavigation(route: ContentRoute): NavigationExpectation {
-  const labels = NAVIGATION_LABELS[route.locale];
+  const destinations = navigationDestinations[route.locale];
 
-  if (route.kind === "article") {
+  const pathname = normalizePathname(route.pathname);
+
+  const exactDestination = destinations.find(
+    (destination) => destination.pathname === pathname,
+  );
+
+  if (exactDestination) {
     return {
-      label: labels.blog,
+      label: exactDestination.label,
+      pathname: exactDestination.pathname,
+      current: "page",
+    };
+  }
+
+  const parentDestination = destinations
+    .filter(
+      (destination) =>
+        destination.id !== "home" &&
+        isDescendantPath(pathname, destination.pathname),
+    )
+    .sort((left, right) => right.pathname.length - left.pathname.length)[0];
+
+  if (parentDestination) {
+    return {
+      label: parentDestination.label,
+      pathname: parentDestination.pathname,
       current: "location",
     };
   }
 
-  if (route.id === "community") {
-    return {
-      label: labels["our-story"],
-      current: "location",
-    };
-  }
-
-  if (!isNavigationPageId(route.id)) {
-    return null;
-  }
-
-  return {
-    label: labels[route.id],
-    current: "page",
-  };
+  return null;
 }
 
 const navigationScenarios = contentRoutes.map((route) => ({
@@ -92,20 +150,42 @@ const navigationScenarios = contentRoutes.map((route) => ({
   navigation: getExpectedNavigation(route),
 }));
 
-function getRequiredPageRoute(
-  id: NavigationPageId,
-  locale: Locale,
-): ContentRoute {
-  const route = contentRoutes.find(
+function getRequiredPageRoute(id: string, locale: Locale): ContentRoute {
+  const routes = contentRoutes.filter(
     (entry) =>
       entry.kind === "page" && entry.id === id && entry.locale === locale,
   );
 
+  if (routes.length !== 1) {
+    throw new Error(
+      `Expected exactly one page "${id}" for locale "${locale}", received ${routes.length}.`,
+    );
+  }
+
+  const route = routes[0];
+
   if (!route) {
-    throw new Error(`Missing navigation page "${id}" for locale "${locale}".`);
+    throw new Error(`Missing page "${id}" for locale "${locale}".`);
   }
 
   return route;
+}
+
+function getRequiredNavigationDestination(
+  id: NavigationPageId,
+  locale: Locale,
+): NavigationDestination {
+  const destination = navigationDestinations[locale].find(
+    (entry) => entry.id === id,
+  );
+
+  if (!destination) {
+    throw new Error(
+      `Missing navigation destination "${id}" for locale "${locale}".`,
+    );
+  }
+
+  return destination;
 }
 
 const englishHome = getRequiredPageRoute("home", "en");
@@ -115,6 +195,20 @@ const englishOurStory = getRequiredPageRoute("our-story", "en");
 const englishProducts = getRequiredPageRoute("products", "en");
 
 const englishBlog = getRequiredPageRoute("blog", "en");
+
+const englishHomeNavigation = getRequiredNavigationDestination("home", "en");
+
+const englishOurStoryNavigation = getRequiredNavigationDestination(
+  "our-story",
+  "en",
+);
+
+const englishProductsNavigation = getRequiredNavigationDestination(
+  "products",
+  "en",
+);
+
+const englishBlogNavigation = getRequiredNavigationDestination("blog", "en");
 
 async function navigateToRoute(
   page: Page,
@@ -134,9 +228,11 @@ async function openMobileNavigation(
   page: Page,
   locale: Locale,
 ): Promise<Locator> {
+  const menuLabel = DICTIONARIES[locale].Header.mobileMenu.openLabel;
+
   await page
     .getByRole("button", {
-      name: MOBILE_MENU_LABELS[locale],
+      name: menuLabel,
       exact: true,
     })
     .click();
@@ -148,9 +244,22 @@ async function openMobileNavigation(
   return dialog.getByRole("navigation");
 }
 
+function getNavigationLink(
+  navigation: Locator,
+  destination: NavigationDestination,
+): Locator {
+  return navigation.getByRole("link", {
+    name: destination.label,
+    exact: true,
+  });
+}
+
 async function expectCurrentNavigation(
   navigation: Locator,
-  label: string,
+  destination: {
+    label: string;
+    pathname: string;
+  },
   current: CurrentValue,
 ) {
   await expect(navigation).toHaveCount(1);
@@ -160,13 +269,21 @@ async function expectCurrentNavigation(
   await expect(activeLinks).toHaveCount(1);
 
   const activeLink = navigation.getByRole("link", {
-    name: label,
+    name: destination.label,
     exact: true,
   });
 
   await expect(activeLink).toHaveCount(1);
 
   await expect(activeLink).toHaveAttribute("aria-current", current);
+
+  const actualPathname = await activeLink.evaluate(
+    (element: HTMLAnchorElement) => new URL(element.href).pathname,
+  );
+
+  expect(normalizePathname(actualPathname)).toBe(
+    normalizePathname(destination.pathname),
+  );
 
   const inactiveLinks = navigation.locator("a:not([aria-current])");
 
@@ -193,11 +310,7 @@ async function expectNavigationState(
     return;
   }
 
-  await expectCurrentNavigation(
-    navigation,
-    expectation.label,
-    expectation.current,
-  );
+  await expectCurrentNavigation(navigation, expectation, expectation.current);
 }
 
 test.describe("Navigation accessibility @a11y", () => {
@@ -215,9 +328,10 @@ test.describe("Navigation accessibility @a11y", () => {
       }) => {
         await navigateToRoute(page, scenario.pathname, scenario.expectedStatus);
 
-        const navigation = getDesktopNavigation(page);
-
-        await expectNavigationState(navigation, scenario.navigation);
+        await expectNavigationState(
+          getDesktopNavigation(page),
+          scenario.navigation,
+        );
       });
     }
 
@@ -242,41 +356,23 @@ test.describe("Navigation accessibility @a11y", () => {
 
       const navigation = getDesktopNavigation(page);
 
-      await expectCurrentNavigation(
-        navigation,
-        NAVIGATION_LABELS.en.home,
-        "page",
-      );
+      await expectCurrentNavigation(navigation, englishHomeNavigation, "page");
 
-      await navigation
-        .getByRole("link", {
-          name: NAVIGATION_LABELS.en["our-story"],
-          exact: true,
-        })
-        .click();
+      await getNavigationLink(navigation, englishOurStoryNavigation).click();
 
       await expect(page).toHaveURL(englishOurStory.pathname);
 
       await expectCurrentNavigation(
         navigation,
-        NAVIGATION_LABELS.en["our-story"],
+        englishOurStoryNavigation,
         "page",
       );
 
-      await navigation
-        .getByRole("link", {
-          name: NAVIGATION_LABELS.en.blog,
-          exact: true,
-        })
-        .click();
+      await getNavigationLink(navigation, englishBlogNavigation).click();
 
       await expect(page).toHaveURL(englishBlog.pathname);
 
-      await expectCurrentNavigation(
-        navigation,
-        NAVIGATION_LABELS.en.blog,
-        "page",
-      );
+      await expectCurrentNavigation(navigation, englishBlogNavigation, "page");
     });
 
     test("updates the current link after browser back navigation", async ({
@@ -290,18 +386,13 @@ test.describe("Navigation accessibility @a11y", () => {
 
       const navigation = getDesktopNavigation(page);
 
-      await navigation
-        .getByRole("link", {
-          name: NAVIGATION_LABELS.en.products,
-          exact: true,
-        })
-        .click();
+      await getNavigationLink(navigation, englishProductsNavigation).click();
 
       await expect(page).toHaveURL(englishProducts.pathname);
 
       await expectCurrentNavigation(
         navigation,
-        NAVIGATION_LABELS.en.products,
+        englishProductsNavigation,
         "page",
       );
 
@@ -309,11 +400,7 @@ test.describe("Navigation accessibility @a11y", () => {
 
       await expect(page).toHaveURL(englishHome.pathname);
 
-      await expectCurrentNavigation(
-        navigation,
-        NAVIGATION_LABELS.en.home,
-        "page",
-      );
+      await expectCurrentNavigation(navigation, englishHomeNavigation, "page");
     });
 
     test("preserves active navigation with query parameters", async ({
@@ -327,7 +414,7 @@ test.describe("Navigation accessibility @a11y", () => {
 
       await expectCurrentNavigation(
         getDesktopNavigation(page),
-        NAVIGATION_LABELS.en.products,
+        englishProductsNavigation,
         "page",
       );
     });
@@ -343,7 +430,7 @@ test.describe("Navigation accessibility @a11y", () => {
 
       await expectCurrentNavigation(
         getDesktopNavigation(page),
-        NAVIGATION_LABELS.en.products,
+        englishProductsNavigation,
         "page",
       );
     });
@@ -384,18 +471,9 @@ test.describe("Navigation accessibility @a11y", () => {
 
       const dialog = page.getByRole("dialog");
 
-      await expectCurrentNavigation(
-        navigation,
-        NAVIGATION_LABELS.en.home,
-        "page",
-      );
+      await expectCurrentNavigation(navigation, englishHomeNavigation, "page");
 
-      await navigation
-        .getByRole("link", {
-          name: NAVIGATION_LABELS.en.products,
-          exact: true,
-        })
-        .click();
+      await getNavigationLink(navigation, englishProductsNavigation).click();
 
       await expect(page).toHaveURL(englishProducts.pathname);
 
@@ -405,7 +483,7 @@ test.describe("Navigation accessibility @a11y", () => {
 
       await expectCurrentNavigation(
         reopenedNavigation,
-        NAVIGATION_LABELS.en.products,
+        englishProductsNavigation,
         "page",
       );
     });
@@ -426,6 +504,7 @@ test.describe("Navigation accessibility @a11y", () => {
   test.describe("Server-rendered navigation", () => {
     test.use({
       javaScriptEnabled: false,
+
       viewport: {
         width: 1440,
         height: 900,

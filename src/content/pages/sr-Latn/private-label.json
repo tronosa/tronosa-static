@@ -1,0 +1,69 @@
+{
+  "id": "private-label",
+  "slug": "za-partnere/private-label",
+  "status": "published",
+  "seo": {
+    "title": "Private Label voda | Tronoša – poslovni upiti",
+    "description": "Razgovarajte sa Tronošom o mogućnostima vode pod sopstvenim brendom i personalizacije pakovanja.",
+    "canonical": null,
+    "index": false,
+    "follow": true
+  },
+  "content": {
+    "sections": [
+      {
+        "id": "private-label-hero",
+        "type": "text-hero",
+        "content": {
+          "title": "Vaš brend. Naš razgovor o vodi.",
+          "description": "Od etikete do načina na koji proizvod dolazi do kupca, svaki detalj govori o vašem brendu. Ukoliko razmatrate vodu pod sopstvenim imenom, pozivamo vas da razgovaramo o mogućnostima realizacije.",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "private-label-statement",
+        "type": "editorial-statement",
+        "content": {
+          "layout": "split",
+          "title": "Od ideje do konkretnog upita",
+          "description": "Recite nam kakav proizvod zamišljate, kome je namenjen i u kom obimu ga planirate. Zajedno možemo razmotriti da li su vaše potrebe usklađene sa raspoloživim proizvodnim i tehničkim mogućnostima."
+        }
+      },
+      {
+        "id": "private-label-business-inquiry",
+        "type": "business-inquiry-form",
+        "content": {
+          "title": "Šta je korisno da znamo?",
+          "description": "Namena proizvoda, željena zapremina i tip vode, okvirna količina, tržište, rok i očekivanja u vezi sa etiketom ili ambalažom. Ako još nemate sve odgovore, dovoljan je i početni opis ideje.",
+          "partnershipType": "private-label",
+          "anchorId": "business-inquiry"
+        }
+      },
+      {
+        "id": "private-label-faq",
+        "type": "faq",
+        "content": {
+          "title": "Najčešća pitanja",
+          "items": [
+            {
+              "question": "Da li mogu da pošaljem upit za vodu pod sopstvenim brendom?",
+              "answer": "Možete nam predstaviti svoju ideju kako bismo razmotrili mogućnosti realizacije."
+            },
+            {
+              "question": "Da li moram da imam gotov dizajn etikete?",
+              "answer": "Za početni upit dovoljan je opis ideje. Navedite svoja očekivanja u vezi sa etiketom ili ambalažom."
+            },
+            {
+              "question": "Koje informacije su potrebne za početni razgovor?",
+              "answer": "Namena proizvoda, željena zapremina, tip vode, okvirna količina, tržište, rok i očekivanja u vezi sa pakovanjem."
+            },
+            {
+              "question": "Da li poslati upit znači da je proizvodnja potvrđena?",
+              "answer": "Ne. Upit je polazna tačka za razgovor o usklađenosti vaše ideje sa raspoloživim proizvodnim i tehničkim mogućnostima."
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

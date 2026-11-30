@@ -1,0 +1,112 @@
+{
+  "id": "partners",
+  "slug": "for-partners",
+  "status": "published",
+  "seo": {
+    "title": "Tronoša for Partners | HoReCa, Businesses and Distribution",
+    "description": "Explore business partnership opportunities with Tronoša for hospitality, businesses, distribution and private labels.",
+    "canonical": null,
+    "index": true,
+    "follow": true
+  },
+  "content": {
+    "sections": [
+      {
+        "id": "partners-editorial-hero",
+        "type": "editorial-hero",
+        "content": {
+          "eyebrow": "Tronoša / For Partners",
+          "title": "Good business begins with a good choice.",
+          "description": "Water is a small but essential part of the experience you provide to guests, employees and customers. Tronoša brings a clear origin and a distinctive identity, while we explore partnership opportunities in line with the needs of your business.",
+          "imagePosition": "right",
+          "imageRatio": "portrait",
+          "layout": "text-dominant",
+          "image": {
+            "alt": "",
+            "desktop": {
+              "src": "/images/placeholder.webp",
+              "width": 1200,
+              "height": 1600
+            }
+          },
+          "cta": {
+            "label": "Send a business inquiry",
+            "targetId": "business-inquiry"
+          }
+        }
+      },
+      {
+        "id": "partners-collaboration-models",
+        "type": "editorial-link-collection",
+        "content": {
+          "eyebrow": "Partnership opportunities",
+          "title": "Find the right partnership for your business",
+          "items": [
+            {
+              "pageId": "horeca",
+              "title": "HoReCa",
+              "description": "Water that belongs at a thoughtfully set table. For restaurants, cafés, hotels and other hospitality establishments.",
+              "image": {
+                "alt": "",
+                "desktop": {
+                  "src": "/images/placeholder.webp",
+                  "width": 1200,
+                  "height": 1600
+                }
+              }
+            },
+            {
+              "pageId": "private-label",
+              "title": "Private Label",
+              "description": "Let's talk about water that carries your brand's identity.",
+              "image": {
+                "alt": "",
+                "desktop": {
+                  "src": "/images/placeholder.webp",
+                  "width": 1200,
+                  "height": 1600
+                }
+              }
+            },
+            {
+              "pageId": "corporate-water",
+              "title": "Water for Businesses",
+              "description": "Packaging formats for offices, business premises and events.",
+              "image": {
+                "alt": "",
+                "desktop": {
+                  "src": "/images/placeholder.webp",
+                  "width": 1200,
+                  "height": 1600
+                }
+              }
+            },
+            {
+              "pageId": "distribution",
+              "title": "Distribution and Wholesale",
+              "description": "For partners who want to bring Tronoša closer to new customers.",
+              "image": {
+                "alt": "",
+                "desktop": {
+                  "src": "/images/placeholder.webp",
+                  "width": 1200,
+                  "height": 1600
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "partners-business-inquiry",
+        "type": "business-inquiry-form",
+        "content": {
+          "eyebrow": "Business partnerships",
+          "title": "Let's get to know each other.",
+          "description": "Tell us about your business, where you operate and what you need. Based on your inquiry, we can discuss our product range, availability and partnership terms.",
+          "anchorId": "business-inquiry"
+        }
+      }
+    ]
+  }
+}

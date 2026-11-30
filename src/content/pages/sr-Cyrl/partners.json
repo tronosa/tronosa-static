@@ -1,0 +1,112 @@
+{
+  "id": "partners",
+  "slug": "za-partnere",
+  "status": "published",
+  "seo": {
+    "title": "Троноша за партнере | HoReCa, компаније и дистрибуција",
+    "description": "Упознајте могућности пословне сарадње са Троношом за угоститељство, компаније, дистрибуцију и приватне робне марке.",
+    "canonical": null,
+    "index": true,
+    "follow": true
+  },
+  "content": {
+    "sections": [
+      {
+        "id": "partners-editorial-hero",
+        "type": "editorial-hero",
+        "content": {
+          "eyebrow": "Троноша / За партнере",
+          "title": "Добри послови почињу добрим избором.",
+          "description": "Вода је мали, али неизоставан део искуства које пружате гостима, запосленима и купцима. Троноша доноси јасно порекло и препознатљив идентитет, а о могућностима сарадње разговарамо у складу са потребама вашег пословања.",
+          "imagePosition": "right",
+          "imageRatio": "portrait",
+          "layout": "text-dominant",
+          "image": {
+            "alt": "",
+            "desktop": {
+              "src": "/images/placeholder.webp",
+              "width": 1200,
+              "height": 1600
+            }
+          },
+          "cta": {
+            "label": "Пошаљите пословни упит",
+            "targetId": "business-inquiry"
+          }
+        }
+      },
+      {
+        "id": "partners-collaboration-models",
+        "type": "editorial-link-collection",
+        "content": {
+          "eyebrow": "Модели сарадње",
+          "title": "Пронађите свој модел сарадње",
+          "items": [
+            {
+              "pageId": "horeca",
+              "title": "HoReCa",
+              "description": "Вода која припада пажљиво постављеном столу. За ресторане, кафиће, хотеле и друге угоститељске објекте.",
+              "image": {
+                "alt": "",
+                "desktop": {
+                  "src": "/images/placeholder.webp",
+                  "width": 1200,
+                  "height": 1600
+                }
+              }
+            },
+            {
+              "pageId": "private-label",
+              "title": "Private Label",
+              "description": "Разговарајмо о води која носи идентитет вашег бренда.",
+              "image": {
+                "alt": "",
+                "desktop": {
+                  "src": "/images/placeholder.webp",
+                  "width": 1200,
+                  "height": 1600
+                }
+              }
+            },
+            {
+              "pageId": "corporate-water",
+              "title": "Вода за компаније",
+              "description": "Паковања за канцеларије, пословне просторе и догађаје.",
+              "image": {
+                "alt": "",
+                "desktop": {
+                  "src": "/images/placeholder.webp",
+                  "width": 1200,
+                  "height": 1600
+                }
+              }
+            },
+            {
+              "pageId": "distribution",
+              "title": "Дистрибуција и велепродаја",
+              "description": "За партнере који желе да Троношу приближе новим купцима.",
+              "image": {
+                "alt": "",
+                "desktop": {
+                  "src": "/images/placeholder.webp",
+                  "width": 1200,
+                  "height": 1600
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "partners-business-inquiry",
+        "type": "business-inquiry-form",
+        "content": {
+          "eyebrow": "Пословна сарадња",
+          "title": "Да се упознамо.",
+          "description": "Реците нам чиме се бавите, где послујете и шта вам је потребно. На основу вашег упита можемо да разговарамо о асортиману, доступности и условима сарадње.",
+          "anchorId": "business-inquiry"
+        }
+      }
+    ]
+  }
+}

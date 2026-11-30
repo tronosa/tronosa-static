@@ -26,7 +26,19 @@ import { productCatalogSectionSchema } from "@/components/sections/ProductCatalo
 
 import { productIntroductionSectionSchema } from "@/components/sections/ProductIntroduction/product-introduction.schema";
 
+import { editorialHeroSectionSchema } from "@/components/sections/EditorialHero/editorial-hero.schema";
+
+import { editorialLinkCollectionSectionSchema } from "@/components/sections/EditorialLinkCollection/editorial-link-collection.schema";
+
+import { businessInquiryFormSectionSchema } from "@/components/sections/BusinessInquiryForm/business-inquiry-form.schema";
+
+import { editorialStatementSectionSchema } from "@/components/sections/EditorialStatement/editorial-statement.schema";
+
 export const sharedSectionSchemas = [
+  editorialStatementSectionSchema,
+  businessInquiryFormSectionSchema,
+  editorialLinkCollectionSectionSchema,
+  editorialHeroSectionSchema,
   productIntroductionSectionSchema,
   productCatalogSectionSchema,
   videoHeroSectionSchema,

@@ -118,10 +118,10 @@
     "index": {
       "readArticle": "Pročitajte priču",
       "opening": {
-        "eyebrow": "Tronoša — Žurnal",
-        "title": "<line>Priroda.</line> <accent>Voda.</accent> <line>Život.</line>",
-        "description": "Tri sveta. Bezbroj priča. Prostor za istraživanje prirode, vode i svega što nas povezuje.",
-        "caption": "Prostor za radoznalost",
+        "eyebrow": "Priče sa izvora",
+        "title": "<line>Neke priče vredi</line> <accent>preneti dalje.</accent>",
+        "description": "O mestima koja nas oblikuju, ljudima koji čuvaju ono što vredi i malim otkrićima koja svakodnevicu čine zanimljivijom. Dobro došli u Priče sa izvora.",
+        "caption": "Priče sa izvora",
         "image": {
           "src": "/images/placeholder.webp",
           "alt": ""
@@ -288,5 +288,66 @@
       "triggerAccessible": "Više o proizvodu: {product}",
       "close": "Zatvori"
     }
+  },
+  "BusinessInquiryForm": {
+    "fields": {
+      "company": {
+        "label": "Kompanija",
+        "placeholder": "Naziv kompanije"
+      },
+      "name": {
+        "label": "Kontakt osoba",
+        "placeholder": "Ime i prezime"
+      },
+      "phone": {
+        "label": "Telefon",
+        "placeholder": "+381"
+      },
+      "city": {
+        "label": "Grad",
+        "placeholder": "Grad u kojem poslujete"
+      },
+      "partnershipType": {
+        "label": "Tip saradnje",
+        "placeholder": "Izaberite tip saradnje"
+      },
+      "message": {
+        "placeholder": "Recite nam više o vašem poslovanju i potrebama."
+      }
+    },
+    "partnershipTypes": {
+      "horeca": "HoReCa",
+      "private-label": "Private Label",
+      "corporate-water": "Voda za kompanije",
+      "distribution": "Distribucija i veleprodaja"
+    },
+    "validation": {
+      "company": {
+        "tooShort": "Naziv kompanije mora imati najmanje 2 karaktera.",
+        "tooLong": "Naziv kompanije može imati najviše 120 karaktera.",
+        "invalid": "Unesite ispravan naziv kompanije."
+      },
+      "name": {
+        "invalid": "Unesite ispravno ime i prezime."
+      },
+      "phone": {
+        "invalid": "Unesite ispravan broj telefona.",
+        "tooLong": "Broj telefona može imati najviše 30 karaktera."
+      },
+      "city": {
+        "tooShort": "Naziv grada mora imati najmanje 2 karaktera.",
+        "tooLong": "Naziv grada može imati najviše 100 karaktera.",
+        "invalid": "Unesite ispravan naziv grada."
+      },
+      "partnershipType": {
+        "invalid": "Izaberite tip saradnje."
+      },
+      "message": {
+        "tooLong": "Poruka može imati najviše 2000 karaktera."
+      }
+    },
+    "submit": "Pošaljite poslovni upit",
+    "success": "Vaš poslovni upit je uspešno poslat. Hvala na interesovanju za saradnju.",
+    "optional": "opciono"
   }
 }
