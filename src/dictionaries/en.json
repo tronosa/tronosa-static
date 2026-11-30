@@ -1,28 +1,61 @@
 {
   "Navigation": {
     "home": "Home",
-    "about": "About us",
     "blog": "Stories from the Spring",
     "products": "Products",
-    "contact": "Contact"
+    "contact": "Contact",
+    "ourWater": "Our Water",
+    "partners": "For Partners",
+    "storeLocator": "Where to Buy",
+    "ourStory": "Our Story",
+    "company": "Discover Tronoša",
+    "community": "Preserving What Matters",
+    "partnersOverview": "Partnership Overview",
+    "horeca": "HoReCa",
+    "privateLabel": "Private Label",
+    "corporateWater": "Water for Businesses",
+    "distribution": "Distribution and Wholesale",
+    "ourWaterDescription": "The origin and character of our water.",
+    "ourStoryDescription": "The region we come from.",
+    "communityDescription": "People, nature and community.",
+    "partnersOverviewDescription": "Good business begins with a good choice.",
+    "horecaDescription": "For restaurants, cafés and hotels.",
+    "privateLabelDescription": "Water with your brand identity.",
+    "corporateWaterDescription": "For business premises and events.",
+    "distributionDescription": "For distribution and retail partners."
   },
   "Footer": {
     "brand": "TRONOŠA",
     "eyebrow": "TRONOŠA NATURAL SPRING WATER",
     "title": "Bold and refreshing.",
-    "description": "Water with a clear origin and distinctive freshness. Straight from nature, with character.",
-    "explore": "Explore",
-    "more": "More information",
+    "description": "Natural spring water with the character of the region it comes from.",
     "rights": "All rights reserved.",
     "copyright": "© {year} Tronoša. {rights}",
-    "home": "Home",
-    "about": "About us",
-    "products": "Products",
-    "blog": "Stories from the Spring",
-    "contact": "Contact",
-    "ctaEyebrow": "BUSINESS PARTNERSHIPS",
-    "ctaTitle": "Let's start a conversation.",
-    "ctaLabel": "Contact us"
+    "navigationLabel": "Footer navigation",
+    "legalNavigationLabel": "Legal information",
+    "groups": {
+      "company": "Get to Know Us",
+      "products": "Products",
+      "partners": "For Partners",
+      "information": "Information"
+    },
+    "links": {
+      "home": "Home",
+      "ourWater": "Our Water",
+      "ourStory": "Our Story",
+      "community": "Preserving What Matters",
+      "blog": "Stories from the Spring",
+      "allProducts": "All Products",
+      "partners": "Business Partnerships",
+      "horeca": "HoReCa",
+      "privateLabel": "Private Label",
+      "corporateWater": "Water for Businesses",
+      "distribution": "Distribution and Wholesale",
+      "storeLocator": "Where to Buy",
+      "contact": "Contact",
+      "privacyPolicy": "Privacy Policy",
+      "cookiePolicy": "Cookie Policy"
+    }
   },
   "Common": {
     "readMore": "Read more",
@@ -100,10 +133,10 @@
     "index": {
       "readArticle": "Read the story",
       "opening": {
-        "eyebrow": "Tronoša — Journal",
-        "title": "<line>Nature.</line> <accent>Water.</accent> <line>Life.</line>",
-        "description": "Three worlds. Countless stories. A space to explore nature, water and everything that connects us.",
-        "caption": "A space for curiosity",
+        "eyebrow": "Stories from the Spring",
+        "title": "<line>Some stories are</line> <accent>worth passing on.</accent>",
+        "description": "About the places that shape us, the people who preserve what matters, and the small discoveries that make everyday life more interesting. Welcome to Stories from the Spring.",
+        "caption": "Stories from the Spring",
         "image": {
           "src": "/images/placeholder.webp",
           "alt": ""
@@ -187,10 +220,10 @@
         "tooLong": "Enter no more than 3000 characters."
       }
     },
-    "submit": "Send message",
+    "submit": "Send us a message",
     "submitting": "Sending message...",
-    "success": "Your message has been submitted successfully. Thank you for contacting us.",
-    "error": "We could not confirm that your message was submitted. Please try again later.",
+    "success": "Thank you for writing to us. Your message has been sent.",
+    "error": "Your message could not be sent. Please try again or contact us by email.",
     "rateLimited": "Too many requests. Please try again later.",
     "unavailable": "The contact form is temporarily unavailable.",
     "required": "Please review the highlighted fields.",
@@ -231,5 +264,105 @@
       "description": "Find your nearest location on the interactive map.",
       "button": "Load interactive map"
     }
+  },
+  "Products": {
+    "facts": {
+      "volume": "Volume",
+      "waterType": "Water type",
+      "category": "Product line"
+    },
+    "waterTypes": {
+      "still": "Still",
+      "sparkling": "Sparkling"
+    },
+    "categories": {
+      "still": "Tronoša Still Water",
+      "sparkling": "Tronoša Sparkling Water",
+      "sport": "Tronoša Sport",
+      "kids": "My Bottle",
+      "large-format": "Large format"
+    },
+    "information": {
+      "declaration": "Declaration",
+      "storage": "Storage instructions",
+      "availability": "Availability"
+    },
+    "catalog": {
+      "waterType": "Water type",
+      "volume": "Volume",
+      "allWaterTypes": "All water types",
+      "allVolumes": "All volumes",
+      "reset": "Reset filters",
+      "empty": "There are currently no products matching the selected criteria.",
+      "results": "{count, plural, one {# product} other {# products}}",
+      "preview": "Preliminary catalogue preview. The product range and product information are subject to final confirmation."
+    },
+    "dialog": {
+      "eyebrow": "Product information",
+      "trigger": "More about this product",
+      "triggerAccessible": "More about this product: {product}",
+      "close": "Close"
+    }
+  },
+  "BusinessInquiryForm": {
+    "fields": {
+      "company": {
+        "label": "Company",
+        "placeholder": "Company name"
+      },
+      "name": {
+        "label": "Contact person",
+        "placeholder": "Full name"
+      },
+      "phone": {
+        "label": "Phone",
+        "placeholder": "+381"
+      },
+      "city": {
+        "label": "City",
+        "placeholder": "City where you operate"
+      },
+      "partnershipType": {
+        "label": "Partnership type",
+        "placeholder": "Select a partnership type"
+      },
+      "message": {
+        "placeholder": "Tell us more about your business and requirements."
+      }
+    },
+    "partnershipTypes": {
+      "horeca": "HoReCa",
+      "private-label": "Private Label",
+      "corporate-water": "Water for Businesses",
+      "distribution": "Distribution and Wholesale"
+    },
+    "validation": {
+      "company": {
+        "tooShort": "The company name must contain at least 2 characters.",
+        "tooLong": "The company name cannot exceed 120 characters.",
+        "invalid": "Enter a valid company name."
+      },
+      "name": {
+        "invalid": "Enter a valid full name."
+      },
+      "phone": {
+        "invalid": "Enter a valid phone number.",
+        "tooLong": "The phone number cannot exceed 30 characters."
+      },
+      "city": {
+        "tooShort": "The city name must contain at least 2 characters.",
+        "tooLong": "The city name cannot exceed 100 characters.",
+        "invalid": "Enter a valid city name."
+      },
+      "partnershipType": {
+        "invalid": "Select a partnership type."
+      },
+      "message": {
+        "tooLong": "The message cannot exceed 2000 characters."
+      }
+    },
+    "submit": "Send a business inquiry",
+    "success": "Your business inquiry has been sent successfully. Thank you for your interest in working with us.",
+    "optional": "optional"
   }
 }

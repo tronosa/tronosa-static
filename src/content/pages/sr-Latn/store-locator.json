@@ -1,0 +1,71 @@
+{
+  "id": "store-locator",
+  "slug": "gde-kupiti",
+  "status": "published",
+  "seo": {
+    "title": "Gde kupiti Tronošu | Prodajna mesta",
+    "description": "Pronađite prodajna mesta vode Tronoša prema gradu i lokaciji ili nam pošaljite upit o dostupnosti.",
+    "canonical": null,
+    "index": true,
+    "follow": true
+  },
+  "content": {
+    "sections": [
+      {
+        "id": "store-locator-hero",
+        "type": "text-hero",
+        "content": {
+          "title": "Pronađite Tronošu.",
+          "description": "Znate koju vodu želite. Ostaje samo da pronađete gde je dostupna. Izaberite grad ili pretražite prodajna mesta.",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "store-locator-map",
+        "type": "distribution-map",
+        "content": {
+          "title": "Pretražite prodajna mesta",
+          "description": "Dostupnost pojedinih pakovanja može se razlikovati od objekta do objekta.",
+          "showLegend": true,
+          "showLocationList": true
+        }
+      },
+      {
+        "id": "store-locator-contact",
+        "type": "content-section",
+        "content": {
+          "width": "medium",
+          "blocks": [
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "Ne pronalazite Tronošu u svom gradu?"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Javite nam gde biste voleli da je pronađete. Vaš upit nam pomaže da bolje razumemo gde postoji interesovanje za Tronošu."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "link",
+                  "text": "Pošaljite upit o dostupnosti",
+                  "pageId": "contact"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

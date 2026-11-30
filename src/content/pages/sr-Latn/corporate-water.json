@@ -1,0 +1,69 @@
+{
+  "id": "corporate-water",
+  "slug": "za-partnere/voda-za-kompanije",
+  "status": "published",
+  "seo": {
+    "title": "Voda za kompanije i kancelarije | Tronoša",
+    "description": "Upoznajte mogućnosti nabavke Tronoše za kancelarije, poslovne prostore i događaje, uključujući pakovanje od 15 litara.",
+    "canonical": null,
+    "index": true,
+    "follow": true
+  },
+  "content": {
+    "sections": [
+      {
+        "id": "corporate-water-hero",
+        "type": "text-hero",
+        "content": {
+          "title": "Za radne dane koji imaju svoj ritam.",
+          "description": "Sastanci, pauze, posete i dani koji se produže. Voda je jedna od onih malih stvari o kojima ne želite stalno da razmišljate. Zato je važno da odaberete pakovanja koja odgovaraju prostoru i ljudima koji ih koriste.",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "corporate-water-statement",
+        "type": "editorial-statement",
+        "content": {
+          "layout": "panel",
+          "title": "Za kancelarije, timove i događaje",
+          "description": "Manja pakovanja mogu biti praktična za sastanke, goste i događaje, dok je format od 15 litara namenjen potrebama većeg broja korisnika. Razgovarajmo o tome šta odgovara vašem prostoru i potrošnji."
+        }
+      },
+      {
+        "id": "corporate-water-business-inquiry",
+        "type": "business-inquiry-form",
+        "content": {
+          "title": "Dogovor počinje vašim potrebama",
+          "description": "Pošaljite nam lokaciju, okvirnu potrošnju i željena pakovanja. Na osnovu toga možemo razmotriti mogućnosti nabavke i uslove isporuke.",
+          "partnershipType": "corporate-water",
+          "anchorId": "business-inquiry"
+        }
+      },
+      {
+        "id": "corporate-water-faq",
+        "type": "faq",
+        "content": {
+          "title": "Najčešća pitanja",
+          "items": [
+            {
+              "question": "Kome je namenjena voda za kompanije?",
+              "answer": "Kancelarijama, poslovnim prostorima, timovima i organizatorima događaja."
+            },
+            {
+              "question": "Kako da odaberem odgovarajuće pakovanje?",
+              "answer": "Izbor zavisi od prostora, broja korisnika i okvirne potrošnje. O odgovarajućim pakovanjima možemo razgovarati na osnovu vaših potreba."
+            },
+            {
+              "question": "Koje informacije treba da navedem u upitu?",
+              "answer": "Lokaciju, okvirnu potrošnju, željena pakovanja, učestalost nabavke i kontakt podatke."
+            },
+            {
+              "question": "Kako se dogovaraju uslovi isporuke?",
+              "answer": "Mogućnosti nabavke i uslovi isporuke razmatraju se na osnovu lokacije i potreba navedenih u poslovnom upitu."
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

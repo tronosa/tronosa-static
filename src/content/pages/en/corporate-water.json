@@ -1,0 +1,69 @@
+{
+  "id": "corporate-water",
+  "slug": "for-partners/water-for-businesses",
+  "status": "published",
+  "seo": {
+    "title": "Water for Businesses and Offices | Tronoša",
+    "description": "Explore Tronoša purchasing options for offices, business premises and events, including the 15-litre format.",
+    "canonical": null,
+    "index": true,
+    "follow": true
+  },
+  "content": {
+    "sections": [
+      {
+        "id": "corporate-water-hero",
+        "type": "text-hero",
+        "content": {
+          "title": "For working days with a rhythm of their own.",
+          "description": "Meetings, breaks, visits and days that run a little longer. Water is one of those small things you do not want to think about constantly. That is why choosing packaging formats suited to your space and the people using them is important.",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "corporate-water-statement",
+        "type": "editorial-statement",
+        "content": {
+          "layout": "panel",
+          "title": "For offices, teams and events",
+          "description": "Smaller packaging formats can be practical for meetings, guests and events, while the 15-litre format is intended for the needs of a larger number of users. Let us discuss what suits your space and consumption."
+        }
+      },
+      {
+        "id": "corporate-water-business-inquiry",
+        "type": "business-inquiry-form",
+        "content": {
+          "title": "An agreement begins with your needs",
+          "description": "Send us your location, estimated consumption and preferred packaging formats. Based on this, we can consider purchasing options and delivery terms.",
+          "partnershipType": "corporate-water",
+          "anchorId": "business-inquiry"
+        }
+      },
+      {
+        "id": "corporate-water-faq",
+        "type": "faq",
+        "content": {
+          "title": "Frequently asked questions",
+          "items": [
+            {
+              "question": "Who is water for businesses intended for?",
+              "answer": "Offices, business premises, teams and event organisers."
+            },
+            {
+              "question": "How do I choose a suitable packaging format?",
+              "answer": "The choice depends on your space, number of users and estimated consumption. Suitable packaging formats can be discussed based on your needs."
+            },
+            {
+              "question": "What information should I include in my inquiry?",
+              "answer": "Your location, estimated consumption, preferred packaging formats, purchasing frequency and contact details."
+            },
+            {
+              "question": "How are delivery terms arranged?",
+              "answer": "Purchasing options and delivery terms are considered based on the location and requirements provided in the business inquiry."
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

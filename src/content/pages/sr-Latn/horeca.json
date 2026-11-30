@@ -1,0 +1,82 @@
+{
+  "id": "horeca",
+  "slug": "za-partnere/horeca",
+  "status": "published",
+  "seo": {
+    "title": "Tronoša za HoReCa | Voda za restorane i hotele",
+    "description": "Tronoša za ugostiteljske objekte: upoznajte ponudu vode i pošaljite upit za saradnju.",
+    "canonical": null,
+    "index": true,
+    "follow": true
+  },
+  "content": {
+    "sections": [
+      {
+        "id": "horeca-hero",
+        "type": "text-hero",
+        "content": {
+          "title": "Detalj koji pripada dobrom stolu.",
+          "description": "Gost možda neće zapamtiti svaki detalj posete, ali će zapamtiti kako se osećao. Od prvog do poslednjeg gutljaja, pažljivo odabrani proizvodi doprinose iskustvu koje stvarate. Tronoša je prirodna izvorska voda sa jasnim poreklom i karakterom.",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "horeca-statement",
+        "type": "editorial-statement",
+        "content": {
+          "layout": "columns",
+          "title": "Za različite načine gostoprimstva",
+          "items": [
+            {
+              "title": "Restorani i kafići",
+              "description": "Negazirana i gazirana voda uz obrok, kafu ili razgovor."
+            },
+            {
+              "title": "Hoteli i smeštaj",
+              "description": "Pakovanja prema potrebama gostiju i prostora."
+            },
+            {
+              "title": "Događaji i ketering",
+              "description": "Voda kao deo dobro organizovanog susreta."
+            }
+          ]
+        }
+      },
+      {
+        "id": "horeca-business-inquiry",
+        "type": "business-inquiry-form",
+        "content": {
+          "title": "Ponuda prilagođena vašem objektu",
+          "description": "Zanima vas koji formati odgovaraju vašem načinu posluživanja? Pošaljite nam osnovne informacije o objektu i potrebama, kako bismo razmotrili dostupne proizvode i uslove saradnje.",
+          "partnershipType": "horeca",
+          "anchorId": "business-inquiry"
+        }
+      },
+      {
+        "id": "horeca-faq",
+        "type": "faq",
+        "content": {
+          "title": "Najčešća pitanja",
+          "items": [
+            {
+              "question": "Kome je namenjena HoReCa ponuda?",
+              "answer": "Restoranima, kafićima, hotelima, drugim ugostiteljskim objektima i organizatorima događaja."
+            },
+            {
+              "question": "Da li su dostupne gazirana i negazirana voda?",
+              "answer": "U ponudi Tronoše su obe varijante. O dostupnim pakovanjima za vaš objekat možemo razgovarati na osnovu poslovnog upita."
+            },
+            {
+              "question": "Koje informacije treba da navedem u upitu?",
+              "answer": "Tip objekta, lokaciju, okvirnu količinu, željena pakovanja i kontakt podatke."
+            },
+            {
+              "question": "Kako mogu da saznam uslove saradnje?",
+              "answer": "Pošaljite poslovni upit kako bismo razmotrili dostupne proizvode i mogućnosti saradnje za vaš objekat."
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
