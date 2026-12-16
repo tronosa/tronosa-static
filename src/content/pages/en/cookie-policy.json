@@ -1,0 +1,641 @@
+{
+  "id": "cookie-policy",
+  "slug": "cookie-policy",
+  "status": "published",
+  "seo": {
+    "title": "Cookie Policy | Tronoša",
+    "description": "Information about the use of cookies and similar technologies on the Tronoša website.",
+    "canonical": null,
+    "index": false,
+    "follow": true
+  },
+  "content": {
+    "sections": [
+      {
+        "id": "cookie-policy-hero",
+        "type": "text-hero",
+        "content": {
+          "title": "Cookie Policy",
+          "description": "Last updated: 12 October 2026.",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "cookie-policy-content",
+        "type": "content-section",
+        "content": {
+          "width": "medium",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "This Cookie Policy explains how the website "
+                },
+                {
+                  "type": "external-link",
+                  "text": "www.tronosa.com",
+                  "href": "https://www.tronosa.com",
+                  "newTab": false
+                },
+                {
+                  "text": " uses cookies and similar technologies, the purposes for which they are used and how you can manage your preferences."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "1. What are cookies?"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Cookies are small text files that a website may store on your computer, mobile phone or other device when you visit it."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Cookies and similar technologies may enable the proper operation of the website, remember certain preferences, analyse website usage and provide other functionality."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "2. Types of cookies"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Depending on the functionality of the website, cookies may be divided into the following categories."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "Necessary cookies"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "These cookies enable essential website functionality, security and the provision of services that you have explicitly requested."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Prior consent is not required for the use of strictly necessary cookies."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "Functional cookies"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "These cookies enable additional functionality and remember certain user preferences."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "When they are not necessary for providing an explicitly requested service, they are used on the basis of your consent."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "Analytics cookies"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "These cookies enable an understanding of how visitors use the website, including visits to individual pages and interactions with content."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "This data may be used to improve content, functionality and the user experience."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Analytics cookies are used on the basis of your prior consent."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "Marketing cookies"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "These cookies may be used to measure the effectiveness of marketing campaigns, display more relevant advertisements and associate activities across different digital platforms."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Marketing cookies are used exclusively after you have given your prior consent."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "3. Cookies and services we use"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Our website does not use its own cookies for analytics, advertising or visitor tracking."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "We do not set our own cookies during regular browsing of website content."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "To protect contact forms against automated inquiries and misuse, we use the external hCaptcha service. The following cookies may be set when this service is activated and used."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "__cf_bm"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "text": "Service provider: Cloudflare, as part of the hCaptcha service"
+                  }
+                ],
+                [
+                  {
+                    "text": "Domain: .hcaptcha.com"
+                  }
+                ],
+                [
+                  {
+                    "text": "Purpose: Detection of automated activity and protection against bots."
+                  }
+                ],
+                [
+                  {
+                    "text": "Category: Security cookie."
+                  }
+                ],
+                [
+                  {
+                    "text": "Observed retention period: 30 minutes."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "__cflb"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "text": "Service provider: Cloudflare, as part of the hCaptcha service"
+                  }
+                ],
+                [
+                  {
+                    "text": "Domain: api.hcaptcha.com"
+                  }
+                ],
+                [
+                  {
+                    "text": "Purpose: Server load balancing and maintaining stable communication with the service."
+                  }
+                ],
+                [
+                  {
+                    "text": "Category: Technical cookie."
+                  }
+                ],
+                [
+                  {
+                    "text": "Observed retention period: 30 minutes."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "hmt_id"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "text": "Service provider: hCaptcha"
+                  }
+                ],
+                [
+                  {
+                    "text": "Domain: api.hcaptcha.com"
+                  }
+                ],
+                [
+                  {
+                    "text": "Purpose: Anonymous service-related statistics and technical functionality, including accessibility support, according to the service provider's documentation."
+                  }
+                ],
+                [
+                  {
+                    "text": "Category: Functional and technical cookie."
+                  }
+                ],
+                [
+                  {
+                    "text": "Observed retention period: 30 days."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Additional information about cookies and data processing practices is available in the service providers' privacy policies:"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "external-link",
+                  "text": "https://www.hcaptcha.com/privacy",
+                  "href": "https://www.hcaptcha.com/privacy",
+                  "newTab": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "external-link",
+                  "text": "https://www.cloudflare.com/privacypolicy/",
+                  "href": "https://www.cloudflare.com/privacypolicy/",
+                  "newTab": false
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "Other external services"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "We also use the following services to operate the website:"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "text": "Netlify — website hosting and content delivery."
+                  }
+                ],
+                [
+                  {
+                    "text": "ImageKit — optimisation and delivery of photographs and other media content."
+                  }
+                ],
+                [
+                  {
+                    "text": "OpenFreeMap — display of the interactive points-of-sale map."
+                  }
+                ],
+                [
+                  {
+                    "text": "Web3Forms — technical processing and forwarding of inquiries."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "During the technical assessment, no cookies were identified as being set by these services within the tested functionality."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The use of external services may involve the processing of technical data necessary for the provision of their services."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Additional information is available in our "
+                },
+                {
+                  "type": "link",
+                  "pageId": "privacy-policy",
+                  "text": "Privacy Policy"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "4. Third-party cookies"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Certain website functionality may include services provided by external providers, such as interactive maps, embedded video content, contact form protection systems, analytics or marketing services."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "These services may use their own cookies or similar technologies."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Information about the specific services we use, their purposes and privacy policies is available in the list of cookies on this page."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "5. Managing consent"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The website currently does not use separate analytics or marketing systems to track visitors."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Cookies that require consent will not be activated before you provide the appropriate consent."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "If we introduce additional cookies that require consent, we will enable you to accept or reject their use, change your preferences or withdraw previously granted consent."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Withdrawal of consent does not affect the lawfulness of previous data processing."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "6. Browser settings"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "You can also manage cookies through your browser settings."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Most internet browsers allow you to view, block and delete stored cookies."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Please note that blocking strictly necessary cookies may affect the operation of certain parts of the website."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "7. Personal data protection"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Where personal data is processed through cookies or similar technologies, such processing is carried out in accordance with the Law on Personal Data Protection of the Republic of Serbia."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Additional information about data processing, user rights and the controller's contact details is available in our "
+                },
+                {
+                  "type": "link",
+                  "pageId": "privacy-policy",
+                  "text": "Privacy Policy"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "8. Changes to the Cookie Policy"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "This Cookie Policy may be updated as a result of changes to legal regulations, website functionality or the services we use."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The current version will always be available on this website."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "9. Contact"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "For additional information about the use of cookies and privacy protection, you may contact us by e-mail at tronosavoda@gmail.com"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

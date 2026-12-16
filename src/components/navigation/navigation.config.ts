@@ -49,12 +49,6 @@ export const navigationItems = [
         icon: "utensils",
       },
       {
-        id: "private-label",
-        translationKey: "privateLabel",
-        descriptionKey: "privateLabel",
-        icon: "tag",
-      },
-      {
         id: "corporate-water",
         translationKey: "corporateWater",
         descriptionKey: "corporateWater",

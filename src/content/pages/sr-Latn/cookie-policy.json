@@ -1,0 +1,641 @@
+{
+  "id": "cookie-policy",
+  "slug": "politika-kolacica",
+  "status": "published",
+  "seo": {
+    "title": "Politika kolačića | Tronoša",
+    "description": "Informacije o korišćenju kolačića i sličnih tehnologija na internet stranici Tronoša.",
+    "canonical": null,
+    "index": false,
+    "follow": true
+  },
+  "content": {
+    "sections": [
+      {
+        "id": "cookie-policy-hero",
+        "type": "text-hero",
+        "content": {
+          "title": "Politika kolačića",
+          "description": "Poslednje ažuriranje: 12.10.2026.",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "cookie-policy-content",
+        "type": "content-section",
+        "content": {
+          "width": "medium",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Ova Politika kolačića objašnjava na koji način internet stranica "
+                },
+                {
+                  "type": "external-link",
+                  "text": "www.tronosa.com",
+                  "href": "https://www.tronosa.com",
+                  "newTab": false
+                },
+                {
+                  "text": " koristi kolačiće i slične tehnologije, u koje svrhe se oni koriste i kako možete upravljati svojim podešavanjima."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "1. Šta su kolačići?"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Kolačići (engl. cookies) su male tekstualne datoteke koje internet stranica može sačuvati na vašem računaru, mobilnom telefonu ili drugom uređaju prilikom posete."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Kolačići i slične tehnologije mogu omogućiti pravilno funkcionisanje internet stranice, pamćenje određenih podešavanja, analizu korišćenja sajta i druge funkcionalnosti."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "2. Vrste kolačića"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "U zavisnosti od funkcionalnosti internet stranice, kolačići se mogu svrstati u sledeće kategorije."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "Neophodni kolačići"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Ovi kolačići omogućavaju osnovne funkcionalnosti internet stranice, njenu bezbednost i pružanje usluga koje ste izričito zatražili."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Za korišćenje strogo neophodnih kolačića nije potreban prethodni pristanak."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "Funkcionalni kolačići"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Omogućavaju dodatne funkcionalnosti i pamćenje određenih korisničkih podešavanja."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Kada nisu neophodni za pružanje izričito zatražene usluge, koriste se na osnovu vašeg pristanka."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "Analitički kolačići"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Omogućavaju razumevanje načina na koji posetioci koriste internet stranicu, uključujući posećenost pojedinih stranica i interakciju sa sadržajem."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Ovi podaci mogu se koristiti za unapređenje sadržaja, funkcionalnosti i korisničkog iskustva."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Analitički kolačići koriste se na osnovu vašeg prethodnog pristanka."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "Marketinški kolačići"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Mogu se koristiti za merenje uspešnosti marketinških kampanja, prikazivanje relevantnijih oglasa i povezivanje aktivnosti na različitim digitalnim platformama."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Marketinški kolačići koriste se isključivo nakon vašeg prethodnog pristanka."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "3. Kolačići i servisi koje koristimo"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Naša internet stranica ne koristi sopstvene kolačiće za analitiku, oglašavanje ili praćenje posetilaca."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Prilikom redovnog pregledanja sadržaja internet stranice ne postavljamo sopstvene kolačiće."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Za zaštitu kontakt formi od automatizovanih upita i zloupotreba koristimo eksterni servis hCaptcha. Prilikom aktivacije i korišćenja ovog servisa mogu se postaviti sledeći kolačići."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "__cf_bm"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "text": "Pružalac usluge: Cloudflare, u okviru hCaptcha servisa"
+                  }
+                ],
+                [
+                  {
+                    "text": "Domen: .hcaptcha.com"
+                  }
+                ],
+                [
+                  {
+                    "text": "Svrha: Prepoznavanje automatizovanih aktivnosti i zaštita od botova."
+                  }
+                ],
+                [
+                  {
+                    "text": "Kategorija: Bezbednosni kolačić."
+                  }
+                ],
+                [
+                  {
+                    "text": "Uočeni period čuvanja: 30 minuta."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "__cflb"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "text": "Pružalac usluge: Cloudflare, u okviru hCaptcha servisa"
+                  }
+                ],
+                [
+                  {
+                    "text": "Domen: api.hcaptcha.com"
+                  }
+                ],
+                [
+                  {
+                    "text": "Svrha: Balansiranje serverskog opterećenja i održavanje stabilnosti komunikacije sa servisom."
+                  }
+                ],
+                [
+                  {
+                    "text": "Kategorija: Tehnički kolačić."
+                  }
+                ],
+                [
+                  {
+                    "text": "Uočeni period čuvanja: 30 minuta."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "hmt_id"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "text": "Pružalac usluge: hCaptcha"
+                  }
+                ],
+                [
+                  {
+                    "text": "Domen: api.hcaptcha.com"
+                  }
+                ],
+                [
+                  {
+                    "text": "Svrha: Anonimna statistika vezana za funkcionisanje servisa i tehničke funkcionalnosti, uključujući podršku pristupačnosti, prema dokumentaciji pružaoca usluge."
+                  }
+                ],
+                [
+                  {
+                    "text": "Kategorija: Funkcionalni i tehnički kolačić."
+                  }
+                ],
+                [
+                  {
+                    "text": "Uočeni period čuvanja: 30 dana."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Dodatne informacije o kolačićima i načinu obrade podataka dostupne su u politikama privatnosti pružalaca usluga:"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "external-link",
+                  "text": "https://www.hcaptcha.com/privacy",
+                  "href": "https://www.hcaptcha.com/privacy",
+                  "newTab": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "external-link",
+                  "text": "https://www.cloudflare.com/privacypolicy/",
+                  "href": "https://www.cloudflare.com/privacypolicy/",
+                  "newTab": false
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "Ostali eksterni servisi"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Za funkcionisanje internet stranice koristimo i sledeće servise:"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "text": "Netlify — hosting i isporuka sadržaja internet stranice."
+                  }
+                ],
+                [
+                  {
+                    "text": "ImageKit — optimizacija i isporuka fotografija i drugih medijskih sadržaja."
+                  }
+                ],
+                [
+                  {
+                    "text": "OpenFreeMap — prikaz interaktivne mape prodajnih mesta."
+                  }
+                ],
+                [
+                  {
+                    "text": "Web3Forms — tehnička obrada i prosleđivanje upita."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Tokom sprovedene tehničke provere nije utvrđeno postavljanje kolačića od strane ovih servisa u testiranim funkcionalnostima."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Korišćenje eksternih servisa može podrazumevati obradu tehničkih podataka potrebnih za pružanje njihovih usluga."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Dodatne informacije dostupne su u našoj "
+                },
+                {
+                  "type": "link",
+                  "pageId": "privacy-policy",
+                  "text": "Politici privatnosti"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "4. Kolačići trećih strana"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Određene funkcionalnosti internet stranice mogu uključivati usluge eksternih pružalaca, kao što su interaktivne mape, ugrađeni video-sadržaji, sistemi za zaštitu kontakt formi, analitički ili marketinški servisi."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Ovi servisi mogu koristiti sopstvene kolačiće ili slične tehnologije."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Informacije o konkretnim servisima koje koristimo, njihovim svrhama i politikama privatnosti dostupne su u listi kolačića na ovoj stranici."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "5. Upravljanje pristankom"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Internet stranica trenutno ne koristi zasebne analitičke ili marketinške sisteme za praćenje posetilaca."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Kolačići koji zahtevaju pristanak neće biti aktivirani pre nego što date odgovarajući pristanak."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Ukoliko uvedemo dodatne kolačiće koji zahtevaju pristanak, omogući ćemo vam da prihvatite ili odbijete njihovo korišćenje, promenite svoja podešavanja ili povučete prethodno dati pristanak."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Povlačenje pristanka ne utiče na zakonitost prethodne obrade podataka."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "6. Podešavanja internet pretraživača"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Kolačićima možete upravljati i putem podešavanja internet pretraživača."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Većina internet pretraživača omogućava pregled, blokiranje i brisanje sačuvanih kolačića."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Imajte u vidu da blokiranje strogo neophodnih kolačića može uticati na funkcionisanje određenih delova internet stranice."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "7. Zaštita podataka o ličnosti"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Ukoliko se putem kolačića ili sličnih tehnologija obrađuju podaci o ličnosti, njihova obrada vrši se u skladu sa Zakonom o zaštiti podataka o ličnosti Republike Srbije."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Dodatne informacije o obradi podataka, pravima korisnika i kontakt podacima rukovaoca dostupne su u našoj "
+                },
+                {
+                  "type": "link",
+                  "pageId": "privacy-policy",
+                  "text": "Politici privatnosti"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "8. Izmene Politike kolačića"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Ova Politika kolačića može biti ažurirana usled promena zakonskih propisa, tehničkih funkcionalnosti sajta ili servisa koje koristimo."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Aktuelna verzija uvek će biti dostupna na ovoj internet stranici."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "9. Kontakt"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Za dodatne informacije o korišćenju kolačića i zaštiti privatnosti možete nam se obratiti putem e-mail adrese tronosavoda@gmail.com"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

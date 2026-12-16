@@ -16,6 +16,7 @@ import {
 import type HCaptchaInstance from "@hcaptcha/react-hcaptcha";
 
 import { Button } from "@/components/ui/Button";
+import { ContactCaptchaActivation } from "../ContactForm/ContactCaptchaActivation";
 
 import {
   BUSINESS_INQUIRY_LIMITS,
@@ -240,8 +241,6 @@ export function BusinessInquiryFormClient({
     field: Field,
     value: BusinessInquiryValues[Field],
   ) {
-    requestCaptcha();
-
     setValues((previous) => ({
       ...previous,
       [field]: value,
@@ -287,14 +286,12 @@ export function BusinessInquiryFormClient({
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
 
-    if (!isHydrated || !configured || submittingRef.current) {
+    if (!isHydrated || !configured || submittingRef.current || !captchaToken) {
       return;
     }
 
     submittingRef.current = true;
     focusTargetRef.current = null;
-
-    requestCaptcha();
 
     setIsValidating(true);
     setStatus("idle");
@@ -466,7 +463,6 @@ export function BusinessInquiryFormClient({
       method="post"
       noValidate
       onSubmit={handleSubmit}
-      onFocusCapture={requestCaptcha}
       aria-label={labels.submit}
       aria-busy={isBusy}
       data-business-inquiry-client
@@ -689,8 +685,11 @@ export function BusinessInquiryFormClient({
             {labels.captcha.label}
           </p>
 
-          <div className="min-h-36 min-w-0" inert={isBusy}>
-            {captchaRequested && (
+          <div
+            className={captchaRequested ? "min-h-36 min-w-0" : "min-w-0"}
+            inert={isBusy}
+          >
+            {captchaRequested ? (
               <ContactCaptcha
                 captchaRef={captchaRef}
                 sitekey={CONTACT_HCAPTCHA_SITE_KEY}
@@ -702,6 +701,11 @@ export function BusinessInquiryFormClient({
                 onExpire={handleCaptchaExpire}
                 onChalExpired={handleCaptchaExpire}
                 onError={handleCaptchaError}
+              />
+            ) : (
+              <ContactCaptchaActivation
+                disabled={disabled}
+                onActivate={requestCaptcha}
               />
             )}
           </div>
@@ -725,7 +729,7 @@ export function BusinessInquiryFormClient({
           variant="primary"
           size="lg"
           arrow={false}
-          disabled={disabled}
+          disabled={disabled || !captchaToken}
           aria-busy={isBusy}
           className="w-full sm:w-auto"
         >

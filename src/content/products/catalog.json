@@ -1,5 +1,23 @@
 [
   {
+    "id": "still-250ml",
+    "category": "still",
+    "waterType": "still",
+    "volumeMl": 250,
+    "status": "draft",
+    "image": {
+      "src": "/products/still-water-250ml.webp",
+      "width": 600,
+      "height": 1200
+    },
+    "appearance": {
+      "backgroundColor": "#E5EEE7",
+      "accentColor": "#244D39"
+    },
+    "featured": false,
+    "sortOrder": 5
+  },
+  {
     "id": "still-500ml",
     "category": "still",
     "waterType": "still",
@@ -96,7 +114,7 @@
     "volumeMl": 18900,
     "status": "draft",
     "image": {
-      "src": "/products/still-water-189000ml.webp",
+      "src": "/products/still-water-18900ml.webp",
       "width": 600,
       "height": 1200
     },
@@ -106,6 +124,24 @@
     },
     "featured": false,
     "sortOrder": 60
+  },
+  {
+    "id": "sparkling-250ml",
+    "category": "sparkling",
+    "waterType": "sparkling",
+    "volumeMl": 250,
+    "status": "draft",
+    "image": {
+      "src": "/products/sparkling-water-250ml.webp",
+      "width": 600,
+      "height": 1200
+    },
+    "appearance": {
+      "backgroundColor": "#DCEBF0",
+      "accentColor": "#214C60"
+    },
+    "featured": false,
+    "sortOrder": 65
   },
   {
     "id": "sparkling-500ml",

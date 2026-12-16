@@ -15,8 +15,8 @@
         "type": "image-hero",
         "content": {
           "eyebrow": "Naša priča",
-          "title": "Ime koje nosi jedan kraj.",
-          "description": "Tronoša nije ime izabrano da lepo zvuči na etiketi. Ono nas vraća mestu kojem pripadamo: kraju šuma, izvora, kamenih staza i priča koje se prenose generacijama. Tu počinje i naša priča.",
+          "title": "Ime koje u sebi nosi čitav jedan kraj.",
+          "description": "Ime Tronoša nismo birali da lepo zvuči na etiketi. Ono nas vraća mestu kojem pripadamo: kraju šuma, izvora, zemljanih staza posutih lišćem i priča koje se prenose generacijama. Tu počinje i naša priča.",
           "image": {
             "alt": "",
             "desktop": {
@@ -34,7 +34,8 @@
           "eyebrow": "Poreklo",
           "title": "Devet Jugovića",
           "paragraphs": [
-            "U Koreniti, u okolini Loznice, nalazi se izvorište Devet Jugovića, odakle dolazi Tronoša. Njegovo ime povezuje nas sa kulturnim pamćenjem ovog kraja. U njemu se susreću stvarno geografsko poreklo vode i predanja koja su oblikovala identitet mesta."
+            "U mestu Korenita, nadomak Loznice, nalazi se izvorište Devet Jugovića, odakle dolazi Tronoša. U njemu se susreću stvarno geografsko poreklo vode i predanja koja su oblikovala identitet mesta.",
+            "Izvor krasi upečatljiva česma sa deset glava – deset slapova – koje simbolizuju devet braće Jugovića i njihovog oca, Jug Bogdana. Prema predanju, ovu česmu su podigli Jugovići 1388. godine u slavu Bogu pred odlazak u Kosovski boj. Česma je vekovima nadograđivana i ulepšavana. Danas uz nju postoji i kapela svetog Pantelejmona, pa prolaznici i posetioci, pored okrepe za telo na izvoru, mogu pronaći i okrepu za dušu."
           ],
           "statement": "Priroda ovde nije scenografija našeg brenda. Ona je njegovo polazište.",
           "primaryImage": {
@@ -74,7 +75,7 @@
             }
           },
           "paragraphs": [
-            "Manastir Tronoša i predanja o Jug Bogdanu i njegovim sinovima deo su kulturnog nasleđa ovog područja. Priče o njima pripadaju svetu predanja, ali njihovo mesto u pamćenju ljudi sasvim je stvarno.",
+            "Manastir Tronoša i predanja o Jug Bogdanu i njegovim sinovima deo su kulturnog nasleđa ovog područja. Iako priče o njima pripadaju svetu predanja, njihovo mesto u pamćenju ljudi sasvim je stvarno.",
             "Za nas je to podsetnik da se vrednost jednog kraja ne meri samo onim što iz njega uzimamo, već i onim što umemo da sačuvamo."
           ],
           "appearance": {
@@ -90,8 +91,8 @@
           "eyebrow": "Ljudi i zajednica",
           "title": "Ljudi iza imena",
           "paragraphs": [
-            "Tronoša danas živi kroz rad ljudi koji je proizvode, partnera koji je predstavljaju i onih koji je biraju.",
-            "Naša namera je da vodu poznatog porekla približimo novim ljudima, ne gubeći vezu sa mestom iz kojeg dolazimo."
+            "Tronoša danas živi kroz rad ljudi koji je proizvode, partnera koji je predstavljaju i svih vas koji je svakodnevno birate. Postavili smo sebi cilj da ovo blago našeg lozničkog približimo novim ljudima, širom naše zemlje, ali čuvajući vezu sa mestom iz kojeg dolazimo.",
+            "Svakodnevnim odabirom vode Tronoša pomažete nam u ovoj misiji. Hvala vam na tome!"
           ],
           "images": [
             {

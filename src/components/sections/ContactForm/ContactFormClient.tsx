@@ -14,6 +14,7 @@ import {
 import type HCaptchaInstance from "@hcaptcha/react-hcaptcha";
 
 import { Button } from "@/components/ui/Button";
+import { ContactCaptchaActivation } from "./ContactCaptchaActivation";
 
 import { CONTACT_HCAPTCHA_SITE_KEY } from "@/lib/contact/contact.public-config";
 import { CONTACT_LIMITS } from "@/lib/contact/contact.constants";
@@ -167,8 +168,6 @@ export function ContactFormClient({
   }
 
   function updateField(field: ContactField, value: string) {
-    requestCaptcha();
-
     setValues((previous) => ({
       ...previous,
       [field]: value,
@@ -215,11 +214,9 @@ export function ContactFormClient({
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
 
-    if (!isHydrated || !configured || submittingRef.current) {
+    if (!isHydrated || !configured || submittingRef.current || !captchaToken) {
       return;
     }
-
-    requestCaptcha();
 
     submittingRef.current = true;
     focusTargetRef.current = null;
@@ -391,7 +388,6 @@ export function ContactFormClient({
       method="post"
       noValidate
       onSubmit={handleSubmit}
-      onFocusCapture={requestCaptcha}
       aria-label={labels.submit}
       className={contactFormPanelVariants()}
     >
@@ -466,8 +462,11 @@ export function ContactFormClient({
             {labels.captcha.label}
           </p>
 
-          <div className="min-h-36 min-w-0" inert={isBusy}>
-            {captchaRequested && (
+          <div
+            className={captchaRequested ? "min-h-36 min-w-0" : "min-w-0"}
+            inert={isBusy}
+          >
+            {captchaRequested ? (
               <ContactCaptcha
                 captchaRef={captchaRef}
                 sitekey={CONTACT_HCAPTCHA_SITE_KEY}
@@ -479,6 +478,11 @@ export function ContactFormClient({
                 onExpire={handleCaptchaExpire}
                 onError={handleCaptchaError}
                 onChalExpired={handleCaptchaExpire}
+              />
+            ) : (
+              <ContactCaptchaActivation
+                disabled={disabled}
+                onActivate={requestCaptcha}
               />
             )}
           </div>
@@ -500,7 +504,7 @@ export function ContactFormClient({
           variant="outline"
           size="lg"
           arrow={!isBusy}
-          disabled={disabled}
+          disabled={disabled || !captchaToken}
           aria-busy={isBusy}
           className="w-full sm:w-auto"
         >

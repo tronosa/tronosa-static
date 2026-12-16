@@ -1,0 +1,912 @@
+{
+  "id": "privacy-policy",
+  "slug": "privacy-policy",
+  "status": "published",
+  "seo": {
+    "title": "Privacy Policy | Tronoša",
+    "description": "Information about the processing and protection of personal data when using the Tronoša website.",
+    "canonical": null,
+    "index": false,
+    "follow": true
+  },
+  "content": {
+    "sections": [
+      {
+        "id": "privacy-policy-hero",
+        "type": "text-hero",
+        "content": {
+          "title": "Privacy Policy",
+          "description": "Last updated: 12 October 2026.",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "privacy-policy-content",
+        "type": "content-section",
+        "content": {
+          "width": "medium",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "We respect your privacy and handle the personal data you entrust to us when using the website "
+                },
+                {
+                  "type": "external-link",
+                  "text": "www.tronosa.com",
+                  "href": "https://www.tronosa.com",
+                  "newTab": false
+                },
+                {
+                  "text": " responsibly."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "This Privacy Policy explains what data we collect, the purposes for which we use it, how we process and store it, and what rights you have regarding the processing of your personal data."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "We process personal data in accordance with the Law on Personal Data Protection of the Republic of Serbia (Official Gazette of the Republic of Serbia, No. 87/2018) and other applicable regulations."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "1. Personal data controller"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The personal data controller is:"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "text": "Registered business name: PMV TRONOŠA KORENITA DOO"
+                  }
+                ],
+                [
+                  {
+                    "text": "Registered office: Stefana Tronoškog 28, 15302 Korenita"
+                  }
+                ],
+                [
+                  {
+                    "text": "Company registration number: 17430637"
+                  }
+                ],
+                [
+                  {
+                    "text": "Tax identification number: 102243401"
+                  }
+                ],
+                [
+                  {
+                    "text": "E-mail: tronosavoda@gmail.com"
+                  }
+                ],
+                [
+                  {
+                    "text": "Website: "
+                  },
+                  {
+                    "type": "external-link",
+                    "text": "www.tronosa.com",
+                    "href": "https://www.tronosa.com",
+                    "newTab": false
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "For any questions concerning the processing and protection of personal data, you may contact us by e-mail at tronosavoda@gmail.com"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "2. What data do we collect?"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "When you use our website, we may process data that you provide directly to us, as well as certain technical data generated while using the website."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Data you provide through contact forms or electronic mail may include:"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "text": "First and last name"
+                  }
+                ],
+                [
+                  {
+                    "text": "E-mail address"
+                  }
+                ],
+                [
+                  {
+                    "text": "Telephone number"
+                  }
+                ],
+                [
+                  {
+                    "text": "Company or organisation name"
+                  }
+                ],
+                [
+                  {
+                    "text": "City"
+                  }
+                ],
+                [
+                  {
+                    "text": "Subject and content of your inquiry"
+                  }
+                ],
+                [
+                  {
+                    "text": "Information about potential business cooperation, including the type of business cooperation"
+                  }
+                ],
+                [
+                  {
+                    "text": "Other data you choose to provide in your message"
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "When you visit the website, certain technical data may also be processed, such as your IP address, device and browser type, access time and other data necessary for the operation and security of the website."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Information about the use of cookies and similar technologies is available in our Cookie Policy."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "3. Purpose and legal basis for data processing"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "We process personal data for the purposes set out below."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "Communication with users"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "We use data to respond to questions, requests, comments and other inquiries you submit through contact forms or electronic mail."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The legal basis for processing is our legitimate interest in responding to received inquiries and ensuring appropriate communication with users."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "Business cooperation"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "We use data submitted through forms intended for business partners to consider cooperation opportunities, prepare offers and communicate about our products and services."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The legal basis for processing may be taking steps at the request of the data subject before entering into a contract, or our legitimate interest in establishing and maintaining business relationships."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "Website operation and security"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "We process certain technical data to maintain website functionality, prevent misuse and protect information systems."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The legal basis for processing is our legitimate interest in the secure and reliable operation of the website."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "Analytics and marketing"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "If we use analytics or marketing technologies that require consent, data is processed on the basis of your prior consent, which you can manage through the cookie settings."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "Compliance with legal obligations"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "We may process data when necessary to fulfil obligations prescribed by law."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "4. Data processing through contact forms"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "For the technical processing of data submitted through contact forms, we use the external service Web3Forms, operated by Web3Creative."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "This service enables the receipt, processing and forwarding of messages submitted through the website to the appropriate contact addresses."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Data submitted through contact forms may be temporarily stored on the service provider's infrastructure, in accordance with the configured retention periods and the service's terms of use."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Web3Forms processes data submitted through contact forms in its capacity as a data processor."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Additional information about the service provider's data processing practices is available at:"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "external-link",
+                  "text": "https://web3forms.com/privacy",
+                  "href": "https://web3forms.com/privacy",
+                  "newTab": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Please do not submit sensitive personal data, payment card details, passwords or other information that is not necessary for processing your inquiry through the contact forms."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "To protect contact forms against automated inquiries, unwanted messages and misuse, we use the hCaptcha service, operated by Intuition Machines, Inc."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "When using this service, technical data may be processed, including IP addresses, device and browser information, interaction data and data necessary to carry out security verification."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Additional information about data processing practices is available at:"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "external-link",
+                  "text": "https://www.hcaptcha.com/privacy",
+                  "href": "https://www.hcaptcha.com/privacy",
+                  "newTab": false
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "5. Data recipients"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Authorised persons within the company may have access to personal data to the extent necessary to process your request."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Data may also be available to external service providers that enable website operation, contact form processing, electronic communication, hosting and technical maintenance."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Data may be disclosed to competent public authorities when prescribed by law."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "We do not sell personal data to third parties."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "We use the following external technology services to operate the website:"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "text": "Netlify — website hosting and content delivery."
+                  }
+                ],
+                [
+                  {
+                    "text": "ImageKit — optimisation and delivery of photographs and other media content."
+                  }
+                ],
+                [
+                  {
+                    "text": "OpenFreeMap — display of the interactive points-of-sale map."
+                  }
+                ],
+                [
+                  {
+                    "text": "Web3Forms — technical processing and forwarding of inquiries."
+                  }
+                ],
+                [
+                  {
+                    "text": "hCaptcha — security verification and contact form protection."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "When using these services, technical data necessary to provide their functionality may be processed."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "6. International data transfers"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The use of external technology services, including Web3Forms, may involve the processing and storage of data outside the territory of the Republic of Serbia, including infrastructure in the United States of America and other countries in which service providers operate."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Information about the safeguards applied and how you can obtain a copy of them is available upon request through the contact address specified in this Policy."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "7. Data retention period"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "We retain personal data only for as long as necessary to fulfil the purpose for which it was collected, or in accordance with applicable legal obligations."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Data submitted through contact forms is stored in the Web3Forms system for a period of 30 days."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "We retain data forwarded to our e-mail addresses for 60 days."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "If communication leads to the establishment of business cooperation, relevant data may be retained for the duration of the business relationship and after its termination, in accordance with legal obligations and the need to exercise or protect legal claims."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "8. Data security"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "We apply appropriate technical and organisational measures to protect personal data against unauthorised access, loss, alteration, misuse or unauthorised disclosure."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Access to data is restricted to persons who need it to carry out business activities and provide the relevant services."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "9. Your rights"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "In accordance with the Law on Personal Data Protection, subject to the conditions prescribed by law, you have the right to:"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "text": "Request information about the processing of your data and access to that data"
+                  }
+                ],
+                [
+                  {
+                    "text": "Request the correction of inaccurate data or the completion of incomplete data"
+                  }
+                ],
+                [
+                  {
+                    "text": "Request the erasure of data"
+                  }
+                ],
+                [
+                  {
+                    "text": "Request the restriction of processing"
+                  }
+                ],
+                [
+                  {
+                    "text": "Object to data processing"
+                  }
+                ],
+                [
+                  {
+                    "text": "Request data portability"
+                  }
+                ],
+                [
+                  {
+                    "text": "Withdraw previously granted consent where processing is based on consent"
+                  }
+                ],
+                [
+                  {
+                    "text": "Lodge a complaint with the competent personal data protection authority"
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Withdrawal of consent does not affect the lawfulness of processing carried out before its withdrawal."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "To exercise your rights, you may contact us by e-mail at tronosavoda@gmail.com"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "We respond to requests within the time limits prescribed by law, generally within 30 days of receiving the request."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "You have the right to lodge a complaint with the Commissioner for Information of Public Importance and Personal Data Protection of the Republic of Serbia."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Website: "
+                },
+                {
+                  "type": "external-link",
+                  "text": "www.poverenik.rs",
+                  "href": "https://www.poverenik.rs",
+                  "newTab": false
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "10. Provision of data"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Providing data through contact forms is voluntary."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "However, certain data is necessary for us to respond to your inquiry or consider a request for business cooperation."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Mandatory fields are indicated in the relevant contact form."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "11. Automated decision-making"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "We do not use data submitted through contact forms for automated decision-making that produces legal or similarly significant effects on users."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "12. Privacy of minors"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Our website is not intended to collect children's personal data."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Contact forms and business cooperation forms are intended for adult users."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "If you believe that a minor has provided us with personal data without appropriate authorisation, you may contact us so that we can take appropriate measures."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "13. Links to other websites"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Our website may contain links to other websites, social networks and third-party services."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "We are not responsible for the privacy policies and data processing practices of websites that we do not operate."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "We recommend that you familiarise yourself with the privacy policies of those services before using them."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "14. Changes to the Privacy Policy"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "This Privacy Policy may be amended as a result of changes to legal regulations, the technical functionality of the website or data processing practices."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The current version of the Privacy Policy will always be available on this website, together with the date of its last update."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "15. Contact"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "For any questions, requests or additional information concerning personal data protection, you may contact us through:"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "E-mail: tronosavoda@gmail.com"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Address: Stefana Tronoškog 28, 15302 Korenita"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

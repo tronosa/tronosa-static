@@ -15,7 +15,7 @@
         "type": "image-hero",
         "content": {
           "title": "Freshness that brings the spring to mind.",
-          "description": "Some tastes are memorable from the very first sip. Tronoša is natural spring water from Korenita, near Loznica. Pleasant to drink, understated and carrying the character of the region it comes from.",
+          "description": "There are tastes you do not need much time to become familiar with in order to remember them. Tronoša is natural spring water from Korenita, a small, hidden place near Loznica. Pleasant to drink, understated and carrying the character of the region it comes from.\nIt springs from the monastery grounds, and we believe it holds centuries-old secrets, stories and memories from this region.",
           "image": {
             "alt": "",
             "desktop": {
@@ -46,7 +46,7 @@
         "content": {
           "title": "Taste is subjective. Origin is not.",
           "paragraphs": [
-            "What you experience in each sip is personal. What we know about our water begins in a specific place: the Devet Jugovića spring. That is why it matters to us that, alongside its familiar sense of freshness, you can also discover its origin."
+            "What you experience in each sip is personal. What we know about our water begins in a specific place: the Devet Jugovića spring. That is why it matters to us that, alongside its familiar sense of freshness, you also discover its origin."
           ],
           "mediaPosition": "left",
           "media": {
@@ -85,7 +85,7 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "The composition of water is part of its natural identity. We present information about the mineral composition of Tronoša clearly, so you can understand what you are choosing."
+                  "text": "The composition of water is part of its natural identity. Its authentic composition, directly from the spring and preserved in every bottle, is what we are proud of."
                 }
               ]
             }
@@ -111,7 +111,7 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "From the spring to the sealed packaging, quality is the responsibility of everyone involved in production. Technical and laboratory checks are part of the way we care for the product that carries our name."
+                  "text": "From the spring to the sealed packaging, quality is the responsibility of everyone involved in production. Technical and laboratory checks are part of the way we care for the product that carries our name every day."
                 }
               ]
             }
@@ -126,19 +126,41 @@
           "items": [
             {
               "question": "Where does Tronoša come from?",
-              "answer": "From the Devet Jugovića spring, in the Korenita area near Loznica."
+              "answer": "From the Devet Jugovića spring, beside the Tronoša Monastery, in Korenite near Loznica."
             },
             {
               "question": "Is Tronoša still or sparkling water?",
-              "answer": "Both varieties are available. You can explore the available packaging on the Products page."
+              "answer": "Both varieties are available. An overview of the available packaging can be found on the Products page."
             },
             {
-              "question": "Where can I check the mineral composition?",
-              "answer": "On the product label."
+              "question": "Where can I check the composition?",
+              "answer": "On the product label and in the table on this page."
             },
             {
               "question": "How should the water be stored?",
-              "answer": "Follow the instructions on the product label and keep the packaging away from direct sunlight and sources of heat."
+              "answer": "Follow the instructions on the product label and keep the packaging away from direct sunlight and sources of heat. Our customers have noticed that Tronoša stays cold and fresh longer than other waters on the market. Ideal as a summer refreshment."
+            },
+            {
+              "question": "Where can I buy Tronoša?",
+              "answer": "Explore our current points of sale or send us an enquiry."
+            }
+          ]
+        }
+      },
+      {
+        "id": "our-water-quality-policy",
+        "type": "content-section",
+        "content": {
+          "width": "medium",
+          "blocks": [
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "Quality Policy"
+                }
+              ]
             }
           ]
         }

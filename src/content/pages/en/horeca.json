@@ -16,7 +16,7 @@
         "type": "text-hero",
         "content": {
           "title": "A detail that belongs at a well-set table.",
-          "description": "Guests may not remember every detail of their visit, but they will remember how they felt. From the first sip to the last, carefully selected products contribute to the experience you create. Tronoša is natural spring water with a clear origin and character.",
+          "description": "Guests may not remember every detail of their visit, but they will remember how they felt. From the first sip to the last, carefully selected products contribute to the experience you create. Tronoša is natural spring water with a clear origin and character, but also an incredible freshness brought straight from the spring that remains in your memory for a long time.",
           "alignment": "center"
         }
       },
@@ -33,7 +33,7 @@
             },
             {
               "title": "Hotels and accommodation",
-              "description": "Packaging formats suited to the needs of guests and spaces."
+              "description": "Packaging formats suited to the needs of guests and spaces. The possibility of creating a Private Label range."
             },
             {
               "title": "Events and catering",
@@ -43,12 +43,39 @@
         }
       },
       {
+        "id": "private-label-introduction",
+        "type": "editorial-statement",
+        "content": {
+          "layout": "panel",
+          "eyebrow": "Private Label",
+          "title": "Your brand. Our conversation about water.",
+          "description": "From the label to the way the product reaches the customer, every detail speaks about your brand. If you are considering water under your own name, we invite you to discuss the possibilities for bringing it to life."
+        }
+      },
+      {
+        "id": "private-label-statement",
+        "type": "editorial-statement",
+        "content": {
+          "layout": "split",
+          "title": "From idea to a concrete inquiry",
+          "description": "Tell us what kind of product you envision, who it is intended for and the scale you are planning. Together, we will consider how to align your needs with the available manufacturing and technical capabilities."
+        }
+      },
+      {
+        "id": "private-label-inquiry-information",
+        "type": "editorial-statement",
+        "content": {
+          "layout": "split",
+          "title": "What would be helpful to know?",
+          "description": "The intended use of the product, preferred volume and water type, estimated quantity, market, timeframe and expectations regarding labels or packaging. If you do not have all the answers yet, an initial description of your idea is enough."
+        }
+      },
+      {
         "id": "horeca-business-inquiry",
         "type": "business-inquiry-form",
         "content": {
           "title": "An offer tailored to your establishment",
           "description": "Wondering which formats suit the way you serve your guests? Send us basic information about your establishment and its needs so we can consider available products and partnership terms.",
-          "partnershipType": "horeca",
           "anchorId": "business-inquiry"
         }
       },
@@ -73,6 +100,22 @@
             {
               "question": "How can I find out about partnership terms?",
               "answer": "Send a business inquiry so we can consider available products and partnership opportunities for your establishment."
+            },
+            {
+              "question": "Can I submit an inquiry about water under my own brand?",
+              "answer": "You can introduce your idea so we can consider the possibilities for bringing it to life."
+            },
+            {
+              "question": "Do I need a finished label design?",
+              "answer": "An initial description of your idea is enough for the first inquiry. Include your expectations regarding labels or packaging."
+            },
+            {
+              "question": "What information is needed for an initial discussion?",
+              "answer": "The intended use, preferred volume, water type, estimated quantity, market, timeframe and packaging expectations."
+            },
+            {
+              "question": "Does submitting an inquiry confirm production?",
+              "answer": "No. An inquiry is a starting point for discussing whether your idea aligns with available manufacturing and technical capabilities."
             }
           ]
         }
