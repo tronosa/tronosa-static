@@ -1,5 +1,7 @@
 "use client";
 
+import { BrandWordmark } from "@/components/ui/BrandWordmark";
+
 import { useEffect, useRef, type CSSProperties } from "react";
 
 import { Section } from "@/components/ui/Section";
@@ -205,7 +207,7 @@ export function ProductExperienceClient(props: ProductExperienceProps) {
               data-experience-background-text
               className={experienceBackgroundTextVariants()}
             >
-              {reveal.backgroundText}
+              <BrandWordmark className="w-[92%] max-w-360 shrink-0" />
             </span>
           </div>
 

@@ -20,10 +20,8 @@ export const productShowcaseBackgroundTextContainerVariants = cva([
 ]);
 
 export const productShowcaseBackgroundTextVariants = cva([
-  "select-none whitespace-nowrap",
-  "text-[clamp(3rem,14vw,15rem)]",
-  "font-bold leading-none",
-  "tracking-[-0.08em]",
+  "w-[90%] max-w-360",
+  "shrink-0",
   "text-white/30",
 ]);
 

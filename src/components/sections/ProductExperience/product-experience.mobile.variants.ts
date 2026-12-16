@@ -82,10 +82,7 @@ export const mobileExperienceRingVariants = cva(
 export const mobileExperienceBackgroundTextVariants = cva([
   "pointer-events-none absolute inset-0",
   "flex items-center justify-center",
-  "overflow-hidden whitespace-nowrap",
-  "font-bold select-none leading-none",
-  "tracking-[-0.08em]",
-  "text-[clamp(4rem,14vw,7rem)]",
+  "overflow-hidden select-none",
   "text-white/60",
 ]);
 

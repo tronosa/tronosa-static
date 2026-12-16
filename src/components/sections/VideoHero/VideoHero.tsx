@@ -105,7 +105,7 @@ export async function VideoHero({
           {cta && ctaHref && (
             <Button
               asChild
-              variant="secondary"
+              variant="inverse"
               size="md"
               arrow
               className={videoHeroCtaVariants()}

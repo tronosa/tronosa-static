@@ -3,9 +3,8 @@ import { cva } from "class-variance-authority";
 export const videoHeroVariants = cva([
   "relative isolate flex flex-col justify-end",
   "min-h-[85svh] md:min-h-[80svh]",
-  "mx-3 mt-1.25 w-auto overflow-hidden rounded-3xl",
-  "md:mx-6 md:rounded-4xl",
-  "lg:mx-10",
+  "mx-1.25 mt-1.25 w-auto overflow-hidden rounded-3xl",
+  "md:rounded-4xl",
   "bg-brand-forest text-white",
 ]);
 

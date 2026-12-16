@@ -10,6 +10,7 @@ import {
   type CSSProperties,
 } from "react";
 
+import { BrandWordmark } from "@/components/ui/BrandWordmark";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
 
@@ -329,9 +330,7 @@ export function ProductShowcaseClient({
           aria-hidden="true"
           className={productShowcaseBackgroundTextContainerVariants()}
         >
-          <span className={productShowcaseBackgroundTextVariants()}>
-            {backgroundText}
-          </span>
+          <BrandWordmark className={productShowcaseBackgroundTextVariants()} />
         </div>
       )}
 

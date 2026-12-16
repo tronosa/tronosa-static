@@ -1,8 +1,9 @@
+import { BrandWordmark } from "@/components/ui/BrandWordmark";
+
 import {
   articleHeroBackgroundVariants,
   articleHeroRingVariants,
   articleHeroBackgroundTextContainerVariants,
-  articleHeroBackgroundTextVariants,
 } from "./article-hero.variants";
 
 import type { ArticleHeroBackgroundProps } from "./types";
@@ -25,11 +26,11 @@ export function ArticleHeroBackground({
         />
       ))}
 
-      <div className={articleHeroBackgroundTextContainerVariants()}>
-        <span className={articleHeroBackgroundTextVariants()}>
-          {backgroundText}
-        </span>
-      </div>
+      {backgroundText && (
+        <div className={articleHeroBackgroundTextContainerVariants()}>
+          <BrandWordmark className="w-[92%] max-w-360 text-white/5" />
+        </div>
+      )}
     </div>
   );
 }

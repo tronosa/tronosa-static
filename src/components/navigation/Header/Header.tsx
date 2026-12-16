@@ -1,6 +1,6 @@
-import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 
+import { BrandWordmark } from "@/components/ui/BrandWordmark";
 import { Container } from "@/components/ui/Container";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/cn";
@@ -34,21 +34,13 @@ export async function Header({
             className={cn(
               "relative z-10 inline-flex shrink-0 items-center",
               "rounded-sm",
+              "text-(--nav-fg)",
               "focus-visible:outline-2",
               "focus-visible:outline-offset-4",
-              "focus-visible:outline-focus-ring",
+              "focus-visible:outline-(--nav-fg)",
             )}
           >
-            <Image
-              src={t("brand.logo.src")}
-              alt={t("brand.logo.alt")}
-              width={60}
-              height={60}
-              sizes="(min-width: 768px) 60px, 40px"
-              quality={80}
-              loading="eager"
-              className="size-10 object-contain md:size-15"
-            />
+            <BrandWordmark className="w-26 sm:w-28 lg:w-30 translate-y-1" />
           </Link>
 
           <DesktopNavigation />

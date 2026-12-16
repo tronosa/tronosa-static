@@ -1,5 +1,7 @@
 "use client";
 
+import { BrandWordmark } from "@/components/ui/BrandWordmark";
+
 import Image from "next/image";
 
 import { useEffect, useRef, useState, type PointerEvent } from "react";
@@ -50,7 +52,6 @@ interface SwipePosition {
 const SWIPE_THRESHOLD = 50;
 
 export function ProductExperienceMobile({
-  reveal,
   products,
   composition,
   collection,
@@ -263,7 +264,7 @@ export function ProductExperienceMobile({
               aria-hidden="true"
               className={mobileExperienceBackgroundTextVariants()}
             >
-              {reveal.backgroundText}
+              <BrandWordmark className="w-[94%] max-w-160 shrink-0" />
             </span>
 
             <span

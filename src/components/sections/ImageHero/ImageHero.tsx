@@ -115,7 +115,7 @@ export async function ImageHero({
           {cta && ctaHref && (
             <Button
               asChild
-              variant="secondary"
+              variant="inverse"
               size="md"
               arrow
               className={imageHeroCtaVariants()}
