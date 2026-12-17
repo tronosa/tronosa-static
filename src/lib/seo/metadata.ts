@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 
 import { localeConfig } from "@/i18n/config";
 import { getEnvironment } from "@/lib/environment";
-import type { ContentEntry } from "@/lib/content/registry";
+import { resolveImageUrl } from "@/lib/media/resolve-image-url";
+
+import { getPublishedContent, type ContentEntry } from "@/lib/content/registry";
 
 import { getLanguageAlternates } from "./alternates";
 import { absoluteUrl, getSeoConfig } from "./config";
@@ -14,10 +16,31 @@ import {
   isCanonicalIndexable,
 } from "./indexability";
 
+function getOpenGraphAlternateLocales(
+  entry: ContentEntry,
+  publishedContent: readonly ContentEntry[],
+): string[] {
+  const currentLocale = localeConfig[entry.locale].openGraphLocale;
+
+  const alternateLocales = publishedContent
+    .filter(
+      (candidate) =>
+        candidate.kind === entry.kind &&
+        candidate.data.id === entry.data.id &&
+        candidate.locale !== entry.locale,
+    )
+    .map((candidate) => localeConfig[candidate.locale].openGraphLocale)
+    .filter((locale) => locale !== currentLocale);
+
+  return [...new Set(alternateLocales)];
+}
+
 export function createSeoMetadata(entry: ContentEntry): Metadata {
   const config = getSeoConfig();
   const { isIndexable } = getEnvironment();
   const { seo } = entry.data;
+
+  const publishedContent = getPublishedContent();
 
   const index = isSearchIndexingAllowed(entry);
 
@@ -35,16 +58,19 @@ export function createSeoMetadata(entry: ContentEntry): Metadata {
     seo.openGraph?.image ??
     (entry.kind === "article" ? entry.data.preview.image : undefined);
 
-  const images = ogImage
-    ? [
-        {
-          url: absoluteUrl(ogImage.src),
-          width: ogImage.width,
-          height: ogImage.height,
-          alt: ogImage.alt,
-        },
-      ]
-    : [];
+  const resolvedImage = ogImage
+    ? {
+        url: absoluteUrl(resolveImageUrl(ogImage.src)),
+        width: ogImage.width,
+        height: ogImage.height,
+        alt: ogImage.alt,
+      }
+    : undefined;
+
+  const alternateLocales = getOpenGraphAlternateLocales(
+    entry,
+    publishedContent,
+  );
 
   const openGraph = {
     title: ogTitle,
@@ -52,7 +78,10 @@ export function createSeoMetadata(entry: ContentEntry): Metadata {
     url: canonical,
     siteName: config.name,
     locale: localeConfig[entry.locale].openGraphLocale,
-    images,
+    ...(alternateLocales.length > 0 && {
+      alternateLocale: alternateLocales,
+    }),
+    images: resolvedImage ? [resolvedImage] : [],
   };
 
   return {
@@ -67,7 +96,7 @@ export function createSeoMetadata(entry: ContentEntry): Metadata {
 
       ...(index &&
         isCanonicalIndexable(entry) && {
-          languages: getLanguageAlternates(entry),
+          languages: getLanguageAlternates(entry, publishedContent),
         }),
     },
 
@@ -98,11 +127,18 @@ export function createSeoMetadata(entry: ContentEntry): Metadata {
           },
 
     twitter: {
-      card: seo.twitter?.card ?? (ogImage ? "summary_large_image" : "summary"),
+      card:
+        seo.twitter?.card ??
+        (resolvedImage ? "summary_large_image" : "summary"),
       title: ogTitle,
       description: ogDescription,
-      ...(ogImage && {
-        images: [absoluteUrl(ogImage.src)],
+      ...(resolvedImage && {
+        images: [
+          {
+            url: resolvedImage.url,
+            alt: resolvedImage.alt,
+          },
+        ],
       }),
     },
   };

@@ -17,7 +17,7 @@
         "content": {
           "eyebrow": "Tronoša / Za partnere",
           "title": "Dobri poslovi počinju dobrim izborom.",
-          "description": "Voda je mali, ali neizostavan deo iskustva koje pružate gostima, zaposlenima i kupcima. Tronoša donosi jasno poreklo i prepoznatljiv identitet, a o mogućnostima saradnje razgovaramo u skladu sa potrebama vašeg poslovanja.",
+          "description": "Voda je mali, ali neizostavan deo iskustva koje pružate gostima, zaposlenima i kupcima. Tronoša donosi jasno poreklo i prepoznatljivu svežinu, a o mogućnostima saradnje razgovaramo u skladu sa potrebama vašeg poslovanja.",
           "imagePosition": "right",
           "imageRatio": "portrait",
           "layout": "text-dominant",
@@ -30,7 +30,7 @@
             }
           },
           "cta": {
-            "label": "Pošaljite poslovni upit",
+            "label": "Razgovarajmo o saradnji",
             "targetId": "business-inquiry"
           }
         }
@@ -45,20 +45,7 @@
             {
               "pageId": "horeca",
               "title": "HoReCa",
-              "description": "Voda koja pripada pažljivo postavljenom stolu. Za restorane, kafiće, hotele i druge ugostiteljske objekte.",
-              "image": {
-                "alt": "",
-                "desktop": {
-                  "src": "/images/placeholder.webp",
-                  "width": 1200,
-                  "height": 1600
-                }
-              }
-            },
-            {
-              "pageId": "private-label",
-              "title": "Private Label",
-              "description": "Razgovarajmo o vodi koja nosi identitet vašeg brenda.",
+              "description": "Voda koja pripada pažljivo postavljenom stolu. Za restorane, kafiće, hotele i druge ugostiteljske objekte. Nudimo i mogućnost kreiranja Private Label – vodi koja nosi identitet vašeg brenda.",
               "image": {
                 "alt": "",
                 "desktop": {
@@ -71,7 +58,7 @@
             {
               "pageId": "corporate-water",
               "title": "Voda za kompanije",
-              "description": "Pakovanja za kancelarije, poslovne prostore i događaje.",
+              "description": "Pakovanja za kancelarije, poslovne prostore i događaje. Da u ponudi uvek imate svežu vodu jasnog porekla.",
               "image": {
                 "alt": "",
                 "desktop": {

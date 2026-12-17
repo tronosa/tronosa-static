@@ -7,12 +7,13 @@ import { getContentUrl } from "./urls";
 
 export function getLanguageAlternates(
   entry: ContentEntry,
+  publishedContent?: readonly ContentEntry[],
 ): Record<string, string> {
   if (!isCanonicalIndexable(entry)) {
     return {};
   }
 
-  const translations = getPublishedContent().filter(
+  const translations = (publishedContent ?? getPublishedContent()).filter(
     (candidate) =>
       candidate.kind === entry.kind &&
       candidate.data.id === entry.data.id &&

@@ -52,6 +52,24 @@ const routes = getSectionTestRoutes("business-inquiry-form").map((route) => {
 
 const WEB3FORMS_URL = "https://api.web3forms.com/submit";
 
+const CAPTCHA_ACTIVATION_LABELS = {
+  "sr-Cyrl": "Покрените сигурносну проверу",
+  "sr-Latn": "Pokrenite sigurnosnu proveru",
+  en: "Start security verification",
+} as const;
+
+const PRIVACY_POLICY_LABELS = {
+  "sr-Cyrl": "Политика приватности",
+  "sr-Latn": "Politika privatnosti",
+  en: "Privacy Policy",
+} as const;
+
+const PRIVACY_POLICY_PATHS = {
+  "sr-Cyrl": "/politika-privatnosti",
+  "sr-Latn": "/sr-Latn/politika-privatnosti",
+  en: "/en/privacy-policy",
+} as const;
+
 const VALID_VALUES = {
   company: "Example Company",
   name: "Marko Petrovic",
@@ -204,7 +222,9 @@ async function navigateToBusinessInquiryForm(
   await expect(form).toBeVisible();
 
   if (waitForHydration) {
-    await expect(getSubmitButton(form)).toBeEnabled();
+    await expect(getCaptchaActivationButton(form, route)).toBeEnabled();
+
+    await expect(getSubmitButton(form)).toBeDisabled();
   }
 
   return form;
@@ -255,6 +275,61 @@ async function expectFixedPartnership(
 
 function getSubmitButton(form: Locator): Locator {
   return form.locator('button[type="submit"]');
+}
+
+function getCaptchaActivationButton(
+  form: Locator,
+  route: BusinessInquiryRoute,
+): Locator {
+  return form.getByRole("button", {
+    name: CAPTCHA_ACTIVATION_LABELS[route.locale],
+    exact: true,
+  });
+}
+
+async function activateCaptcha(
+  form: Locator,
+  page: Page,
+  route: BusinessInquiryRoute,
+) {
+  const activationButton = getCaptchaActivationButton(form, route);
+
+  await expect(activationButton).toBeVisible();
+  await expect(activationButton).toBeEnabled();
+
+  await activationButton.click();
+
+  await expect(page.getByTestId("mock-hcaptcha")).toBeVisible();
+
+  await expect(activationButton).toHaveCount(0);
+  await expect(getSubmitButton(form)).toBeDisabled();
+}
+
+async function verifyCaptcha(
+  form: Locator,
+  page: Page,
+  route: BusinessInquiryRoute,
+) {
+  const activationButton = getCaptchaActivationButton(form, route);
+
+  if (await activationButton.count()) {
+    await activateCaptcha(form, page, route);
+  }
+
+  const verifyButton = page.getByTestId("captcha-verify");
+
+  await expect(verifyButton).toBeVisible();
+  await expect(verifyButton).toBeEnabled();
+
+  await verifyButton.click();
+
+  await expect(getSubmitButton(form)).toBeEnabled();
+}
+
+async function attemptImplicitSubmission(form: Locator) {
+  await form.evaluate((element) => {
+    (element as HTMLFormElement).requestSubmit();
+  });
 }
 
 function getSubmissionStatus(form: Locator): Locator {
@@ -346,7 +421,7 @@ async function expectEnabledControls(
 
   await expect(getPartnershipControl(form, route)).toBeEnabled();
 
-  await expect(getSubmitButton(form)).toBeEnabled();
+  await expect(getSubmitButton(form)).toBeDisabled();
 }
 
 async function expectDisabledControls(
@@ -413,13 +488,42 @@ test.describe("Business inquiry form @business-inquiry", () => {
             await expect(select).toHaveAttribute("aria-required", "true");
           }
 
+          await expect(getCaptchaActivationButton(form, route)).toBeVisible();
+
           await expect(getSubmitButton(form)).toBeVisible();
+          await expect(getSubmitButton(form)).toBeDisabled();
         });
 
         test("enables controls after hydration", async ({ page }) => {
           const form = await navigateToBusinessInquiryForm(page, route);
 
           await expectEnabledControls(form, route);
+        });
+
+        test("renders a localized privacy policy link", async ({ page }) => {
+          const form = await navigateToBusinessInquiryForm(page, route);
+
+          const privacyLink = form.getByRole("link", {
+            name: PRIVACY_POLICY_LABELS[route.locale],
+            exact: true,
+          });
+
+          await expect(privacyLink).toHaveCount(1);
+          await expect(privacyLink).toBeVisible();
+
+          const href = await privacyLink.getAttribute("href");
+
+          expect(href).toBeTruthy();
+
+          const url = new URL(href!, page.url());
+
+          expect(url.pathname.replace(/\/+$/, "")).toBe(
+            PRIVACY_POLICY_PATHS[route.locale],
+          );
+
+          const response = await page.request.get(url.href);
+
+          expect(response.status()).toBe(200);
         });
 
         test("uses POST as the native form method", async ({ page }) => {
@@ -430,6 +534,8 @@ test.describe("Business inquiry form @business-inquiry", () => {
 
         test("rejects empty required fields", async ({ page }) => {
           const form = await navigateToBusinessInquiryForm(page, route);
+
+          await verifyCaptcha(form, page, route);
 
           await getSubmitButton(form).click();
 
@@ -455,6 +561,8 @@ test.describe("Business inquiry form @business-inquiry", () => {
         test("focuses the first invalid field", async ({ page }) => {
           const form = await navigateToBusinessInquiryForm(page, route);
 
+          await verifyCaptcha(form, page, route);
+
           await getSubmitButton(form).click();
 
           await expect(getField(form, "company")).toBeFocused();
@@ -468,6 +576,8 @@ test.describe("Business inquiry form @business-inquiry", () => {
           const email = getField(form, "email");
 
           await email.fill("invalid-email");
+
+          await verifyCaptcha(form, page, route);
 
           await getSubmitButton(form).click();
 
@@ -484,6 +594,8 @@ test.describe("Business inquiry form @business-inquiry", () => {
 
           await phone.fill("invalid-phone");
 
+          await verifyCaptcha(form, page, route);
+
           await getSubmitButton(form).click();
 
           await expectFieldError(phone, form);
@@ -499,15 +611,24 @@ test.describe("Business inquiry form @business-inquiry", () => {
 
           await phone.clear();
 
+          await verifyCaptcha(form, page, route);
+
+          const submissionRequest = page.waitForRequest(
+            (request) =>
+              request.url() === WEB3FORMS_URL && request.method() === "POST",
+          );
+
           await getSubmitButton(form).click();
 
-          await expect(form.getByRole("group")).toBeFocused();
+          await submissionRequest;
 
           await expect(phone).toHaveAttribute("aria-invalid", "false");
         });
 
         test("clears field errors when a value is edited", async ({ page }) => {
           const form = await navigateToBusinessInquiryForm(page, route);
+
+          await verifyCaptcha(form, page, route);
 
           await getSubmitButton(form).click();
 
@@ -659,7 +780,9 @@ test.describe("Business inquiry form @business-inquiry", () => {
           expect(submissions).toHaveLength(0);
         });
 
-        test("loads CAPTCHA after form interaction", async ({ page }) => {
+        test("loads CAPTCHA only after explicit activation", async ({
+          page,
+        }) => {
           const captcha = await mockHCaptcha(page);
 
           await mockWeb3Forms(page);
@@ -667,6 +790,16 @@ test.describe("Business inquiry form @business-inquiry", () => {
           const form = await navigateToBusinessInquiryForm(page, route);
 
           await getField(form, "company").focus();
+
+          await fillValidFields(form, page, route);
+
+          await expect(captcha.widget).toHaveCount(0);
+
+          expect(captcha.scriptRequests).toHaveLength(0);
+
+          await expect(getSubmitButton(form)).toBeDisabled();
+
+          await activateCaptcha(form, page, route);
 
           await expect(captcha.widget).toBeVisible();
 
@@ -681,6 +814,8 @@ test.describe("Business inquiry form @business-inquiry", () => {
           const submissions = await mockWeb3Forms(page);
 
           const form = await navigateToBusinessInquiryForm(page, route);
+
+          await verifyCaptcha(form, page, route);
 
           await getSubmitButton(form).click();
 
@@ -700,17 +835,21 @@ test.describe("Business inquiry form @business-inquiry", () => {
 
           await fillValidFields(form, page, route);
 
-          await getSubmitButton(form).click();
+          await expect(getSubmitButton(form)).toBeDisabled();
 
-          const captchaGroup = form.getByRole("group");
+          await attemptImplicitSubmission(form);
 
-          await expect(captchaGroup).toBeFocused();
+          await expect(page.getByTestId("mock-hcaptcha")).toHaveCount(0);
 
-          const captchaError = captchaGroup.getByRole("status");
+          expect(submissions).toHaveLength(0);
 
-          await expect(captchaError).toBeVisible();
+          await activateCaptcha(form, page, route);
 
-          await expect(captchaError).not.toBeEmpty();
+          await expect(getSubmitButton(form)).toBeDisabled();
+
+          await attemptImplicitSubmission(form);
+
+          await expect(getSubmitButton(form)).toBeDisabled();
 
           await expectPreservedValues(form, route);
 
@@ -728,7 +867,7 @@ test.describe("Business inquiry form @business-inquiry", () => {
 
           await fillValidFields(form, page, route);
 
-          await captcha.verify.click();
+          await verifyCaptcha(form, page, route);
 
           await getSubmitButton(form).click();
 
@@ -769,12 +908,34 @@ test.describe("Business inquiry form @business-inquiry", () => {
           await expect(captcha.widget).toHaveAttribute("data-reset-count", "1");
 
           await expectEnabledControls(form, route);
+
+          await fillValidFields(form, page, route);
+
+          await attemptImplicitSubmission(form);
+
+          await expect(getSubmitButton(form)).toBeDisabled();
+
+          expect(submissions).toHaveLength(1);
+
+          await verifyCaptcha(form, page, route);
+
+          await getSubmitButton(form).click();
+
+          await expect.poll(() => submissions.length).toBe(2);
+
+          await expect(captcha.widget).toHaveAttribute("data-reset-count", "2");
+
+          await expectEmptyValues(form, route);
+
+          await expectEnabledControls(form, route);
+
+          expect(captcha.scriptRequests).toHaveLength(1);
         });
 
         test("submits successfully without an optional phone", async ({
           page,
         }) => {
-          const captcha = await mockHCaptcha(page);
+          await mockHCaptcha(page);
 
           const submissions = await mockWeb3Forms(page);
 
@@ -784,7 +945,7 @@ test.describe("Business inquiry form @business-inquiry", () => {
 
           await getField(form, "phone").clear();
 
-          await captcha.verify.click();
+          await verifyCaptcha(form, page, route);
 
           await getSubmitButton(form).click();
 
@@ -804,7 +965,7 @@ test.describe("Business inquiry form @business-inquiry", () => {
         });
 
         test("prevents duplicate submissions", async ({ page }) => {
-          const captcha = await mockHCaptcha(page);
+          await mockHCaptcha(page);
 
           let releaseRequest!: () => void;
 
@@ -829,7 +990,7 @@ test.describe("Business inquiry form @business-inquiry", () => {
 
             await fillValidFields(form, page, route);
 
-            await captcha.verify.click();
+            await verifyCaptcha(form, page, route);
 
             const submit = getSubmitButton(form);
 
@@ -932,7 +1093,7 @@ test.describe("Business inquiry form @business-inquiry", () => {
 
             await fillValidFields(form, page, route);
 
-            await captcha.verify.click();
+            await verifyCaptcha(form, page, route);
 
             await getSubmitButton(form).click();
 
@@ -985,7 +1146,7 @@ test.describe("Business inquiry form @business-inquiry", () => {
 
           await fillValidFields(form, page, route);
 
-          await captcha.verify.click();
+          await verifyCaptcha(form, page, route);
 
           await getSubmitButton(form).click();
 
@@ -997,7 +1158,7 @@ test.describe("Business inquiry form @business-inquiry", () => {
 
           await expect(captcha.widget).toHaveAttribute("data-reset-count", "1");
 
-          await captcha.verify.click();
+          await verifyCaptcha(form, page, route);
 
           await getSubmitButton(form).click();
 
@@ -1010,6 +1171,10 @@ test.describe("Business inquiry form @business-inquiry", () => {
           await expectEmptyValues(form, route);
 
           await expect(captcha.widget).toHaveAttribute("data-reset-count", "2");
+
+          await expectEnabledControls(form, route);
+
+          expect(captcha.scriptRequests).toHaveLength(1);
         });
 
         test("prevents submission after CAPTCHA expiration", async ({
@@ -1023,21 +1188,36 @@ test.describe("Business inquiry form @business-inquiry", () => {
 
           await fillValidFields(form, page, route);
 
-          await captcha.verify.click();
+          await verifyCaptcha(form, page, route);
 
           await captcha.expire.click();
 
-          await getSubmitButton(form).click();
+          await expect(getSubmitButton(form)).toBeDisabled();
 
           const captchaGroup = form.getByRole("group");
 
-          await expect(captchaGroup).toBeFocused();
+          const captchaStatus = captchaGroup.getByRole("status");
 
-          await expect(captchaGroup.getByRole("status")).not.toBeEmpty();
+          await expect(captchaStatus).toBeVisible();
+          await expect(captchaStatus).not.toBeEmpty();
+
+          await attemptImplicitSubmission(form);
+
+          await expect(getSubmitButton(form)).toBeDisabled();
 
           await expectPreservedValues(form, route);
 
           expect(submissions).toHaveLength(0);
+
+          await verifyCaptcha(form, page, route);
+
+          await getSubmitButton(form).click();
+
+          await expect.poll(() => submissions.length).toBe(1);
+
+          await expectEmptyValues(form, route);
+
+          await expectEnabledControls(form, route);
         });
       });
     }
@@ -1136,7 +1316,10 @@ test.describe("Business inquiry form @business-inquiry", () => {
             await expect(listbox).toHaveCount(0);
           }
 
+          await expect(getCaptchaActivationButton(form, route)).toBeVisible();
+
           await expect(getSubmitButton(form)).toBeVisible();
+          await expect(getSubmitButton(form)).toBeDisabled();
         });
       }
     }
@@ -1171,6 +1354,8 @@ test.describe("Business inquiry form @business-inquiry", () => {
           const form = await navigateToBusinessInquiryForm(page, route, false);
 
           await expectDisabledControls(form, route);
+
+          await expect(getCaptchaActivationButton(form, route)).toBeDisabled();
 
           await expect(form).toHaveAttribute("method", "post");
 

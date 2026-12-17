@@ -17,7 +17,7 @@
         "content": {
           "eyebrow": "Tronoša / For Partners",
           "title": "Good business begins with a good choice.",
-          "description": "Water is a small but essential part of the experience you provide to guests, employees and customers. Tronoša brings a clear origin and a distinctive identity, while we explore partnership opportunities in line with the needs of your business.",
+          "description": "Water is a small but essential part of the experience you provide to guests, employees and customers. Tronoša brings a clear origin and recognisable freshness, while we explore partnership opportunities in line with the needs of your business.",
           "imagePosition": "right",
           "imageRatio": "portrait",
           "layout": "text-dominant",
@@ -30,7 +30,7 @@
             }
           },
           "cta": {
-            "label": "Send a business inquiry",
+            "label": "Let's talk about partnership",
             "targetId": "business-inquiry"
           }
         }
@@ -45,20 +45,7 @@
             {
               "pageId": "horeca",
               "title": "HoReCa",
-              "description": "Water that belongs at a thoughtfully set table. For restaurants, cafés, hotels and other hospitality establishments.",
-              "image": {
-                "alt": "",
-                "desktop": {
-                  "src": "/images/placeholder.webp",
-                  "width": 1200,
-                  "height": 1600
-                }
-              }
-            },
-            {
-              "pageId": "private-label",
-              "title": "Private Label",
-              "description": "Let's talk about water that carries your brand's identity.",
+              "description": "Water that belongs at a thoughtfully set table. For restaurants, cafés, hotels and other hospitality establishments. We also offer the possibility of creating a Private Label – water that carries your brand's identity.",
               "image": {
                 "alt": "",
                 "desktop": {
@@ -71,7 +58,7 @@
             {
               "pageId": "corporate-water",
               "title": "Water for Businesses",
-              "description": "Packaging formats for offices, business premises and events.",
+              "description": "Packaging formats for offices, business premises and events. So that you always have fresh water of clear origin on offer.",
               "image": {
                 "alt": "",
                 "desktop": {

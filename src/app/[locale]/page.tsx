@@ -51,6 +51,7 @@ export default async function HomePage({ params }: Props) {
   return (
     <>
       <JsonLd data={await createStructuredData(entry)} />
+      <div data-home-page hidden aria-hidden="true" />
 
       <SectionRenderer sections={entry.data.content.sections} />
     </>

@@ -1,4 +1,5 @@
 import type { ContentEntry } from "@/lib/content/registry";
+import { resolveImageUrl } from "@/lib/media/resolve-image-url";
 
 import { absoluteUrl, getSeoConfig } from "../config";
 import { getContentUrl } from "../urls";
@@ -40,7 +41,7 @@ export function createBlogPostingSchema(
     ...(article.preview.image && {
       image: {
         "@type": "ImageObject",
-        url: absoluteUrl(article.preview.image.src),
+        url: absoluteUrl(resolveImageUrl(article.preview.image.src)),
         width: article.preview.image.width,
         height: article.preview.image.height,
       },

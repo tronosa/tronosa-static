@@ -3,10 +3,13 @@ import { expect, test, type Locator, type Page } from "@playwright/test";
 import { locales } from "@/i18n/config";
 
 import { getSectionTestRoutes } from "../../shared/routes";
+import { mockHCaptcha } from "../../shared/mocks/hcaptcha";
 
 const routes = getSectionTestRoutes("contact-form");
 
 const WEB3FORMS_URL = "https://api.web3forms.com/submit";
+
+const HCAPTCHA_URL = /^https:\/\/(?:[^/]+\.)?hcaptcha\.com(?:\/|$)/;
 
 const MAX_MESSAGE_LENGTH = 3000;
 
@@ -18,6 +21,24 @@ const VALID_VALUES = {
 } as const;
 
 const FIELD_NAMES = ["name", "email", "subject", "message"] as const;
+
+const CAPTCHA_ACTIVATION_LABELS = {
+  "sr-Latn": "Pokrenite sigurnosnu proveru",
+  "sr-Cyrl": "Покрените сигурносну проверу",
+  en: "Start security verification",
+} as const;
+
+const PRIVACY_POLICY_LABELS = {
+  "sr-Latn": "Politika privatnosti",
+  "sr-Cyrl": "Политика приватности",
+  en: "Privacy Policy",
+} as const;
+
+const PRIVACY_POLICY_PATHS = {
+  "sr-Latn": "/sr-Latn/politika-privatnosti",
+  "sr-Cyrl": "/politika-privatnosti",
+  en: "/en/privacy-policy",
+} as const;
 
 type FieldName = (typeof FIELD_NAMES)[number];
 
@@ -57,10 +78,53 @@ function getSubmitButton(form: Locator): Locator {
   return form.locator('button[type="submit"]');
 }
 
+function getCaptchaActivationButton(
+  form: Locator,
+  locale: ContactRoute["locale"],
+): Locator {
+  return form.getByRole("button", {
+    name: CAPTCHA_ACTIVATION_LABELS[locale],
+    exact: true,
+  });
+}
+
+function getPrivacyPolicyLink(
+  form: Locator,
+  locale: ContactRoute["locale"],
+): Locator {
+  return form.getByRole("link", {
+    name: PRIVACY_POLICY_LABELS[locale],
+    exact: true,
+  });
+}
+
 async function fillValidFields(form: Locator) {
   for (const field of FIELD_NAMES) {
     await getField(form, field).fill(VALID_VALUES[field]);
   }
+}
+
+async function completeCaptchaVerification(
+  page: Page,
+  form: Locator,
+  route: ContactRoute,
+) {
+  const activationButton = getCaptchaActivationButton(form, route.locale);
+
+  await expect(activationButton).toBeVisible();
+  await expect(activationButton).toBeEnabled();
+
+  await activationButton.click();
+
+  const captchaWidget = page.getByTestId("mock-hcaptcha");
+
+  await expect(captchaWidget).toBeVisible();
+
+  await expect(getSubmitButton(form)).toBeDisabled();
+
+  await captchaWidget.getByTestId("captcha-verify").click();
+
+  await expect(getSubmitButton(form)).toBeEnabled();
 }
 
 async function expectFieldError(field: Locator, form: Locator) {
@@ -88,11 +152,8 @@ test.describe("Contact form @contact", () => {
       // Never allow real email submissions during this suite.
       await page.route(WEB3FORMS_URL, (route) => route.abort());
 
-      // External CAPTCHA behavior is tested separately.
-      await page.route(
-        /^https:\/\/(?:[^/]+\.)?hcaptcha\.com(?:\/|$)/,
-        (route) => route.abort(),
-      );
+      // Mock external CAPTCHA behavior without real third-party requests.
+      await mockHCaptcha(page);
     });
 
     for (const route of routes) {
@@ -111,17 +172,28 @@ test.describe("Contact form @contact", () => {
             await expect(field).toHaveAttribute("required", "");
           }
 
+          await expect(
+            getCaptchaActivationButton(form, route.locale),
+          ).toBeVisible();
+
           await expect(getSubmitButton(form)).toBeVisible();
+          await expect(getSubmitButton(form)).toBeDisabled();
         });
 
-        test("enables form controls after hydration", async ({ page }) => {
+        test("enables editable form controls after hydration", async ({
+          page,
+        }) => {
           const form = await navigateToContactForm(page, route);
 
           for (const field of FIELD_NAMES) {
             await expect(getField(form, field)).toBeEnabled();
           }
 
-          await expect(getSubmitButton(form)).toBeEnabled();
+          await expect(
+            getCaptchaActivationButton(form, route.locale),
+          ).toBeEnabled();
+
+          await expect(getSubmitButton(form)).toBeDisabled();
         });
 
         test("uses POST as the native submission method", async ({ page }) => {
@@ -130,8 +202,145 @@ test.describe("Contact form @contact", () => {
           await expect(form).toHaveAttribute("method", "post");
         });
 
+        test("renders a localized privacy policy link", async ({ page }) => {
+          const form = await navigateToContactForm(page, route);
+
+          const privacyLink = getPrivacyPolicyLink(form, route.locale);
+
+          await expect(privacyLink).toHaveCount(1);
+          await expect(privacyLink).toBeVisible();
+
+          const href = await privacyLink.getAttribute("href");
+
+          expect(href).toBeTruthy();
+
+          const pathname = new URL(href!, page.url()).pathname;
+
+          expect(pathname.replace(/\/+$/, "")).toBe(
+            PRIVACY_POLICY_PATHS[route.locale],
+          );
+
+          const response = await page.request.get(
+            new URL(href!, page.url()).href,
+          );
+
+          expect(response.status()).toBe(200);
+        });
+
+        test("does not load CAPTCHA before explicit activation", async ({
+          page,
+        }) => {
+          const captchaRequests: string[] = [];
+
+          page.on("request", (request) => {
+            if (HCAPTCHA_URL.test(request.url())) {
+              captchaRequests.push(request.url());
+            }
+          });
+
+          const form = await navigateToContactForm(page, route);
+
+          await expect(
+            getCaptchaActivationButton(form, route.locale),
+          ).toBeEnabled();
+
+          await expect(page.getByTestId("mock-hcaptcha")).toHaveCount(0);
+
+          expect(captchaRequests).toHaveLength(0);
+
+          await getField(form, "name").focus();
+
+          await fillValidFields(form);
+
+          await expect(getSubmitButton(form)).toBeDisabled();
+
+          await expect(page.getByTestId("mock-hcaptcha")).toHaveCount(0);
+
+          expect(captchaRequests).toHaveLength(0);
+        });
+
+        test("loads CAPTCHA only after explicit activation", async ({
+          page,
+        }) => {
+          const captchaRequests: string[] = [];
+
+          page.on("request", (request) => {
+            if (HCAPTCHA_URL.test(request.url())) {
+              captchaRequests.push(request.url());
+            }
+          });
+
+          const form = await navigateToContactForm(page, route);
+
+          const activationButton = getCaptchaActivationButton(
+            form,
+            route.locale,
+          );
+
+          await expect(activationButton).toBeEnabled();
+
+          expect(captchaRequests).toHaveLength(0);
+
+          await activationButton.click();
+
+          await expect(page.getByTestId("mock-hcaptcha")).toBeVisible();
+
+          await expect.poll(() => captchaRequests.length).toBeGreaterThan(0);
+
+          await expect(activationButton).toHaveCount(0);
+
+          await expect(getSubmitButton(form)).toBeDisabled();
+        });
+
+        test("enables submission after successful CAPTCHA verification", async ({
+          page,
+        }) => {
+          const form = await navigateToContactForm(page, route);
+
+          await fillValidFields(form);
+
+          await expect(getSubmitButton(form)).toBeDisabled();
+
+          await completeCaptchaVerification(page, form, route);
+
+          await expect(getSubmitButton(form)).toBeEnabled();
+        });
+
+        test("disables submission after CAPTCHA expiration", async ({
+          page,
+        }) => {
+          const form = await navigateToContactForm(page, route);
+
+          await fillValidFields(form);
+
+          await completeCaptchaVerification(page, form, route);
+
+          await page.getByTestId("captcha-expire").click();
+
+          await expect(getSubmitButton(form)).toBeDisabled();
+
+          const captchaGroup = form.getByRole("group");
+
+          const captchaStatus = captchaGroup.getByRole("status");
+
+          await expect(captchaStatus).toBeVisible();
+          await expect(captchaStatus).not.toBeEmpty();
+
+          for (const field of FIELD_NAMES) {
+            await expect(getField(form, field)).toHaveValue(
+              VALID_VALUES[field],
+            );
+          }
+
+          await page.getByTestId("captcha-verify").click();
+
+          await expect(getSubmitButton(form)).toBeEnabled();
+        });
+
         test("rejects empty required fields", async ({ page }) => {
           const form = await navigateToContactForm(page, route);
+
+          await completeCaptchaVerification(page, form, route);
 
           await getSubmitButton(form).click();
 
@@ -142,6 +351,8 @@ test.describe("Contact form @contact", () => {
 
         test("focuses the first invalid field", async ({ page }) => {
           const form = await navigateToContactForm(page, route);
+
+          await completeCaptchaVerification(page, form, route);
 
           await getSubmitButton(form).click();
 
@@ -156,6 +367,8 @@ test.describe("Contact form @contact", () => {
           const email = getField(form, "email");
 
           await email.fill("invalid-email");
+
+          await completeCaptchaVerification(page, form, route);
 
           await getSubmitButton(form).click();
 
@@ -177,6 +390,8 @@ test.describe("Contact form @contact", () => {
           page,
         }) => {
           const form = await navigateToContactForm(page, route);
+
+          await completeCaptchaVerification(page, form, route);
 
           await getSubmitButton(form).click();
 
@@ -243,6 +458,8 @@ test.describe("Contact form @contact", () => {
 
           const form = await navigateToContactForm(page, route);
 
+          await completeCaptchaVerification(page, form, route);
+
           await getSubmitButton(form).click();
 
           await expectFieldError(getField(form, "name"), form);
@@ -265,17 +482,19 @@ test.describe("Contact form @contact", () => {
 
           await fillValidFields(form);
 
-          await getSubmitButton(form).click();
+          await expect(getSubmitButton(form)).toBeDisabled();
 
-          const captchaGroup = form.getByRole("group");
+          await form.evaluate((element) => {
+            (element as HTMLFormElement).requestSubmit();
+          });
 
-          await expect(captchaGroup).toHaveCount(1);
-          await expect(captchaGroup).toBeFocused();
+          await expect(getSubmitButton(form)).toBeDisabled();
 
-          const captchaError = captchaGroup.getByRole("status");
+          await expect(
+            getCaptchaActivationButton(form, route.locale),
+          ).toBeVisible();
 
-          await expect(captchaError).toBeVisible();
-          await expect(captchaError).not.toBeEmpty();
+          await expect(page.getByTestId("mock-hcaptcha")).toHaveCount(0);
 
           expect(requests).toEqual([]);
 
@@ -303,6 +522,10 @@ test.describe("Contact form @contact", () => {
             await expect(getField(form, field)).toBeVisible();
           }
 
+          await expect(
+            getCaptchaActivationButton(form, route.locale),
+          ).toBeVisible();
+
           await expect(getSubmitButton(form)).toBeVisible();
         });
 
@@ -312,6 +535,10 @@ test.describe("Contact form @contact", () => {
           for (const field of FIELD_NAMES) {
             await expect(getField(form, field)).toBeDisabled();
           }
+
+          await expect(
+            getCaptchaActivationButton(form, route.locale),
+          ).toBeDisabled();
 
           await expect(getSubmitButton(form)).toBeDisabled();
 

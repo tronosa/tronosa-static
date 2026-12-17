@@ -12,7 +12,6 @@
     "community": "Čuvamo ono što vredi",
     "partnersOverview": "Pregled saradnje",
     "horeca": "HoReCa",
-    "privateLabel": "Private Label",
     "corporateWater": "Voda za kompanije",
     "distribution": "Distribucija i veleprodaja",
     "ourWaterDescription": "Poreklo i karakter naše vode.",
@@ -20,7 +19,6 @@
     "communityDescription": "Ljudi, priroda i zajednica.",
     "partnersOverviewDescription": "Dobri poslovi počinju dobrim izborom.",
     "horecaDescription": "Za restorane, kafiće i hotele.",
-    "privateLabelDescription": "Voda sa identitetom vašeg brenda.",
     "corporateWaterDescription": "Za poslovne prostore i događaje.",
     "distributionDescription": "Za distributivne i prodajne partnere."
   },
@@ -48,7 +46,6 @@
       "allProducts": "Svi proizvodi",
       "partners": "Poslovna saradnja",
       "horeca": "HoReCa",
-      "privateLabel": "Private Label",
       "corporateWater": "Voda za kompanije",
       "distribution": "Distribucija i veleprodaja",
       "storeLocator": "Gde kupiti",

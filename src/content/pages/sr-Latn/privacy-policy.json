@@ -1,0 +1,912 @@
+{
+  "id": "privacy-policy",
+  "slug": "politika-privatnosti",
+  "status": "published",
+  "seo": {
+    "title": "Politika privatnosti | Tronoša",
+    "description": "Informacije o obradi i zaštiti podataka o ličnosti prilikom korišćenja internet stranice Tronoša.",
+    "canonical": null,
+    "index": false,
+    "follow": true
+  },
+  "content": {
+    "sections": [
+      {
+        "id": "privacy-policy-hero",
+        "type": "text-hero",
+        "content": {
+          "title": "Politika privatnosti",
+          "description": "Poslednje ažuriranje: 12.10.2026.",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "privacy-policy-content",
+        "type": "content-section",
+        "content": {
+          "width": "medium",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Poštujemo vašu privatnost i odgovorno postupamo sa podacima o ličnosti koje nam poveravate prilikom korišćenja internet stranice "
+                },
+                {
+                  "type": "external-link",
+                  "text": "www.tronosa.com",
+                  "href": "https://www.tronosa.com",
+                  "newTab": false
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Ova Politika privatnosti objašnjava koje podatke prikupljamo, u koje svrhe ih koristimo, na koji način ih obrađujemo i čuvamo, kao i koja prava imate u vezi sa obradom svojih podataka o ličnosti."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Podatke o ličnosti obrađujemo u skladu sa Zakonom o zaštiti podataka o ličnosti Republike Srbije („Službeni glasnik RS“, br. 87/2018) i drugim primenjivim propisima."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "1. Rukovalac podacima o ličnosti"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Rukovalac podacima o ličnosti je:"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "text": "Poslovno ime: PMV TRONOŠA KORENITA DOO"
+                  }
+                ],
+                [
+                  {
+                    "text": "Sedište: Stefana Tronoškog 28, 15302 Korenita"
+                  }
+                ],
+                [
+                  {
+                    "text": "Matični broj: 17430637"
+                  }
+                ],
+                [
+                  {
+                    "text": "PIB: 102243401"
+                  }
+                ],
+                [
+                  {
+                    "text": "E-mail: tronosavoda@gmail.com"
+                  }
+                ],
+                [
+                  {
+                    "text": "Internet stranica: "
+                  },
+                  {
+                    "type": "external-link",
+                    "text": "www.tronosa.com",
+                    "href": "https://www.tronosa.com",
+                    "newTab": false
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Za sva pitanja u vezi sa obradom i zaštitom podataka o ličnosti možete nam se obratiti putem e-mail adrese tronosavoda@gmail.com"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "2. Koje podatke prikupljamo?"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Prilikom korišćenja naše internet stranice možemo obrađivati podatke koje nam neposredno dostavite, kao i određene tehničke podatke nastale tokom korišćenja sajta."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Podaci koje nam dostavljate putem kontakt formi ili elektronske pošte mogu uključivati:"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "text": "Ime i prezime"
+                  }
+                ],
+                [
+                  {
+                    "text": "E-mail adresu"
+                  }
+                ],
+                [
+                  {
+                    "text": "Broj telefona"
+                  }
+                ],
+                [
+                  {
+                    "text": "Naziv kompanije ili organizacije"
+                  }
+                ],
+                [
+                  {
+                    "text": "Grad"
+                  }
+                ],
+                [
+                  {
+                    "text": "Predmet i sadržaj upita"
+                  }
+                ],
+                [
+                  {
+                    "text": "Informacije o potencijalnoj poslovnoj saradnji, uključujući tip poslovne saradnje"
+                  }
+                ],
+                [
+                  {
+                    "text": "Druge podatke koje odlučite da nam dostavite u okviru poruke"
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Prilikom posete internet stranici mogu se obrađivati i određeni tehnički podaci, kao što su IP adresa, tip uređaja i internet pretraživača, vreme pristupa i drugi podaci potrebni za funkcionisanje i bezbednost sajta."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Informacije o upotrebi kolačića i sličnih tehnologija dostupne su u našoj Politici kolačića."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "3. Svrha i pravni osnov obrade podataka"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Podatke o ličnosti obrađujemo u svrhe navedene u nastavku."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "Komunikacija sa korisnicima"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Podatke koristimo radi odgovaranja na pitanja, zahteve, komentare i druge upite koje nam dostavljate putem kontakt formi ili elektronske pošte."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Pravni osnov obrade je naš legitimni interes da odgovorimo na primljene upite i obezbedimo odgovarajuću komunikaciju sa korisnicima."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "Poslovna saradnja"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Podatke dostavljene putem formi namenjenih poslovnim partnerima koristimo radi razmatranja mogućnosti saradnje, pripreme ponuda i komunikacije u vezi sa našim proizvodima i uslugama."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Pravni osnov obrade može biti preduzimanje radnji na zahtev lica pre zaključenja ugovora, odnosno legitimni interes za uspostavljanje i održavanje poslovnih odnosa."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "Funkcionisanje i bezbednost internet stranice"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Određene tehničke podatke obrađujemo radi održavanja funkcionalnosti sajta, sprečavanja zloupotreba i zaštite informacionih sistema."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Pravni osnov obrade je naš legitimni interes za bezbedno i pouzdano funkcionisanje internet stranice."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "Analitika i marketing"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Ukoliko koristimo analitičke ili marketinške tehnologije koje zahtevaju pristanak, podaci se obrađuju na osnovu vašeg prethodno datog pristanka, kojim možete upravljati putem podešavanja kolačića."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "children": [
+                {
+                  "text": "Ispunjavanje zakonskih obaveza"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Podatke možemo obrađivati kada je to neophodno radi ispunjavanja obaveza propisanih zakonom."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "4. Obrada podataka putem kontakt formi"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Za tehničku obradu podataka dostavljenih putem kontakt formi koristimo eksterni servis Web3Forms, kojim upravlja kompanija Web3Creative."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Ovaj servis omogućava prijem, obradu i prosleđivanje poruka poslatih putem internet stranice na odgovarajuće kontakt adrese."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Podaci dostavljeni putem kontakt formi mogu se privremeno čuvati na infrastrukturi pružaoca usluge, u skladu sa podešenim rokovima čuvanja i uslovima korišćenja servisa."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Web3Forms obrađuje podatke iz kontakt formi u svojstvu obrađivača podataka."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Dodatne informacije o načinu obrade podataka od strane pružaoca usluge dostupne su na adresi:"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "external-link",
+                  "text": "https://web3forms.com/privacy",
+                  "href": "https://web3forms.com/privacy",
+                  "newTab": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Molimo vas da putem kontakt formi ne dostavljate osetljive podatke o ličnosti, podatke o platnim karticama, lozinke ili druge informacije koje nisu neophodne za obradu vašeg upita."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Za zaštitu kontakt formi od automatizovanih upita, neželjenih poruka i zloupotreba koristimo servis hCaptcha, kojim upravlja kompanija Intuition Machines, Inc."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Prilikom korišćenja ovog servisa mogu se obrađivati tehnički podaci, uključujući IP adresu, informacije o uređaju i internet pretraživaču, podatke o interakciji sa servisom i podatke potrebne za sprovođenje bezbednosne verifikacije."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Dodatne informacije o načinu obrade podataka dostupne su na adresi:"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "external-link",
+                  "text": "https://www.hcaptcha.com/privacy",
+                  "href": "https://www.hcaptcha.com/privacy",
+                  "newTab": false
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "5. Primaoci podataka"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Pristup podacima o ličnosti mogu imati ovlašćena lica unutar kompanije, u meri u kojoj je to potrebno za obradu vašeg zahteva."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Podaci mogu biti dostupni i eksternim pružaocima usluga koji nam omogućavaju funkcionisanje internet stranice, obradu kontakt formi, elektronsku komunikaciju, hosting i tehničko održavanje."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Podaci se mogu dostaviti nadležnim državnim organima kada je to propisano zakonom."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Podatke o ličnosti ne prodajemo trećim licima."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Za funkcionisanje internet stranice koristimo sledeće eksterne tehnološke servise:"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "text": "Netlify — hosting i isporuka sadržaja internet stranice."
+                  }
+                ],
+                [
+                  {
+                    "text": "ImageKit — optimizacija i isporuka fotografija i drugih medijskih sadržaja."
+                  }
+                ],
+                [
+                  {
+                    "text": "OpenFreeMap — prikaz interaktivne mape prodajnih mesta."
+                  }
+                ],
+                [
+                  {
+                    "text": "Web3Forms — tehnička obrada i prosleđivanje upita."
+                  }
+                ],
+                [
+                  {
+                    "text": "hCaptcha — bezbednosna verifikacija i zaštita kontakt formi."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Prilikom korišćenja ovih servisa mogu se obrađivati tehnički podaci neophodni za pružanje njihovih funkcionalnosti."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "6. Međunarodni prenos podataka"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Korišćenje eksternih tehnoloških servisa, uključujući Web3Forms, može podrazumevati obradu i čuvanje podataka izvan teritorije Republike Srbije, uključujući infrastrukturu u Sjedinjenim Američkim Državama i drugim državama u kojima pružaoci usluga posluju."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Informacije o primenjenim merama zaštite i načinu na koji možete dobiti njihov primerak dostupne su na zahtev putem kontakt adrese navedene u ovoj Politici."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "7. Rok čuvanja podataka"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Podatke o ličnosti čuvamo samo onoliko dugo koliko je potrebno za ostvarivanje svrhe zbog koje su prikupljeni, odnosno u skladu sa primenjivim zakonskim obavezama."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Podaci dostavljeni putem kontakt formi čuvaju se u Web3Forms sistemu u periodu od 30 dana."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Podatke koji su prosleđeni na naše e-mail adrese čuvamo 60 dana."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Ukoliko komunikacija dovede do uspostavljanja poslovne saradnje, relevantni podaci mogu se čuvati tokom trajanja poslovnog odnosa i nakon njegovog završetka, u skladu sa zakonskim obavezama i potrebom ostvarivanja ili zaštite pravnih zahteva."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "8. Bezbednost podataka"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Primenjujemo odgovarajuće tehničke i organizacione mere radi zaštite podataka o ličnosti od neovlašćenog pristupa, gubitka, izmene, zloupotrebe ili neovlašćenog otkrivanja."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Pristup podacima ograničen je na lica kojima su oni potrebni radi obavljanja poslovnih aktivnosti i pružanja odgovarajućih usluga."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "9. Vaša prava"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "U skladu sa Zakonom o zaštiti podataka o ličnosti, pod zakonom propisanim uslovima imate pravo da:"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "text": "Zatražite informacije o obradi svojih podataka i pristup podacima"
+                  }
+                ],
+                [
+                  {
+                    "text": "Zatražite ispravku netačnih ili dopunu nepotpunih podataka"
+                  }
+                ],
+                [
+                  {
+                    "text": "Zatražite brisanje podataka"
+                  }
+                ],
+                [
+                  {
+                    "text": "Zatražite ograničenje obrade"
+                  }
+                ],
+                [
+                  {
+                    "text": "Podnesete prigovor na obradu podataka"
+                  }
+                ],
+                [
+                  {
+                    "text": "Zatražite prenosivost podataka"
+                  }
+                ],
+                [
+                  {
+                    "text": "Povučete prethodno dati pristanak, kada se obrada zasniva na pristanku"
+                  }
+                ],
+                [
+                  {
+                    "text": "Podnesete pritužbu nadležnom organu za zaštitu podataka o ličnosti"
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Povlačenje pristanka ne utiče na zakonitost obrade izvršene pre njegovog povlačenja."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Za ostvarivanje svojih prava možete nam se obratiti putem e-mail adrese tronosavoda@gmail.com"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Na zahteve odgovaramo u rokovima propisanim zakonom, po pravilu u roku od 30 dana od prijema zahteva."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Imate pravo da podnesete pritužbu Povereniku za informacije od javnog značaja i zaštitu podataka o ličnosti Republike Srbije."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Internet stranica: "
+                },
+                {
+                  "type": "external-link",
+                  "text": "www.poverenik.rs",
+                  "href": "https://www.poverenik.rs",
+                  "newTab": false
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "10. Dostavljanje podataka"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Dostavljanje podataka putem kontakt formi je dobrovoljno."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Međutim, određeni podaci neophodni su kako bismo mogli da odgovorimo na vaš upit ili razmotrimo zahtev za poslovnu saradnju."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Obavezna polja označena su u okviru odgovarajuće kontakt forme."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "11. Automatizovano donošenje odluka"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Ne koristimo podatke dostavljene putem kontakt formi za automatizovano donošenje odluka koje proizvode pravne ili slične značajne posledice po korisnike."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "12. Privatnost maloletnih lica"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Naša internet stranica nije namenjena prikupljanju podataka o ličnosti dece."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Kontakt forme i forme za poslovnu saradnju namenjene su punoletnim korisnicima."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Ukoliko smatrate da nam je maloletno lice dostavilo podatke o ličnosti bez odgovarajućeg odobrenja, možete nam se obratiti kako bismo preduzeli odgovarajuće mere."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "13. Linkovi ka drugim internet stranicama"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Naša internet stranica može sadržati linkove ka drugim internet stranicama, društvenim mrežama i servisima trećih strana."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Nismo odgovorni za politike privatnosti i načine obrade podataka na internet stranicama kojima ne upravljamo."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Preporučujemo da se upoznate sa politikama privatnosti tih servisa pre njihovog korišćenja."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "14. Izmene Politike privatnosti"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Ova Politika privatnosti može biti izmenjena usled promena zakonskih propisa, tehničkih funkcionalnosti internet stranice ili načina obrade podataka."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Aktuelna verzija Politike privatnosti uvek će biti dostupna na ovoj internet stranici, uz datum poslednjeg ažuriranja."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "15. Kontakt"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Za sva pitanja, zahteve ili dodatne informacije u vezi sa zaštitom podataka o ličnosti možete nam se obratiti putem:"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "E-mail: tronosavoda@gmail.com"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Adresa: Stefana Tronoškog 28, 15302 Korenita"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

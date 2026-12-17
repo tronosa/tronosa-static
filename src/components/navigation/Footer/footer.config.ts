@@ -48,10 +48,6 @@ export const footerGroups = [
         translationKey: "horeca",
       },
       {
-        id: "private-label",
-        translationKey: "privateLabel",
-      },
-      {
         id: "corporate-water",
         translationKey: "corporateWater",
       },

@@ -45,10 +45,8 @@ export const experienceGlowVariants = cva([
 export const experienceBackgroundTextVariants = cva([
   "pointer-events-none absolute inset-0",
   "flex items-center justify-center",
-  "whitespace-nowrap select-none",
-  "font-bold leading-none tracking-[-0.08em]",
+  "overflow-hidden select-none",
   "text-white/45",
-  "text-[clamp(3rem,14vw,15rem)]",
 ]);
 
 /* Product stage */

@@ -60,8 +60,9 @@ export async function StoryExplorerItem({
                 <Image
                   src={image.src}
                   alt={image.alt}
-                  fill
-                  sizes="(min-width: 640px) 80vw, 85vw"
+                  width={1600}
+                  height={1000}
+                  sizes="(min-width: 1024px) 1px, (min-width: 640px) 80vw, 85vw"
                   loading="lazy"
                   className="size-full object-cover"
                 />

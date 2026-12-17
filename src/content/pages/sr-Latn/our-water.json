@@ -15,7 +15,7 @@
         "type": "image-hero",
         "content": {
           "title": "Svežina koja podseća na izvor.",
-          "description": "Postoje ukusi koje ne morate dugo da upoznajete da biste ih zapamtili. Tronoša je prirodna izvorska voda iz Korenite, u okolini Loznice. Pitka, nenametljiva i sa karakterom kraja iz kojeg dolazi.",
+          "description": "Postoje ukusi koje ne morate dugo da upoznajete da biste ih zapamtili. Tronoša je prirodna izvorska voda iz Korenite, malog skrivenog mesta u okolini Loznice. Pitka, nenametljiva i sa karakterom kraja iz kojeg dolazi.\nIzvire na manastirskom imanju, a mi verujemo da u sebi krije vekovne tajne, price i sećanja sa ovih prostora.",
           "image": {
             "alt": "",
             "desktop": {
@@ -46,7 +46,7 @@
         "content": {
           "title": "Pitkost je stvar ukusa. Poreklo nije.",
           "paragraphs": [
-            "Ono što osetite u gutljaju pripada vašem doživljaju. Ono što znamo o vodi počinje na konkretnom mestu: izvorištu Devet Jugovića. Zato nam je važno da, osim prepoznatljivog osećaja svežine, možete da upoznate i njeno poreklo."
+            "Ono što osetite u gutljaju pripada vašem doživljaju. Ono što znamo o vodi počinje na konkretnom mestu: izvorištu Devet Jugovića. Zato nam je važno da, osim prepoznatljivog osećaja svežine, upoznate i njeno poreklo."
           ],
           "mediaPosition": "left",
           "media": {
@@ -85,7 +85,7 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Sastav vode je deo njenog prirodnog identiteta. Informacije o mineralnom sastavu Tronoše donosimo pregledno, kako biste mogli da znate šta birate."
+                  "text": "Sastav vode je deo njenog prirodnog identiteta. Autentičan sastav, direktno sa izvora, očuvan u svakoj boci, ono je na šta smo ponosni."
                 }
               ]
             }
@@ -111,7 +111,7 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Od izvorišta do zatvorenog pakovanja, kvalitet je odgovornost ljudi koji učestvuju u proizvodnji. Tehnološke i laboratorijske provere deo su načina na koji brinemo o proizvodu koji nosi naše ime."
+                  "text": "Od izvorišta do zatvorenog pakovanja, kvalitet je odgovornost ljudi koji učestvuju u proizvodnji. Tehnološke i laboratorijske provere deo su načina na koji svakodnevno brinemo o proizvodu koji nosi naše ime."
                 }
               ]
             }
@@ -126,19 +126,41 @@
           "items": [
             {
               "question": "Odakle dolazi Tronoša?",
-              "answer": "Sa izvorišta Devet Jugovića, u području Korenite kod Loznice."
+              "answer": "Sa izvorišta Devet Jugovića, pokraj manastira Tronoša, u mestu Korenite kod Loznice."
             },
             {
               "question": "Da li je Tronoša gazirana ili negazirana?",
-              "answer": "U ponudi su obe varijante. Pregled pakovanja nalazi se na stranici Proizvodi."
+              "answer": "U ponudi su obe varijante. Pregled dostupnih pakovanja nalazi se na stranici Proizvodi."
             },
             {
               "question": "Gde mogu da proverim sastav?",
-              "answer": "Na deklaraciji proizvoda."
+              "answer": "Na deklaraciji proizvoda i u tabeli na ovoj stranici."
             },
             {
               "question": "Kako se čuva voda?",
-              "answer": "Pratite uputstvo na deklaraciji i čuvajte pakovanje od direktnog sunca i izvora toplote."
+              "answer": "Pratite uputstvo na deklaraciji i čuvajte pakovanje od direktnog sunca i izvora toplote. Naši korisnici su primetili da Tronoša ostaje duže hladna i sveža od drugih voda na tržištu. Idealna kao letnje osveženje."
+            },
+            {
+              "question": "Gde mogu da kupim Tronošu?",
+              "answer": "Pogledajte aktuelna prodajna mesta ili nam pošaljite upit."
+            }
+          ]
+        }
+      },
+      {
+        "id": "our-water-quality-policy",
+        "type": "content-section",
+        "content": {
+          "width": "medium",
+          "blocks": [
+            {
+              "type": "heading",
+              "level": 2,
+              "children": [
+                {
+                  "text": "Politika kvaliteta"
+                }
+              ]
             }
           ]
         }

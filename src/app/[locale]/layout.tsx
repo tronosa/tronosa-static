@@ -1,3 +1,4 @@
+import type { Viewport } from "next";
 import type { ReactNode } from "react";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { notFound } from "next/navigation";
@@ -16,6 +17,13 @@ type Props = {
   params: Promise<{
     locale: string;
   }>;
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#f8f6ef",
+  colorScheme: "light",
 };
 
 function getImageKitOrigin(): string | null {

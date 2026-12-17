@@ -64,3 +64,17 @@ i18n-usage-audit.txt
 .k6/
 
 media-source
+
+# Privacy audit
+privacy-audit.json
+privacy-network-audit.json
+privacy-captcha-audit.json
+privacy-web3forms-audit.json
+privacy-map-audit.json
+privacy-locale-audit.json
+privacy-staging-cookies-audit.json
+privacy-staging-network-audit.json
+privacy-staging-captcha-audit.json
+privacy-staging-web3forms-audit.json
+privacy-staging-map-audit.json
+privacy-staging-locale-audit.json

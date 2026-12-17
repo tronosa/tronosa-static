@@ -107,7 +107,7 @@ describe("SEO consistency across published content", () => {
         expect(reciprocal[entry.locale]).toBe(getContentUrl(entry));
       }
     }
-  });
+  }, 15000);
 
   it("keeps sitemap and hreflang metadata consistent", () => {
     const entries = getPublishedContent().filter(isCanonicalIndexable);

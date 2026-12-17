@@ -1,7 +1,11 @@
 :root {
   color-scheme: light;
 
-  /* Brand palette */
+  /* ==========================================================
+   * Brand palette
+   * Reference color space: sRGB
+   * ========================================================== */
+
   --brand-forest: #173f35;
   --brand-sage: #47675a;
   --brand-mineral: #6b9692;
@@ -11,57 +15,154 @@
   --brand-ivory: #f8f6ef;
   --brand-graphite: #252a28;
 
+  /* Extended forest palette */
+
+  --brand-forest-deep: #102f27;
+  --brand-forest-light: #e5eee9;
+  --brand-forest-mist: #f0f5f2;
+
+  /* Extended bronze palette */
+
+  --brand-bronze-deep: #805b3b;
+  --brand-bronze-light: #f2e8de;
+
   /* Turquoise palette */
+
   --brand-turquoise: #007d88;
   --brand-turquoise-deep: #00636d;
   --brand-turquoise-light: #e5f3f4;
 
   /* Water palette */
+
   --brand-water-deep: #214c60;
+  --brand-water-darker: #183b4b;
   --brand-water: #a8cdd4;
   --brand-water-light: #dcebf0;
   --brand-water-mist: #edf6f5;
 
-  /* Semantic colors */
+  /* Neutral palette */
+
+  --neutral-white: #ffffff;
+  --neutral-surface: #fffdf8;
+  --neutral-border: #d8d5c9;
+  --neutral-border-strong: #898d80;
+
+  /* ==========================================================
+   * Semantic colors
+   * ========================================================== */
+
+  /* Page background and typography */
+
   --background: var(--brand-ivory);
   --foreground: var(--brand-graphite);
   --foreground-muted: var(--brand-sage);
-  --foreground-bronze: #805b3b;
+  --foreground-bronze: var(--brand-bronze-deep);
+  --foreground-inverse: var(--neutral-white);
 
-  --surface: #fffdf8;
+  /* Surfaces */
+
+  --surface: var(--neutral-surface);
   --surface-muted: var(--brand-stone);
+  --surface-natural: var(--brand-forest-mist);
+  --surface-water: var(--brand-water-mist);
+  --surface-warm: var(--brand-bronze-light);
 
-  --primary: var(--brand-turquoise);
-  --primary-foreground: #ffffff;
-  --primary-hover: var(--brand-turquoise-deep);
-  --primary-subtle: var(--brand-turquoise-light);
+  /* Primary interaction */
+
+  --primary: var(--brand-forest);
+  --primary-foreground: var(--neutral-white);
+  --primary-hover: var(--brand-forest-deep);
+  --primary-active: var(--brand-forest-deep);
+  --primary-subtle: var(--brand-forest-light);
+  --primary-subtle-foreground: var(--brand-forest);
+
+  /* Secondary interaction */
+
+  --secondary: var(--brand-water-deep);
+  --secondary-foreground: var(--neutral-white);
+  --secondary-hover: var(--brand-water-darker);
+  --secondary-active: var(--brand-water-darker);
+  --secondary-subtle: var(--brand-water-light);
+  --secondary-subtle-foreground: var(--brand-water-deep);
+
+  /* Accent colors */
 
   --accent: var(--brand-mineral);
   --accent-foreground: var(--brand-forest);
+  --accent-strong: var(--brand-mineral-deep);
+  --accent-strong-foreground: var(--neutral-white);
+  --accent-subtle: var(--brand-water-mist);
+  --accent-subtle-foreground: var(--brand-forest);
+
+  /* Warm decorative accents */
 
   --accent-warm: var(--brand-bronze);
+  --accent-warm-foreground: var(--brand-bronze-deep);
+  --accent-warm-subtle: var(--brand-bronze-light);
 
-  --border: #d8d5c9;
-  --focus-ring: var(--brand-turquoise-deep);
+  /* Borders and focus indicators */
 
-  /* Product colors */
+  --border: var(--neutral-border);
+  --border-strong: var(--neutral-border-strong);
+  --border-interactive: var(--brand-sage);
+
+  --focus-ring: var(--brand-mineral-deep);
+  --focus-ring-inverse: var(--neutral-white);
+
+  /* ==========================================================
+   * Feedback colors
+   * ========================================================== */
+
+  --success: #216044;
+  --success-foreground: var(--neutral-white);
+  --success-subtle: #e7f2eb;
+  --success-border: #69967d;
+
+  --error: #a12828;
+  --error-foreground: var(--neutral-white);
+  --error-subtle: #fbecec;
+  --error-border: #b65b5b;
+
+  --warning: #80521c;
+  --warning-foreground: var(--neutral-white);
+  --warning-subtle: #fcf3e4;
+  --warning-border: #ae844e;
+
+  --info: var(--brand-water-deep);
+  --info-foreground: var(--neutral-white);
+  --info-subtle: var(--brand-water-light);
+  --info-border: var(--brand-mineral-deep);
+
+  /* ==========================================================
+   * Product colors
+   * ========================================================== */
+
   --product-surface: var(--brand-water-light);
   --product-surface-subtle: var(--brand-water-mist);
   --product-foreground: var(--brand-water-deep);
   --product-accent: var(--brand-mineral-deep);
   --product-border: var(--brand-water);
 
-  /* Dialog colors */
+  /* ==========================================================
+   * Dialog colors
+   * ========================================================== */
+
   --dialog-surface: var(--surface);
   --dialog-overlay: var(--brand-graphite);
 
+  /* ==========================================================
+   * Layout
+   * ========================================================== */
+
   /* Container widths */
+
   --container-wide: 90rem;
   --container-default: 75rem;
   --container-narrow: 48rem;
   --container-prose: 42.5rem;
 
   /* Fluid typography */
+
   --type-display: clamp(2.75rem, 5vw, 4.5rem);
   --type-h1: clamp(2.25rem, 4vw, 3.5rem);
   --type-h2: clamp(1.75rem, 3vw, 2.5rem);
@@ -69,12 +170,16 @@
   --type-h4: clamp(1.125rem, 1.5vw, 1.375rem);
   --type-lead: clamp(1.125rem, 1.5vw, 1.25rem);
 
+  /* Border radius */
+
   --radius-control: 0.5rem;
   --radius-card: 1rem;
 
-  --site-header-height-mobile: 88px;
-  --site-header-height-tablet: 104px;
-  --site-header-height-desktop: 104px;
+  /* Header dimensions */
+
+  --site-header-height-mobile: 72px;
+  --site-header-height-tablet: 88px;
+  --site-header-height-desktop: 88px;
 
   --site-header-content-gap: 20px;
 
@@ -85,28 +190,102 @@
   );
 }
 
+/* ============================================================
+ * Tailwind CSS theme integration
+ * ============================================================ */
+
 @theme inline {
+  /* Typography */
+
   --font-sans: var(--font-montserrat), Arial, sans-serif;
+
+  /* Background and foreground */
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-foreground-muted: var(--foreground-muted);
   --color-foreground-bronze: var(--foreground-bronze);
+  --color-foreground-inverse: var(--foreground-inverse);
+
+  /* Surfaces */
 
   --color-surface: var(--surface);
   --color-surface-muted: var(--surface-muted);
+  --color-surface-natural: var(--surface-natural);
+  --color-surface-water: var(--surface-water);
+  --color-surface-warm: var(--surface-warm);
+
+  /* Primary interaction */
 
   --color-primary: var(--primary);
   --color-primary-foreground: var(--primary-foreground);
   --color-primary-hover: var(--primary-hover);
+  --color-primary-active: var(--primary-active);
   --color-primary-subtle: var(--primary-subtle);
+  --color-primary-subtle-foreground: var(--primary-subtle-foreground);
+
+  /* Secondary interaction */
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary-hover: var(--secondary-hover);
+  --color-secondary-active: var(--secondary-active);
+  --color-secondary-subtle: var(--secondary-subtle);
+  --color-secondary-subtle-foreground: var(--secondary-subtle-foreground);
+
+  /* Accent colors */
 
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-strong-foreground: var(--accent-strong-foreground);
+  --color-accent-subtle: var(--accent-subtle);
+  --color-accent-subtle-foreground: var(--accent-subtle-foreground);
+
+  /* Warm accents */
+
   --color-accent-warm: var(--accent-warm);
+  --color-accent-warm-foreground: var(--accent-warm-foreground);
+  --color-accent-warm-subtle: var(--accent-warm-subtle);
+
+  /* Borders and focus */
 
   --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-border-interactive: var(--border-interactive);
+
   --color-focus-ring: var(--focus-ring);
+  --color-focus-ring-inverse: var(--focus-ring-inverse);
+
+  /* Feedback: success */
+
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-success-subtle: var(--success-subtle);
+  --color-success-border: var(--success-border);
+
+  /* Feedback: error */
+
+  --color-error: var(--error);
+  --color-error-foreground: var(--error-foreground);
+  --color-error-subtle: var(--error-subtle);
+  --color-error-border: var(--error-border);
+
+  /* Feedback: warning */
+
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-warning-subtle: var(--warning-subtle);
+  --color-warning-border: var(--warning-border);
+
+  /* Feedback: information */
+
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --color-info-subtle: var(--info-subtle);
+  --color-info-border: var(--info-border);
+
+  /* Core brand palette */
 
   --color-brand-forest: var(--brand-forest);
   --color-brand-sage: var(--brand-sage);
@@ -117,14 +296,32 @@
   --color-brand-ivory: var(--brand-ivory);
   --color-brand-graphite: var(--brand-graphite);
 
+  /* Extended forest palette */
+
+  --color-brand-forest-deep: var(--brand-forest-deep);
+  --color-brand-forest-light: var(--brand-forest-light);
+  --color-brand-forest-mist: var(--brand-forest-mist);
+
+  /* Extended bronze palette */
+
+  --color-brand-bronze-deep: var(--brand-bronze-deep);
+  --color-brand-bronze-light: var(--brand-bronze-light);
+
+  /* Turquoise palette */
+
   --color-brand-turquoise: var(--brand-turquoise);
   --color-brand-turquoise-deep: var(--brand-turquoise-deep);
   --color-brand-turquoise-light: var(--brand-turquoise-light);
 
+  /* Water palette */
+
   --color-brand-water-deep: var(--brand-water-deep);
+  --color-brand-water-darker: var(--brand-water-darker);
   --color-brand-water: var(--brand-water);
   --color-brand-water-light: var(--brand-water-light);
   --color-brand-water-mist: var(--brand-water-mist);
+
+  /* Product colors */
 
   --color-product-surface: var(--product-surface);
   --color-product-surface-subtle: var(--product-surface-subtle);
@@ -132,8 +329,12 @@
   --color-product-accent: var(--product-accent);
   --color-product-border: var(--product-border);
 
+  /* Dialog colors */
+
   --color-dialog-surface: var(--dialog-surface);
   --color-dialog-overlay: var(--dialog-overlay);
+
+  /* Navigation animations */
 
   --animate-nav-enter: nav-enter 350ms cubic-bezier(0.22, 1, 0.36, 1) both;
 
@@ -163,6 +364,10 @@
     }
   }
 }
+
+/* ============================================================
+ * Responsive layout tokens
+ * ============================================================ */
 
 @media (min-width: 768px) {
   :root {

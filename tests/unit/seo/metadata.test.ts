@@ -239,7 +239,12 @@ describe("Twitter metadata", () => {
 
     expect(createSeoMetadata(entry).twitter).toMatchObject({
       card: "summary_large_image",
-      images: [`${SITE_URL}/assets/images/social.jpg`],
+      images: [
+        {
+          url: `${SITE_URL}/assets/images/social.jpg`,
+          alt: entry.data.seo.openGraph?.image?.alt,
+        },
+      ],
     });
   });
 

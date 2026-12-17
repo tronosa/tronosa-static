@@ -46,8 +46,9 @@ export function StoryExplorerMedia({
                 <Image
                   src={story.image.src}
                   alt=""
-                  fill
-                  sizes="(min-width: 1440px) 640px, 45vw"
+                  width={1200}
+                  height={1500}
+                  sizes="(max-width: 1023px) 1px, (min-width: 1440px) 640px, 45vw"
                   loading="lazy"
                   className={storyExplorerMediaImageVariants()}
                 />
