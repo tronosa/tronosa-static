@@ -116,6 +116,22 @@
               "label": "Негазирана вода",
               "products": [
                 {
+                  "id": "still-250ml",
+                  "title": "Негазирана вода",
+                  "description": "Питкост и осећај изворске свежине, у паковању по вашој мери.",
+                  "volume": "0,25 L",
+                  "image": {
+                    "src": "/products/still-water-250ml.webp",
+                    "alt": "Троноша негазирана вода у паковању од 0,25 литара",
+                    "width": 600,
+                    "height": 1200
+                  },
+                  "appearance": {
+                    "backgroundColor": "#E5EEE7",
+                    "accentColor": "#244D39"
+                  }
+                },
+                {
                   "id": "still-500ml",
                   "title": "Негазирана вода",
                   "description": "Питкост и осећај изворске свежине, у паковању по вашој мери.",
@@ -217,6 +233,22 @@
               "id": "sparkling",
               "label": "Газирана вода",
               "products": [
+                {
+                  "id": "sparkling-250ml",
+                  "title": "Газирана вода",
+                  "description": "За тренутке којима прија мало више живости.",
+                  "volume": "0,25 L",
+                  "image": {
+                    "src": "/products/sparkling-water-250ml.webp",
+                    "alt": "Троноша газирана вода у паковању од 0,25 литара",
+                    "width": 600,
+                    "height": 1200
+                  },
+                  "appearance": {
+                    "backgroundColor": "#DCEBF0",
+                    "accentColor": "#214C60"
+                  }
+                },
                 {
                   "id": "sparkling-500ml",
                   "title": "Газирана вода",

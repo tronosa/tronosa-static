@@ -116,6 +116,22 @@
               "label": "Still Water",
               "products": [
                 {
+                  "id": "still-250ml",
+                  "title": "Still Water",
+                  "description": "The refreshing taste of natural spring water, in a size that suits you.",
+                  "volume": "0.25 L",
+                  "image": {
+                    "src": "/products/still-water-250ml.webp",
+                    "alt": "Tronoša still spring water in a 250 ml bottle",
+                    "width": 600,
+                    "height": 1200
+                  },
+                  "appearance": {
+                    "backgroundColor": "#E5EEE7",
+                    "accentColor": "#244D39"
+                  }
+                },
+                {
                   "id": "still-500ml",
                   "title": "Still Water",
                   "description": "The refreshing taste of natural spring water, in a size that suits you.",
@@ -217,6 +233,22 @@
               "id": "sparkling",
               "label": "Sparkling Water",
               "products": [
+                {
+                  "id": "sparkling-250ml",
+                  "title": "Sparkling Water",
+                  "description": "For moments that call for a little extra sparkle.",
+                  "volume": "0.25 L",
+                  "image": {
+                    "src": "/products/sparkling-water-250ml.webp",
+                    "alt": "Tronoša sparkling water in a 250 ml bottle",
+                    "width": 600,
+                    "height": 1200
+                  },
+                  "appearance": {
+                    "backgroundColor": "#DCEBF0",
+                    "accentColor": "#214C60"
+                  }
+                },
                 {
                   "id": "sparkling-500ml",
                   "title": "Sparkling Water",
