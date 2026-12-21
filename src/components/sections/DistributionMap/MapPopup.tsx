@@ -1,5 +1,7 @@
 "use client";
 
+import { distributionMapEyebrowVariants } from "./distribution-map.variants";
+
 import { useId } from "react";
 import Image from "next/image";
 
@@ -155,7 +157,7 @@ export function MapPopup({ location, messages, onClose }: MapPopupProps) {
       )}
 
       <div className="distribution-map__popup-body">
-        <span className="distribution-map__eyebrow">
+        <span className={distributionMapEyebrowVariants()}>
           {messages[location.type]}
         </span>
 

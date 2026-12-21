@@ -30,8 +30,8 @@ export const headerInnerVariants = cva(
 
     "lg:[body:has([data-article-hero])_&]:bg-white/6",
 
-    "backdrop-blur-sm",
-    "backdrop-saturate-100",
+    "[body:has([data-video-hero],[data-image-hero],[data-article-hero])_&]:backdrop-blur-sm",
+    "[body:has([data-video-hero],[data-image-hero],[data-article-hero])_&]:backdrop-saturate-100",
 
     "shadow-[0_8px_32px_rgba(23,63,53,0.06)]",
     "[body:has([data-home-page])_&]:shadow-none",

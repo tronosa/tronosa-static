@@ -1,5 +1,7 @@
 "use client";
 
+import { distributionMapEyebrowVariants } from "./distribution-map.variants";
+
 import dynamic from "next/dynamic";
 import {
   useCallback,
@@ -172,7 +174,7 @@ export function DistributionMapClient({
     <Section aria-labelledby={headingId} className={cn("distribution-map")}>
       <Container size="wide">
         <header className="distribution-map__header">
-          <span className="distribution-map__eyebrow">
+          <span className={distributionMapEyebrowVariants()}>
             {eyebrow ?? messages.eyebrow}
           </span>
 

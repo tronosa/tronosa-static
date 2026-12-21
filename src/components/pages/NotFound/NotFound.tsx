@@ -51,7 +51,13 @@ export async function NotFound() {
     >
       <Container size="wide">
         <div className={notFoundContainerVariants()}>
-          <Typography as="p" className={notFoundEyebrowVariants()}>
+          <Typography
+            as="p"
+            variant={null}
+            tone={null}
+            weight={null}
+            className={notFoundEyebrowVariants()}
+          >
             {t("eyebrow")}
           </Typography>
 

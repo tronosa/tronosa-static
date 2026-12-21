@@ -346,7 +346,7 @@
             "image": {
               "alt": "Извор Девет Југовића у околини Лознице",
               "desktop": {
-                "src": "/images/jug-bogdan-spring.webp",
+                "src": "/images/tronosa-from-sky.webp",
                 "width": 1600,
                 "height": 1200
               }
@@ -365,13 +365,8 @@
           "width": "medium",
           "blocks": [
             {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "ОД ИЗВОРА ДО ВАС",
-                  "color": "bronze"
-                }
-              ]
+              "type": "eyebrow",
+              "text": "ОД ИЗВОРА ДО ВАС"
             },
             {
               "type": "heading",
@@ -425,7 +420,7 @@
               "headline": "За ресторане, хотеле и угоститељске објекте.",
               "cta": {
                 "label": "За угоститеље",
-                "pageId": "our-story"
+                "pageId": "horeca"
               }
             },
             {
@@ -434,7 +429,8 @@
               "headline": "Вода са етикетом вашег бренда, према договореним могућностима.",
               "cta": {
                 "label": "Private Label",
-                "pageId": "our-story"
+                "pageId": "horeca",
+                "sectionId": "private-label-introduction"
               }
             },
             {
@@ -443,7 +439,7 @@
               "headline": "За пословне просторе, догађаје и дистрибутивне партнере.",
               "cta": {
                 "label": "Пословна сарадња",
-                "pageId": "our-story"
+                "pageId": "partners"
               }
             }
           ],
@@ -469,7 +465,7 @@
             "image": {
               "alt": "Иницијатива посвећена очувању природе, културе и вредности локалне заједнице",
               "desktop": {
-                "src": "/images/placeholder.webp",
+                "src": "/images/our-people.webp",
                 "width": 1600,
                 "height": 1000
               }
@@ -484,13 +480,8 @@
           "width": "medium",
           "blocks": [
             {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "ПРИЧЕ СА ИЗВОРА",
-                  "color": "bronze"
-                }
-              ]
+              "type": "eyebrow",
+              "text": "ПРИЧЕ СА ИЗВОРА"
             },
             {
               "type": "heading",

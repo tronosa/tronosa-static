@@ -1,3 +1,5 @@
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import { cva } from "class-variance-authority";
 
 export const editorialMediaVariants = cva([
@@ -26,12 +28,7 @@ export const editorialMediaTextVariants = cva(
   },
 );
 
-export const editorialMediaEyebrowVariants = cva([
-  "text-xs font-semibold uppercase",
-  "tracking-[0.18em]",
-  "text-foreground-bronze",
-  "md:text-sm",
-]);
+export const editorialMediaEyebrowVariants = eyebrowVariants;
 
 export const editorialMediaTitleVariants = cva([
   "max-w-2xl text-balance text-brand-mineral-deep",

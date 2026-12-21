@@ -18,7 +18,6 @@ import {
   sourceClosingLayoutVariants,
   sourceClosingContentVariants,
   sourceClosingEyebrowVariants,
-  sourceClosingAccentVariants,
   sourceClosingTitleVariants,
   sourceClosingDescriptionVariants,
   sourceClosingCtaVariants,
@@ -49,14 +48,7 @@ export async function SourceClosing({ pageId }: SourceClosingProps) {
       <Container size="wide">
         <div className={sourceClosingLayoutVariants()}>
           <div className={sourceClosingContentVariants()}>
-            <p className={sourceClosingEyebrowVariants()}>
-              <span
-                aria-hidden="true"
-                className={sourceClosingAccentVariants()}
-              />
-
-              {t("eyebrow")}
-            </p>
+            <p className={sourceClosingEyebrowVariants()}>{t("eyebrow")}</p>
 
             <h2
               id="source-closing-heading"

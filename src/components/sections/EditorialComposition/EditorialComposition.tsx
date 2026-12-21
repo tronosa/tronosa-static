@@ -57,9 +57,9 @@ export function EditorialComposition({
           {eyebrow && (
             <Typography
               as="p"
-              variant="caption"
-              weight="semibold"
+              variant={null}
               tone={null}
+              weight={null}
               className={compositionEyebrowVariants()}
             >
               {eyebrow}

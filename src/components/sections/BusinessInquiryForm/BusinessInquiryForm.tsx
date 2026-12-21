@@ -21,7 +21,6 @@ import {
   businessInquiryFormLayoutVariants,
   businessInquiryFormHeaderVariants,
   businessInquiryFormEyebrowVariants,
-  businessInquiryFormMarkerVariants,
   businessInquiryFormTitleVariants,
   businessInquiryFormDescriptionVariants,
   businessInquiryFormMediaVariants,
@@ -160,16 +159,11 @@ async function BusinessInquiryFormSection({
             {eyebrow && (
               <Typography
                 as="p"
-                variant="caption"
-                tone="accent"
-                weight="semibold"
+                variant={null}
+                tone={null}
+                weight={null}
                 className={businessInquiryFormEyebrowVariants()}
               >
-                <span
-                  aria-hidden="true"
-                  className={businessInquiryFormMarkerVariants()}
-                />
-
                 {eyebrow}
               </Typography>
             )}

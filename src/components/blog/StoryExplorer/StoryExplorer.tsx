@@ -11,7 +11,6 @@ import {
   storyExplorerVariants,
   storyExplorerHeaderVariants,
   storyExplorerEyebrowVariants,
-  storyExplorerAccentVariants,
   storyExplorerTitleVariants,
   storyExplorerDescriptionVariants,
   storyExplorerListVariants,
@@ -46,11 +45,6 @@ export async function StoryExplorer({ articles }: StoryExplorerProps) {
       <Container size="wide">
         <header className={storyExplorerHeaderVariants()}>
           <p className={storyExplorerEyebrowVariants()}>
-            <span
-              aria-hidden="true"
-              className={storyExplorerAccentVariants()}
-            />
-
             {t("index.explorer.eyebrow")}
           </p>
 

@@ -7,6 +7,7 @@ import { Typography } from "@/components/ui/Typography";
 import { cn } from "@/lib/cn";
 
 import type { TextHeroProps } from "./types";
+import { textHeroEyebrowVariants } from "./text-hero.variants";
 
 export function TextHero({
   eyebrow,
@@ -34,8 +35,10 @@ export function TextHero({
               variant="caption"
               tone="accent"
               weight="semibold"
-              align={alignment}
-              className="uppercase tracking-[0.16em]"
+              className={cn(
+                textHeroEyebrowVariants(),
+                centered ? "text-center" : "text-left",
+              )}
             >
               {eyebrow}
             </Typography>

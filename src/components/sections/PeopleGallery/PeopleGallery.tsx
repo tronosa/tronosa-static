@@ -4,8 +4,8 @@ import { Section } from "@/components/ui/Section";
 import { Container } from "@/components/ui/Container";
 import { Typography } from "@/components/ui/Typography";
 
-import { cn } from "@/lib/cn";
 import { IMAGE_QUALITY } from "@/lib/media/image-quality";
+import { IMAGE_SIZES } from "@/lib/media/image-sizes";
 
 import type { PeopleGalleryContent } from "./people-gallery.schema";
 
@@ -20,11 +20,6 @@ import {
   peopleGalleryItemVariants,
   peopleGalleryImageVariants,
 } from "./people-gallery.variants";
-
-import styles from "./people-gallery.module.css";
-import { IMAGE_SIZES } from "@/lib/media/image-sizes";
-
-const IMAGE_POSITIONS = [0, 1, 2] as const;
 
 type GalleryCount = keyof typeof IMAGE_SIZES.peopleGallery;
 
@@ -52,15 +47,7 @@ export function PeopleGallery({
         <header className={peopleGalleryHeaderVariants()}>
           <div className={peopleGalleryHeadingVariants()}>
             {eyebrow && (
-              <Typography
-                as="p"
-                variant="caption"
-                weight="semibold"
-                tone={null}
-                className={peopleGalleryEyebrowVariants()}
-              >
-                {eyebrow}
-              </Typography>
+              <p className={peopleGalleryEyebrowVariants()}>{eyebrow}</p>
             )}
 
             <Typography
@@ -85,39 +72,25 @@ export function PeopleGallery({
 
         <div
           data-count={count}
-          className={cn(peopleGalleryGridVariants({ count }), styles.gallery)}
+          className={peopleGalleryGridVariants({ count })}
         >
-          {images.map((image, index) => {
-            const position = IMAGE_POSITIONS[index];
-
-            return (
-              <figure
-                key={`${image.desktop.src}-${index}`}
-                data-position={position}
-                className={cn(
-                  peopleGalleryItemVariants({
-                    position,
-                  }),
-                  styles.item,
-                )}
-              >
-                <div
-                  className={peopleGalleryImageVariants({
-                    count,
-                  })}
-                >
-                  <Picture
-                    {...image}
-                    ratio="fill"
-                    fit="cover"
-                    loading="lazy"
-                    quality={IMAGE_QUALITY.editorial}
-                    sizes={IMAGE_SIZES.peopleGallery[count]}
-                  />
-                </div>
-              </figure>
-            );
-          })}
+          {images.map((image, index) => (
+            <figure
+              key={`${image.desktop.src}-${index}`}
+              className={peopleGalleryItemVariants()}
+            >
+              <div className={peopleGalleryImageVariants({ count })}>
+                <Picture
+                  {...image}
+                  ratio="fill"
+                  fit="cover"
+                  loading="lazy"
+                  quality={IMAGE_QUALITY.editorial}
+                  sizes={IMAGE_SIZES.peopleGallery[count]}
+                />
+              </div>
+            </figure>
+          ))}
         </div>
       </Container>
     </Section>

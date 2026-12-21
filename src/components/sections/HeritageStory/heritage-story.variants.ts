@@ -1,3 +1,5 @@
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import { cva } from "class-variance-authority";
 
 export const heritageVariants = cva(["relative isolate"]);
@@ -8,7 +10,7 @@ export const heritageHeaderVariants = cva([
   "md:mb-14 md:gap-6",
 ]);
 
-export const heritageEyebrowVariants = cva(["uppercase"]);
+export const heritageEyebrowVariants = eyebrowVariants;
 
 export const heritageOrnamentVariants = cva(["flex items-center gap-3"]);
 
@@ -26,7 +28,7 @@ export const heritageImageVariants = cva([
   "relative aspect-4/3",
   "overflow-hidden rounded-2xl md:rounded-3xl",
   "sm:aspect-video",
-  "lg:aspect-[2.15/1]",
+  "lg:aspect-2/1",
 ]);
 
 export const heritageCaptionVariants = cva(["mt-4 opacity-80"]);

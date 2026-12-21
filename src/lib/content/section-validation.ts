@@ -12,8 +12,11 @@ const SINGLETON_SECTION_TYPES = new Set<SectionType>([
   "related-posts",
 ]);
 
+const ANCHOR_SECTION_TYPES = new Set<SectionType>(["editorial-statement"]);
+
 type PageReference = {
   pageId: string;
+  sectionId?: string;
   path: string;
 };
 
@@ -38,8 +41,14 @@ function collectPageReferences(
     const childPath = `${path}.${key}`;
 
     if (key === "pageId" && typeof child === "string") {
+      const sectionId =
+        "sectionId" in value && typeof value.sectionId === "string"
+          ? value.sectionId
+          : undefined;
+
       references.push({
         pageId: child,
+        sectionId,
         path: childPath,
       });
 
@@ -113,6 +122,28 @@ export function validateSectionReferences(
             `[Content] Reference to draft page "${reference.pageId}" ` +
               `in ${source}. Path: ${reference.path}.`,
           );
+        }
+
+        if (reference.sectionId) {
+          const targetSection = target.data.content.sections.find(
+            ({ id }) => id === reference.sectionId,
+          );
+
+          if (!targetSection) {
+            throw new Error(
+              `[Content] Invalid section reference "${reference.sectionId}" ` +
+                `on page "${reference.pageId}" in ${source}. ` +
+                `Path: ${reference.path}.`,
+            );
+          }
+
+          if (!ANCHOR_SECTION_TYPES.has(targetSection.type)) {
+            throw new Error(
+              `[Content] Section "${reference.sectionId}" does not support ` +
+                `anchor navigation on page "${reference.pageId}" ` +
+                `in ${source}. Path: ${reference.path}.`,
+            );
+          }
         }
       }
     }

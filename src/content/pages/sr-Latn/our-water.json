@@ -54,7 +54,7 @@
             "image": {
               "alt": "Prirodni predeo u okolini Tronoše",
               "desktop": {
-                "src": "/images/tronosa-natural-landscape.webp",
+                "src": "/images/jug-bogan-spring-close.webp",
                 "width": 1200,
                 "height": 900
               }
@@ -68,54 +68,20 @@
       },
       {
         "id": "our-water-composition",
-        "type": "content-section",
+        "type": "editorial-statement",
         "content": {
-          "width": "medium",
-          "blocks": [
-            {
-              "type": "heading",
-              "level": 2,
-              "children": [
-                {
-                  "text": "Šta se nalazi u vašoj čaši?"
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Sastav vode je deo njenog prirodnog identiteta. Autentičan sastav, direktno sa izvora, očuvan u svakoj boci, ono je na šta smo ponosni."
-                }
-              ]
-            }
-          ]
+          "layout": "panel",
+          "title": "Šta se nalazi u vašoj čaši?",
+          "description": "Sastav vode je deo njenog prirodnog identiteta. Autentičan sastav, direktno sa izvora, očuvan u svakoj boci, ono je na šta smo ponosni."
         }
       },
       {
         "id": "our-water-quality",
-        "type": "content-section",
+        "type": "editorial-statement",
         "content": {
-          "width": "medium",
-          "blocks": [
-            {
-              "type": "heading",
-              "level": 2,
-              "children": [
-                {
-                  "text": "Pažnja se ne završava na izvoru."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Od izvorišta do zatvorenog pakovanja, kvalitet je odgovornost ljudi koji učestvuju u proizvodnji. Tehnološke i laboratorijske provere deo su načina na koji svakodnevno brinemo o proizvodu koji nosi naše ime."
-                }
-              ]
-            }
-          ]
+          "layout": "statement",
+          "title": "Pažnja se ne završava na izvoru.",
+          "description": "Od izvorišta do zatvorenog pakovanja, kvalitet je odgovornost ljudi koji učestvuju u proizvodnji. Tehnološke i laboratorijske provere deo su načina na koji svakodnevno brinemo o proizvodu koji nosi naše ime."
         }
       },
       {

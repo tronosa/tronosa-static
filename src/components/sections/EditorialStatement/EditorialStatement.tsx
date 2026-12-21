@@ -22,7 +22,7 @@ import type { EditorialStatementProps } from "./types";
 export function EditorialStatement(props: EditorialStatementProps) {
   const titleId = useId();
 
-  const { title, eyebrow, description, layout, className } = props;
+  const { id, title, eyebrow, description, layout, className } = props;
 
   const centered = layout === "panel" || layout === "statement";
 
@@ -32,10 +32,14 @@ export function EditorialStatement(props: EditorialStatementProps) {
 
   return (
     <Section
+      id={id}
       data-editorial-statement
       data-layout={layout}
       aria-labelledby={titleId}
       className={className}
+      style={{
+        scrollMarginTop: "var(--hero-content-offset)",
+      }}
     >
       <Container size="wide">
         <div className={editorialStatementVariants({ layout })}>
@@ -43,11 +47,13 @@ export function EditorialStatement(props: EditorialStatementProps) {
             {eyebrow && (
               <Typography
                 as="p"
-                variant="caption"
-                tone={inverse ? "inverse" : "accent"}
-                weight="semibold"
                 align={alignment}
-                className={editorialStatementEyebrowVariants()}
+                variant={null}
+                tone={null}
+                weight={null}
+                className={editorialStatementEyebrowVariants({
+                  tone: inverse ? "inverse" : "default",
+                })}
               >
                 {eyebrow}
               </Typography>

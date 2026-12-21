@@ -1,3 +1,5 @@
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import { cva } from "class-variance-authority";
 
 export const businessInquiryFormVariants = cva([
@@ -17,15 +19,7 @@ export const businessInquiryFormHeaderVariants = cva([
   "gap-5 md:gap-6",
 ]);
 
-export const businessInquiryFormEyebrowVariants = cva([
-  "inline-flex items-center gap-3",
-  "uppercase tracking-[0.16em]",
-]);
-
-export const businessInquiryFormMarkerVariants = cva([
-  "h-px w-8 shrink-0 bg-current",
-  "md:w-10",
-]);
+export const businessInquiryFormEyebrowVariants = eyebrowVariants;
 
 export const businessInquiryFormTitleVariants = cva([
   "max-w-xl",

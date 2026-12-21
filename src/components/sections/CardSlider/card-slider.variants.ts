@@ -1,21 +1,19 @@
 import { cva } from "class-variance-authority";
 
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 export const cardSliderHeaderVariants = cva([
   "mb-8 max-w-3xl",
   "flex flex-col gap-3",
   "md:mb-12",
 ]);
 
-export const cardSliderEyebrowVariants = cva([
-  "text-xs font-semibold uppercase",
-  "tracking-[0.18em] text-foreground-bronze",
-  "md:text-sm",
-]);
+export const cardSliderEyebrowVariants = eyebrowVariants;
 
 export const sliderCardVariants = cva(
   [
     "relative isolate flex h-full w-full min-w-0",
-    "min-h-96 sm:min-h-108 lg:min-h-120",
+    "min-h-60 sm:min-h-64",
     "flex-col justify-between overflow-hidden",
     "rounded-2xl p-5 sm:p-6 lg:p-7",
   ],

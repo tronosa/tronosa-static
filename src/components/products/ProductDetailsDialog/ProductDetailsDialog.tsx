@@ -12,6 +12,7 @@ import {
   productDialogOverlayVariants,
   productDialogContentVariants,
   productDialogHeaderVariants,
+  productDialogEyebrowVariants,
   productDialogCloseVariants,
   productDialogIntroVariants,
   productDialogFactsVariants,
@@ -45,10 +46,10 @@ export function ProductDetailsDialog({
         <Dialog.Content className={productDialogContentVariants()}>
           <header className={productDialogHeaderVariants()}>
             <Typography
-              variant="caption"
-              weight="semibold"
+              variant={null}
               tone={null}
-              className="uppercase"
+              weight={null}
+              className={productDialogEyebrowVariants()}
             >
               {labels.eyebrow}
             </Typography>

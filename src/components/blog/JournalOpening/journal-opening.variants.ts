@@ -1,3 +1,5 @@
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import { cva } from "class-variance-authority";
 
 export const journalOpeningVariants = cva([
@@ -11,15 +13,7 @@ export const journalOpeningHeaderVariants = cva([
   "text-center md:gap-8",
 ]);
 
-export const journalOpeningEyebrowVariants = cva([
-  "flex flex-col items-center gap-4",
-  "text-xs font-semibold uppercase",
-  "tracking-[0.24em] md:text-sm",
-]);
-
-export const journalOpeningAccentLineVariants = cva([
-  "h-0.5 w-12 bg-brand-bronze",
-]);
+export const journalOpeningEyebrowVariants = eyebrowVariants;
 
 export const journalOpeningTitleVariants = cva([
   "flex w-full min-w-0 flex-col",

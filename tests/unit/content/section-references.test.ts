@@ -1065,4 +1065,97 @@ describe("Reference traversal edge cases", () => {
 
     expect(() => validateSectionReferences([source])).not.toThrow();
   });
+
+  describe("CardSlider section references", () => {
+    function createSource(sectionId: string) {
+      return createPage({
+        id: "source-page",
+        sections: [
+          {
+            id: "test-slider",
+            type: "card-slider",
+            content: {
+              title: "Test slider",
+              cards: [
+                {
+                  kind: "text",
+                  title: "Test card",
+                  headline: "Test headline",
+                  cta: {
+                    label: "Learn more",
+                    pageId: "target-page",
+                    sectionId,
+                  },
+                },
+              ],
+              accessibility: {
+                previousLabel: "Previous",
+                nextLabel: "Next",
+                viewportLabel: "Test slides",
+              },
+            },
+          },
+        ],
+      });
+    }
+
+    it("accepts a valid section reference", () => {
+      const source = createSource("target-section");
+
+      const target = createPage({
+        id: "target-page",
+        sections: [
+          {
+            id: "target-section",
+            type: "editorial-statement",
+            content: {
+              layout: "split",
+              title: "Target heading",
+              description: "Target description.",
+            },
+          },
+        ],
+      });
+
+      expect(() => validateSectionReferences([source, target])).not.toThrow();
+    });
+
+    it("rejects a reference to a missing section", () => {
+      const source = createSource("missing-section");
+
+      const target = createPage({
+        id: "target-page",
+      });
+
+      expect(() => validateSectionReferences([source, target])).toThrow(
+        'Invalid section reference "missing-section"',
+      );
+    });
+
+    it("rejects a section without anchor support", () => {
+      const source = createSource("target-section");
+
+      const target = createPage({
+        id: "target-page",
+        sections: [
+          {
+            id: "target-section",
+            type: "content-section",
+            content: {
+              blocks: [
+                {
+                  type: "paragraph",
+                  children: [{ text: "Test paragraph." }],
+                },
+              ],
+            },
+          },
+        ],
+      });
+
+      expect(() => validateSectionReferences([source, target])).toThrow(
+        "does not support anchor navigation",
+      );
+    });
+  });
 });

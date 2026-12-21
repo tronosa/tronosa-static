@@ -1,3 +1,5 @@
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import { cva } from "class-variance-authority";
 
 export const storyExplorerVariants = cva(["relative w-full text-brand-forest"]);
@@ -8,16 +10,7 @@ export const storyExplorerHeaderVariants = cva([
   "md:mb-14 md:gap-6",
 ]);
 
-export const storyExplorerEyebrowVariants = cva([
-  "flex items-center gap-3",
-  "text-xs font-semibold uppercase",
-  "tracking-[0.18em]",
-]);
-
-export const storyExplorerAccentVariants = cva([
-  "h-0.5 w-6 shrink-0",
-  "bg-brand-bronze",
-]);
+export const storyExplorerEyebrowVariants = eyebrowVariants;
 
 export const storyExplorerTitleVariants = cva([
   "max-w-4xl text-balance",

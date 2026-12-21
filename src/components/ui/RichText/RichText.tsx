@@ -1,6 +1,8 @@
 import { Fragment } from "react";
 
 import { Typography } from "@/components/ui/Typography";
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import type { RichTextBlock } from "@/content/schemas/rich-text.schema";
 
 import { RichTextInline } from "./RichTextInline";
@@ -8,6 +10,9 @@ import type { RichTextProps } from "./types";
 
 function renderBlock(block: RichTextBlock) {
   switch (block.type) {
+    case "eyebrow":
+      return <p className={eyebrowVariants()}>{block.text}</p>;
+
     case "paragraph":
       return (
         <Typography as="p" variant="body">

@@ -1,3 +1,5 @@
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import { cva } from "class-variance-authority";
 
 /* Root */
@@ -144,10 +146,7 @@ export const experienceSceneVariants = cva(
 
 /* Shared typography */
 
-export const experienceEyebrowVariants = cva([
-  "mb-3 text-xs font-semibold",
-  "uppercase tracking-[0.18em]",
-]);
+export const experienceEyebrowVariants = cva([eyebrowVariants(), "mb-3"]);
 
 export const experienceTitleVariants = cva(
   ["font-medium leading-[1.06]", "tracking-[-0.045em] text-balance"],

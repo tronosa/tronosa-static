@@ -69,18 +69,6 @@ function createProductIndex(locale: Locale): ProductIndex {
       );
     }
 
-    if (product.status === "published") {
-      if (
-        !translation.declaration ||
-        !translation.storageInstructions ||
-        !translation.availability
-      ) {
-        throw new Error(
-          `[Products] Published product "${product.id}" is missing required product information in locale "${locale}".`,
-        );
-      }
-    }
-
     const { imageAlt, ...localizedContent } = translation;
 
     products.push({

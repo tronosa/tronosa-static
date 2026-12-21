@@ -13,6 +13,9 @@ function extractInlineText(content: RichTextInline): string {
 
 function extractBlockText(block: RichTextBlock): string {
   switch (block.type) {
+    case "eyebrow":
+      return block.text;
+
     case "paragraph":
     case "heading":
       return extractInlineText(block.children);
