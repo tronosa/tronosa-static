@@ -149,10 +149,12 @@ async function ContactFormSection({
               {eyebrow && (
                 <Typography
                   as="p"
-                  variant="caption"
-                  weight="semibold"
-                  tone={headingTone}
-                  className={contactFormEyebrowVariants()}
+                  variant={null}
+                  tone={null}
+                  weight={null}
+                  className={contactFormEyebrowVariants({
+                    tone: isEditorial ? "inverse" : "default",
+                  })}
                 >
                   {eyebrow}
                 </Typography>

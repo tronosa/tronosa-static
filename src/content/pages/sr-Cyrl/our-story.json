@@ -41,7 +41,7 @@
           "primaryImage": {
             "alt": "",
             "desktop": {
-              "src": "/images/placeholder.webp",
+              "src": "/images/jug-bogdan-spring.webp",
               "width": 1920,
               "height": 1080
             }
@@ -49,7 +49,7 @@
           "secondaryImage": {
             "alt": "",
             "desktop": {
-              "src": "/images/placeholder.webp",
+              "src": "/images/jug-bogan-spring-close.webp",
               "width": 1920,
               "height": 1080
             }
@@ -69,7 +69,7 @@
           "image": {
             "alt": "",
             "desktop": {
-              "src": "/images/placeholder.webp",
+              "src": "/images/tronosa-monastery.webp",
               "width": 1920,
               "height": 1080
             }
@@ -98,25 +98,25 @@
             {
               "alt": "",
               "desktop": {
-                "src": "/images/placeholder.webp",
+                "src": "/images/people-1.webp",
                 "width": 1920,
-                "height": 1080
+                "height": 2880
               }
             },
             {
               "alt": "",
               "desktop": {
-                "src": "/images/placeholder.webp",
+                "src": "/images/people-2.webp",
                 "width": 1920,
-                "height": 1080
+                "height": 2880
               }
             },
             {
               "alt": "",
               "desktop": {
-                "src": "/images/placeholder.webp",
+                "src": "/images/people-3.webp",
                 "width": 1920,
-                "height": 1080
+                "height": 2880
               }
             }
           ],
@@ -133,7 +133,7 @@
           "eyebrow": "Наше вредности",
           "title": "Чувамо оно што вреди.",
           "cta": {
-            "label": "Чувамо оно што вреди",
+            "label": "Сазнај више",
             "pageId": "community"
           },
           "appearance": {

@@ -18,6 +18,7 @@ import {
   videoHeroOverlayVariants,
   videoHeroContentVariants,
   videoHeroTextVariants,
+  videoHeroEyebrowVariants,
   videoHeroCtaVariants,
 } from "./video-hero.variants";
 
@@ -74,11 +75,7 @@ export async function VideoHero({
       <Container size="wide">
         <div className={videoHeroContentVariants({ align })}>
           <div className={videoHeroTextVariants()}>
-            {eyebrow && (
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/90 md:text-sm">
-                {eyebrow}
-              </p>
-            )}
+            {eyebrow && <p className={videoHeroEyebrowVariants()}>{eyebrow}</p>}
 
             <Typography
               as="h1"

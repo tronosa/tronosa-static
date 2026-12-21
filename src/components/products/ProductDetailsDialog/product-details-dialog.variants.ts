@@ -1,3 +1,5 @@
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import { cva } from "class-variance-authority";
 
 export const productDialogTriggerVariants = cva([
@@ -68,3 +70,5 @@ export const productDialogSectionVariants = cva([
 ]);
 
 export const productDialogFooterVariants = cva(["mt-4 flex justify-end"]);
+
+export const productDialogEyebrowVariants = eyebrowVariants;

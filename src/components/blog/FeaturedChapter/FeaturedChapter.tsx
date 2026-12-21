@@ -10,7 +10,6 @@ import {
   featuredChapterVariants,
   featuredChapterHeaderVariants,
   featuredChapterEyebrowVariants,
-  featuredChapterAccentVariants,
   featuredChapterLabelVariants,
 } from "./featured-chapter.variants";
 import { Section } from "@/components/ui/Section";
@@ -36,11 +35,6 @@ export async function FeaturedChapter({ article }: FeaturedChapterProps) {
             id="featured-chapter-heading"
             className={featuredChapterEyebrowVariants()}
           >
-            <span
-              aria-hidden="true"
-              className={featuredChapterAccentVariants()}
-            />
-
             {t("index.featured.eyebrow")}
           </h2>
 

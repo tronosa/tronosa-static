@@ -1,3 +1,5 @@
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import { cva } from "class-variance-authority";
 
 export const notFoundVariants = cva([
@@ -11,11 +13,7 @@ export const notFoundContainerVariants = cva([
   "flex-col items-center text-center",
 ]);
 
-export const notFoundEyebrowVariants = cva([
-  "mb-6 text-xs font-semibold uppercase",
-  "tracking-[0.2em]",
-  "text-brand-deep-mineral",
-]);
+export const notFoundEyebrowVariants = cva([eyebrowVariants(), "mb-6"]);
 
 export const notFoundNumberVariants = cva([
   "pointer-events-none select-none",

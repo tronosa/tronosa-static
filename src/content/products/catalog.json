@@ -4,7 +4,7 @@
     "category": "still",
     "waterType": "still",
     "volumeMl": 250,
-    "status": "draft",
+    "status": "published",
     "image": {
       "src": "/products/still-water-250ml.webp",
       "width": 600,
@@ -22,7 +22,7 @@
     "category": "still",
     "waterType": "still",
     "volumeMl": 500,
-    "status": "draft",
+    "status": "published",
     "image": {
       "src": "/products/still-water-500ml.webp",
       "width": 600,
@@ -40,7 +40,7 @@
     "category": "still",
     "waterType": "still",
     "volumeMl": 750,
-    "status": "draft",
+    "status": "published",
     "image": {
       "src": "/products/still-water-750ml.webp",
       "width": 600,
@@ -58,7 +58,7 @@
     "category": "still",
     "waterType": "still",
     "volumeMl": 880,
-    "status": "draft",
+    "status": "published",
     "image": {
       "src": "/products/still-water-880ml.webp",
       "width": 600,
@@ -76,7 +76,7 @@
     "category": "still",
     "waterType": "still",
     "volumeMl": 1500,
-    "status": "draft",
+    "status": "published",
     "image": {
       "src": "/products/still-water-1500ml.webp",
       "width": 600,
@@ -94,7 +94,7 @@
     "category": "still",
     "waterType": "still",
     "volumeMl": 6000,
-    "status": "draft",
+    "status": "published",
     "image": {
       "src": "/products/still-water-6000ml.webp",
       "width": 600,
@@ -112,7 +112,7 @@
     "category": "large-format",
     "waterType": "still",
     "volumeMl": 18900,
-    "status": "draft",
+    "status": "published",
     "image": {
       "src": "/products/still-water-18900ml.webp",
       "width": 600,
@@ -130,7 +130,7 @@
     "category": "sparkling",
     "waterType": "sparkling",
     "volumeMl": 250,
-    "status": "draft",
+    "status": "published",
     "image": {
       "src": "/products/sparkling-water-250ml.webp",
       "width": 600,
@@ -148,7 +148,7 @@
     "category": "sparkling",
     "waterType": "sparkling",
     "volumeMl": 500,
-    "status": "draft",
+    "status": "published",
     "image": {
       "src": "/products/sparkling-water-500ml.webp",
       "width": 600,
@@ -166,7 +166,7 @@
     "category": "sparkling",
     "waterType": "sparkling",
     "volumeMl": 750,
-    "status": "draft",
+    "status": "published",
     "image": {
       "src": "/products/sparkling-water-750ml.webp",
       "width": 600,
@@ -184,7 +184,7 @@
     "category": "kids",
     "waterType": "still",
     "volumeMl": 330,
-    "status": "draft",
+    "status": "published",
     "image": {
       "src": "/products/still-water-330ml.webp",
       "width": 600,
@@ -202,7 +202,7 @@
     "category": "sport",
     "waterType": "still",
     "volumeMl": 880,
-    "status": "draft",
+    "status": "published",
     "image": {
       "src": "/products/tronosa-sport-880ml.webp",
       "width": 600,

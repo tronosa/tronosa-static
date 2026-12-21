@@ -1,3 +1,5 @@
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import { cva } from "class-variance-authority";
 
 export const catalogVariants = cva(["text-product-foreground"]);
@@ -7,10 +9,7 @@ export const catalogHeaderVariants = cva([
   "md:mb-12",
 ]);
 
-export const catalogEyebrowVariants = cva([
-  "flex items-center gap-3 uppercase",
-  "before:h-px before:w-8 before:bg-current",
-]);
+export const catalogEyebrowVariants = eyebrowVariants;
 
 export const catalogFiltersVariants = cva([
   "flex flex-col gap-4",
@@ -31,9 +30,7 @@ export const catalogGridVariants = cva([
   "lg:gap-10",
 ]);
 
-export const catalogCardVariants = cva([
-  "group flex h-full min-w-0 flex-col gap-5",
-]);
+export const catalogCardVariants = cva(["flex h-full min-w-0 flex-col gap-5"]);
 
 export const catalogCardMediaVariants = cva([
   "relative isolate overflow-hidden",
@@ -45,10 +42,6 @@ export const catalogCardMediaVariants = cva([
 
 export const catalogCardImageVariants = cva([
   "absolute inset-x-[20%] top-[15%] bottom-[20%]",
-  "transition-transform duration-500 ease-out",
-  "group-hover:scale-105",
-  "motion-reduce:transition-none",
-  "motion-reduce:transform-none",
 ]);
 
 export const catalogCardCategoryVariants = cva([

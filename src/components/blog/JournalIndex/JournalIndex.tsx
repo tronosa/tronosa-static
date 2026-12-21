@@ -10,7 +10,6 @@ import {
   journalIndexVariants,
   journalIndexHeaderVariants,
   journalIndexEyebrowVariants,
-  journalIndexAccentVariants,
   journalIndexTitleVariants,
   journalIndexDescriptionVariants,
   journalIndexListVariants,
@@ -41,8 +40,6 @@ export async function JournalIndex({
       <Container size="wide">
         <header className={journalIndexHeaderVariants()}>
           <p className={journalIndexEyebrowVariants()}>
-            <span aria-hidden="true" className={journalIndexAccentVariants()} />
-
             {t("index.archive.eyebrow")}
           </p>
 

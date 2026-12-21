@@ -16,5 +16,6 @@ export type EditorialStatementItem = z.infer<
 export type EditorialStatementLayout = EditorialStatementContent["layout"];
 
 export type EditorialStatementProps = EditorialStatementContent & {
+  id?: string;
   className?: string;
 };

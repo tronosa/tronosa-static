@@ -27,10 +27,11 @@
         }
       },
       {
-        "id": "community-knowledge",
+        "id": "community-values",
         "type": "content-section",
         "content": {
-          "width": "medium",
+          "layout": "cards",
+          "width": "wide",
           "blocks": [
             {
               "type": "heading",
@@ -48,16 +49,7 @@
                   "text": "Podrška obrazovanju i susretima mladih ljudi prilika je da doprinesemo razmeni ideja i stvaranju novih mogućnosti. Posebno mesto u toj priči imaju đačke, studentske i omladinske inicijative i stručna okupljanja u cilju poboljšanja obrazovnih i drugih prilika za mlade."
                 }
               ]
-            }
-          ]
-        }
-      },
-      {
-        "id": "community-culture",
-        "type": "content-section",
-        "content": {
-          "width": "medium",
-          "blocks": [
+            },
             {
               "type": "heading",
               "level": 2,
@@ -74,16 +66,7 @@
                   "text": "Nasleđe našeg kraja ne čine samo znamenitosti. Čine ga i ljudi koji ga poznaju, neguju i prenose dalje. Želimo da podržimo prilike u kojima kultura ostaje deo živog iskustva."
                 }
               ]
-            }
-          ]
-        }
-      },
-      {
-        "id": "community-nature",
-        "type": "content-section",
-        "content": {
-          "width": "medium",
-          "blocks": [
+            },
             {
               "type": "heading",
               "level": 2,
@@ -97,19 +80,10 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Naš odnos prema prirodi počinje razumevanjem da izvor i njegovo okruženje nisu neiscrpna datost. Zato nam je važno da inicijative koje podržavamo imaju konkretan smisao i odgovoran odnos prema prostoru u kojem živimo. Isto tako, i sami pokrećemo incijative koje čuvaju i neguju naš kraj."
+                  "text": "Naš odnos prema prirodi počinje razumevanjem da izvor i njegovo okruženje nisu neiscrpna datost. Zato nam je važno da inicijative koje podržavamo imaju konkretan smisao i odgovoran odnos prema prostoru u kojem živimo. Isto tako, i sami pokrećemo inicijative koje čuvaju i neguju naš kraj."
                 }
               ]
-            }
-          ]
-        }
-      },
-      {
-        "id": "community-people",
-        "type": "content-section",
-        "content": {
-          "width": "medium",
-          "blocks": [
+            },
             {
               "type": "heading",
               "level": 2,

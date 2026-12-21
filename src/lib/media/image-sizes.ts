@@ -27,6 +27,15 @@ export const IMAGE_SIZES = {
     ].join(", "),
   },
 
+  editorialLinkCollectionTriple: [
+    "(min-width: 1440px) 427px",
+    "(min-width: 1280px) calc((100vw - 10rem) / 3)",
+    "(min-width: 1024px) calc((100vw - 9rem) / 3)",
+    "(min-width: 768px) calc(50vw - 3rem)",
+    "(min-width: 640px) calc(100vw - 4rem)",
+    "calc(100vw - 2.5rem)",
+  ].join(", "),
+
   heritage: [
     "(min-width: 1536px) 1440px",
     "(min-width: 1024px) calc(100vw - 5rem)",

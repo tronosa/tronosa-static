@@ -1,3 +1,5 @@
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import { cva } from "class-variance-authority";
 
 export const relatedPostsVariants = cva([
@@ -12,16 +14,7 @@ export const relatedPostsHeaderVariants = cva([
   "md:mb-12 md:gap-5",
 ]);
 
-export const relatedPostsEyebrowVariants = cva([
-  "flex items-center gap-3",
-  "text-xs font-semibold uppercase",
-  "tracking-[0.18em]",
-]);
-
-export const relatedPostsAccentVariants = cva([
-  "h-0.5 w-6 shrink-0",
-  "bg-brand-bronze",
-]);
+export const relatedPostsEyebrowVariants = eyebrowVariants;
 
 export const relatedPostsTitleVariants = cva([
   "max-w-4xl text-balance",

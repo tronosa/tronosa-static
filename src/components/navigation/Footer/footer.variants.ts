@@ -1,3 +1,5 @@
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import { cva } from "class-variance-authority";
 
 export const footerVariants = cva([
@@ -24,9 +26,7 @@ export const footerBrandMarkVariants = cva([
   "rounded-full border border-brand-mineral-deep/40",
 ]);
 
-export const footerBrandDescriptionVariants = cva([
-  "text-xs font-medium uppercase tracking-[0.15em]",
-]);
+export const footerBrandDescriptionVariants = eyebrowVariants;
 
 export const footerHeroVariants = cva([
   "grid min-w-0 gap-10 py-16",
@@ -79,11 +79,6 @@ export const footerLinkArrowVariants = cva([
 export const footerWordmarkVariants = cva([
   "w-full border-t border-brand-mineral-deep/25",
   "pt-8 md:pt-12",
-]);
-
-export const footerWordmarkSvgVariants = cva([
-  "block h-auto w-full",
-  "fill-brand-mineral-deep",
 ]);
 
 export const footerBottomVariants = cva([

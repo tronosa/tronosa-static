@@ -47,6 +47,11 @@ export const richTextParagraphSchema = z.object({
   children: richTextInlineSchema,
 });
 
+export const richTextEyebrowSchema = z.strictObject({
+  type: z.literal("eyebrow"),
+  text: z.string().trim().min(1),
+});
+
 export const richTextHeadingSchema = z
   .object({
     type: z.literal("heading"),
@@ -69,6 +74,7 @@ export const richTextListSchema = z.object({
 
 export const richTextBlockSchema = z.discriminatedUnion("type", [
   richTextParagraphSchema,
+  richTextEyebrowSchema,
   richTextHeadingSchema,
   richTextListSchema,
 ]);
@@ -100,11 +106,9 @@ export const richTextSchema = z
 
 export type RichTextColor = z.infer<typeof richTextColorSchema>;
 export type RichTextLeaf = z.infer<typeof richTextLeafSchema>;
-
 export type RichTextInternalLink = z.infer<typeof richTextInternalLinkSchema>;
-
 export type RichTextExternalLink = z.infer<typeof richTextExternalLinkSchema>;
-
 export type RichTextInline = z.infer<typeof richTextInlineSchema>;
+export type RichTextEyebrow = z.infer<typeof richTextEyebrowSchema>;
 export type RichTextBlock = z.infer<typeof richTextBlockSchema>;
 export type RichTextContent = z.infer<typeof richTextSchema>;

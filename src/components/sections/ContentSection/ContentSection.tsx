@@ -6,21 +6,52 @@ import {
   contentSectionVariants,
   contentSectionContainerVariants,
   contentSectionBodyVariants,
+  contentSectionGridVariants,
+  contentSectionCardVariants,
+  contentSectionCardBodyVariants,
 } from "./content-section.variants";
 
 import type { ContentSectionProps } from "./types";
 
-export function ContentSection({ width, blocks }: ContentSectionProps) {
+export function ContentSection({
+  width,
+  layout = "prose",
+  blocks,
+}: ContentSectionProps) {
+  const isCardLayout = layout === "cards";
+
+  const cards = isCardLayout
+    ? Array.from({ length: blocks.length / 2 }, (_, index) =>
+        blocks.slice(index * 2, index * 2 + 2),
+      )
+    : [];
+
   return (
     <Section className={contentSectionVariants()}>
       <Container size="wide">
-        <div
-          className={contentSectionContainerVariants({
-            width,
-          })}
-        >
-          <RichText content={blocks} className={contentSectionBodyVariants()} />
-        </div>
+        {isCardLayout ? (
+          <div data-content-card-grid className={contentSectionGridVariants()}>
+            {cards.map((card, index) => (
+              <div
+                key={index}
+                data-content-card
+                className={contentSectionCardVariants()}
+              >
+                <RichText
+                  content={card}
+                  className={contentSectionCardBodyVariants()}
+                />
+              </div>
+            ))}
+          </div>
+        ) : (
+          <div className={contentSectionContainerVariants({ width })}>
+            <RichText
+              content={blocks}
+              className={contentSectionBodyVariants()}
+            />
+          </div>
+        )}
       </Container>
     </Section>
   );

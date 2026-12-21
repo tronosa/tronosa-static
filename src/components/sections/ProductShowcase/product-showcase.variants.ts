@@ -1,3 +1,5 @@
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import { cva } from "class-variance-authority";
 
 export const productShowcaseVariants = cva([
@@ -40,7 +42,7 @@ export const productShowcaseHeaderVariants = cva([
   "lg:items-start lg:text-left",
 ]);
 
-export const productShowcaseEyebrowVariants = cva(["mb-4 uppercase"]);
+export const productShowcaseEyebrowVariants = cva([eyebrowVariants(), "mb-4"]);
 
 export const productShowcaseTitleVariants = cva(["max-w-2xl text-balance"]);
 

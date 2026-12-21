@@ -346,7 +346,7 @@
             "image": {
               "alt": "Izvor Devet Jugovića u okolini Loznice",
               "desktop": {
-                "src": "/images/jug-bogdan-spring.webp",
+                "src": "/images/tronosa-from-sky.webp",
                 "width": 1600,
                 "height": 1200
               }
@@ -365,13 +365,8 @@
           "width": "medium",
           "blocks": [
             {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "OD IZVORA DO VAS",
-                  "color": "bronze"
-                }
-              ]
+              "type": "eyebrow",
+              "text": "OD IZVORA DO VAS"
             },
             {
               "type": "heading",
@@ -425,7 +420,7 @@
               "headline": "Za restorane, hotele i ugostiteljske objekte.",
               "cta": {
                 "label": "Za ugostitelje",
-                "pageId": "our-story"
+                "pageId": "horeca"
               }
             },
             {
@@ -434,7 +429,8 @@
               "headline": "Voda sa etiketom vašeg brenda, prema dogovorenim mogućnostima.",
               "cta": {
                 "label": "Private Label",
-                "pageId": "our-story"
+                "pageId": "horeca",
+                "sectionId": "private-label-introduction"
               }
             },
             {
@@ -443,7 +439,7 @@
               "headline": "Za poslovne prostore, događaje i distributivne partnere.",
               "cta": {
                 "label": "Poslovna saradnja",
-                "pageId": "our-story"
+                "pageId": "partners"
               }
             }
           ],
@@ -469,7 +465,7 @@
             "image": {
               "alt": "Inicijativa posvećena očuvanju prirode, kulture i vrednosti lokalne zajednice",
               "desktop": {
-                "src": "/images/placeholder.webp",
+                "src": "/images/our-people.webp",
                 "width": 1600,
                 "height": 1000
               }
@@ -484,13 +480,8 @@
           "width": "medium",
           "blocks": [
             {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "PRIČE SA IZVORA",
-                  "color": "bronze"
-                }
-              ]
+              "type": "eyebrow",
+              "text": "PRIČE SA IZVORA"
             },
             {
               "type": "heading",

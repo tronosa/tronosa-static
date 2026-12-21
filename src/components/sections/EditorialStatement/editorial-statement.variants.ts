@@ -1,3 +1,5 @@
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import { cva } from "class-variance-authority";
 
 export const editorialStatementVariants = cva("min-w-0", {
@@ -39,9 +41,7 @@ export const editorialStatementHeaderVariants = cva([
   "gap-4 md:gap-5",
 ]);
 
-export const editorialStatementEyebrowVariants = cva([
-  "uppercase tracking-[0.16em]",
-]);
+export const editorialStatementEyebrowVariants = eyebrowVariants;
 
 export const editorialStatementTitleVariants = cva(["max-w-4xl text-balance"]);
 

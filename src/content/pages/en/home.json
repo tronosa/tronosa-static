@@ -346,7 +346,7 @@
             "image": {
               "alt": "Devet Jugovića spring near Loznica, Serbia",
               "desktop": {
-                "src": "/images/jug-bogdan-spring.webp",
+                "src": "/images/tronosa-from-sky.webp",
                 "width": 1600,
                 "height": 1200
               }
@@ -365,13 +365,8 @@
           "width": "medium",
           "blocks": [
             {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "FROM THE SPRING TO YOU",
-                  "color": "bronze"
-                }
-              ]
+              "type": "eyebrow",
+              "text": "FROM THE SPRING TO YOU"
             },
             {
               "type": "heading",
@@ -425,7 +420,7 @@
               "headline": "For restaurants, hotels and hospitality establishments.",
               "cta": {
                 "label": "For Hospitality",
-                "pageId": "our-story"
+                "pageId": "horeca"
               }
             },
             {
@@ -434,7 +429,8 @@
               "headline": "Water with your brand's label, subject to agreed possibilities.",
               "cta": {
                 "label": "Private Label",
-                "pageId": "our-story"
+                "pageId": "horeca",
+                "sectionId": "private-label-introduction"
               }
             },
             {
@@ -443,7 +439,7 @@
               "headline": "For business premises, events and distribution partners.",
               "cta": {
                 "label": "Business Cooperation",
-                "pageId": "our-story"
+                "pageId": "partners"
               }
             }
           ],
@@ -469,7 +465,7 @@
             "image": {
               "alt": "An initiative dedicated to preserving nature, culture and the values of the local community",
               "desktop": {
-                "src": "/images/placeholder.webp",
+                "src": "/images/our-people.webp",
                 "width": 1600,
                 "height": 1000
               }
@@ -484,13 +480,8 @@
           "width": "medium",
           "blocks": [
             {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "STORIES FROM THE SPRING",
-                  "color": "bronze"
-                }
-              ]
+              "type": "eyebrow",
+              "text": "STORIES FROM THE SPRING"
             },
             {
               "type": "heading",

@@ -1,3 +1,5 @@
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import { cva } from "class-variance-authority";
 
 export const articleHeroVariants = cva([
@@ -20,10 +22,9 @@ export const articleHeroTextVariants = cva([
   "flex w-full max-w-4xl flex-col gap-4 md:gap-5",
 ]);
 
-export const articleHeroCategoryVariants = cva([
-  "text-xs font-semibold uppercase tracking-widest",
-  "md:text-sm",
-]);
+export const articleHeroCategoryVariants = cva(
+  eyebrowVariants({ tone: "inverse" }),
+);
 
 export const articleHeroTitleVariants = cva([
   "text-[clamp(2.5rem,5vw,5rem)]",

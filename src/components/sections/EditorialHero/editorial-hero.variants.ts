@@ -1,3 +1,5 @@
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import { cva } from "class-variance-authority";
 
 export const editorialHeroVariants = cva(["relative isolate min-w-0"]);
@@ -61,15 +63,8 @@ export const editorialHeroHeadingVariants = cva([
 ]);
 
 export const editorialHeroEyebrowVariants = cva([
-  "inline-flex min-w-0 items-center gap-3",
-  "uppercase tracking-[0.16em]",
-  "wrap-break-word",
-]);
-
-export const editorialHeroEyebrowMarkerVariants = cva([
-  "h-px w-7 shrink-0",
-  "bg-current",
-  "md:w-10",
+  eyebrowVariants(),
+  "min-w-0 wrap-break-word",
 ]);
 
 export const editorialHeroTitleVariants = cva([

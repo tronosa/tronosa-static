@@ -43,13 +43,7 @@ function getVolumeFilter(catalog: Locator): Locator {
 }
 
 function getResetButton(catalog: Locator): Locator {
-  return catalog.locator(
-    'button[type="button"]:not([role="combobox"]):not([aria-haspopup="dialog"])',
-  );
-}
-
-function getDetailsTrigger(card: Locator): Locator {
-  return card.locator('button[aria-haspopup="dialog"]');
+  return catalog.locator('button[type="button"]:not([role="combobox"])');
 }
 
 async function getProductIds(catalog: Locator): Promise<string[]> {
@@ -108,22 +102,18 @@ async function expectResultCount(
   );
 }
 
-async function openProductDialog(
-  page: Page,
-  trigger: Locator,
-): Promise<Locator> {
-  await expect(trigger).toBeVisible();
-  await expect(trigger).toBeEnabled();
+async function expectNonInteractiveProductCards(
+  catalog: Locator,
+): Promise<void> {
+  const cards = getCards(catalog);
 
-  await trigger.click();
+  await expect(cards.first()).toBeVisible();
 
-  const dialog = page.getByRole("dialog");
+  await expect(
+    cards.locator('button, [role="button"], [aria-haspopup="dialog"]'),
+  ).toHaveCount(0);
 
-  await expect(dialog).toHaveCount(1);
-  await expect(dialog).toBeVisible();
-  await expect(dialog).toHaveAccessibleName(/\S/);
-
-  return dialog;
+  await expect(catalog.getByRole("dialog")).toHaveCount(0);
 }
 
 test.describe("Product catalogue @products", () => {
@@ -143,19 +133,21 @@ test.describe("Product catalogue @products", () => {
         const ids = await getProductIds(catalog);
 
         expect(ids.length).toBeGreaterThan(0);
-
         expect(ids.every(Boolean)).toBe(true);
-
         expect(new Set(ids).size).toBe(ids.length);
 
         await expectResultCount(catalog, ids.length);
 
+        await expectNonInteractiveProductCards(catalog);
+
         for (const card of await cards.all()) {
-          await expect(getDetailsTrigger(card)).toHaveCount(1);
-
-          await expect(getDetailsTrigger(card)).toHaveAccessibleName(/\S/);
-
           await expect(card.getByRole("heading", { level: 3 })).not.toBeEmpty();
+
+          const image = card.getByRole("img");
+
+          await expect(image).toHaveCount(1);
+
+          await expect(image).toHaveAttribute("alt", /\S/);
         }
       });
 
@@ -169,11 +161,9 @@ test.describe("Product catalogue @products", () => {
         const volume = getVolumeFilter(catalog);
 
         await expect(waterType).toHaveAccessibleName(/\S/);
-
         await expect(volume).toHaveAccessibleName(/\S/);
 
         await expect(waterType).toBeEnabled();
-
         await expect(volume).toBeEnabled();
 
         const waterOptions = await getFilterOptions(page, waterType);
@@ -181,11 +171,9 @@ test.describe("Product catalogue @products", () => {
         const volumeOptions = await getFilterOptions(page, volume);
 
         expect(waterOptions.length).toBeGreaterThan(1);
-
         expect(volumeOptions.length).toBeGreaterThan(1);
 
         expect(new Set(waterOptions).size).toBe(waterOptions.length);
-
         expect(new Set(volumeOptions).size).toBe(volumeOptions.length);
       });
 
@@ -209,7 +197,6 @@ test.describe("Product catalogue @products", () => {
 
           for (const id of ids) {
             expect(initialIds).toContain(id);
-
             expect(matchedIds.has(id)).toBe(false);
 
             matchedIds.add(id);
@@ -247,7 +234,6 @@ test.describe("Product catalogue @products", () => {
 
           for (const id of ids) {
             expect(initialIds).toContain(id);
-
             expect(matchedIds.has(id)).toBe(false);
 
             matchedIds.add(id);
@@ -259,6 +245,8 @@ test.describe("Product catalogue @products", () => {
         expect([...matchedIds].sort()).toEqual([...initialIds].sort());
 
         await selectOption(page, filter, 0);
+
+        await expectResultCount(catalog, initialIds.length);
 
         expect(await getProductIds(catalog)).toEqual(initialIds);
       });
@@ -315,7 +303,6 @@ test.describe("Product catalogue @products", () => {
         const initialVolume = await volume.textContent();
 
         await expect(reset).toHaveCount(1);
-
         await expect(reset).toBeDisabled();
 
         await selectOption(page, waterType, 1);
@@ -341,6 +328,11 @@ test.describe("Product catalogue @products", () => {
         const catalog = await navigateToCatalog(page, route);
 
         const filter = getWaterTypeFilter(catalog);
+        const reset = getResetButton(catalog);
+
+        const initialIds = await getProductIds(catalog);
+
+        await expect(reset).toBeDisabled();
 
         await filter.focus();
 
@@ -352,7 +344,23 @@ test.describe("Product catalogue @products", () => {
 
         await expect(listbox).toBeVisible();
 
+        const options = listbox.getByRole("option");
+
+        expect(await options.count()).toBeGreaterThan(1);
+
+        const initialOption = listbox.getByRole("option", {
+          selected: true,
+        });
+
+        const targetOption = options.nth(1);
+
+        await expect(initialOption).toBeFocused();
+
         await page.keyboard.press("ArrowDown");
+
+        await expect(targetOption).toBeFocused();
+
+        const targetLabel = await targetOption.innerText();
 
         await page.keyboard.press("Enter");
 
@@ -360,144 +368,56 @@ test.describe("Product catalogue @products", () => {
 
         await expect(filter).toBeFocused();
 
-        await expect(getResetButton(catalog)).toBeEnabled();
-      });
+        await expect(filter).toHaveText(targetLabel);
 
-      test("opens an information-only dialog for every product", async ({
-        page,
-      }) => {
-        const catalog = await navigateToCatalog(page, route);
-
-        const cards = getCards(catalog);
-
-        const count = await cards.count();
-
-        expect(count).toBeGreaterThan(0);
-
-        for (let index = 0; index < count; index++) {
-          const card = cards.nth(index);
-
-          const title = await card
-            .getByRole("heading", { level: 3 })
-            .innerText();
-
-          const trigger = getDetailsTrigger(card);
-
-          const dialog = await openProductDialog(page, trigger);
-
-          await expect(dialog.getByRole("heading", { level: 2 })).toContainText(
-            title,
-          );
-
-          await expect(dialog.locator("dl dt")).toHaveCount(3);
-
-          await expect(dialog.locator("dl dd")).toHaveCount(3);
-
-          await expect(dialog.locator("img, picture, video")).toHaveCount(0);
-
-          await expect(dialog).toHaveAccessibleDescription(/\S/);
-
-          await page.keyboard.press("Escape");
-
-          await expect(dialog).not.toBeVisible();
-
-          await expect(trigger).toBeFocused();
-        }
-      });
-
-      test("opens and closes the product dialog using keyboard", async ({
-        page,
-      }) => {
-        const catalog = await navigateToCatalog(page, route);
-
-        const trigger = getDetailsTrigger(getCards(catalog).first());
-
-        await trigger.focus();
-
-        await expect(trigger).toBeFocused();
-
-        await trigger.press("Enter");
-
-        const dialog = page.getByRole("dialog");
-
-        await expect(dialog).toBeVisible();
-
-        await expect(trigger).toHaveAttribute("aria-expanded", "true");
-
-        await page.keyboard.press("Escape");
-
-        await expect(dialog).not.toBeVisible();
-
-        await expect(trigger).toHaveAttribute("aria-expanded", "false");
-
-        await expect(trigger).toBeFocused();
-      });
-
-      test("keeps keyboard focus inside the open dialog", async ({ page }) => {
-        const catalog = await navigateToCatalog(page, route);
-
-        const trigger = getDetailsTrigger(getCards(catalog).first());
-
-        const dialog = await openProductDialog(page, trigger);
-
-        const buttons = dialog.getByRole("button");
-
-        const count = await buttons.count();
-
-        expect(count).toBeGreaterThan(0);
-
-        for (let index = 0; index <= count; index++) {
-          await page.keyboard.press("Tab");
-
-          const focusInside = await dialog.evaluate((element) =>
-            element.contains(document.activeElement),
-          );
-
-          expect(focusInside).toBe(true);
-        }
-
-        await page.keyboard.press("Shift+Tab");
-
-        expect(
-          await dialog.evaluate((element) =>
-            element.contains(document.activeElement),
-          ),
-        ).toBe(true);
-
-        await page.keyboard.press("Escape");
-
-        await expect(trigger).toBeFocused();
-      });
-
-      test("preserves filters after closing a product dialog", async ({
-        page,
-      }) => {
-        const catalog = await navigateToCatalog(page, route);
-
-        await selectOption(page, getWaterTypeFilter(catalog), 1);
+        await expect(reset).toBeEnabled();
 
         const filteredIds = await getProductIds(catalog);
 
         expect(filteredIds.length).toBeGreaterThan(0);
 
-        const trigger = getDetailsTrigger(getCards(catalog).first());
+        expect(filteredIds.length).toBeLessThan(initialIds.length);
 
-        const dialog = await openProductDialog(page, trigger);
-
-        await page.keyboard.press("Escape");
-
-        await expect(dialog).not.toBeVisible();
-
-        expect(await getProductIds(catalog)).toEqual(filteredIds);
+        expect(filteredIds.every((id) => initialIds.includes(id))).toBe(true);
 
         await expectResultCount(catalog, filteredIds.length);
       });
 
+      test("keeps product cards non-interactive after filtering", async ({
+        page,
+      }) => {
+        const catalog = await navigateToCatalog(page, route);
+
+        const initialIds = await getProductIds(catalog);
+
+        const waterType = getWaterTypeFilter(catalog);
+
+        await expectNonInteractiveProductCards(catalog);
+
+        await selectOption(page, waterType, 1);
+
+        const filteredIds = await getProductIds(catalog);
+
+        expect(filteredIds.length).toBeGreaterThan(0);
+
+        await expectNonInteractiveProductCards(catalog);
+
+        await getResetButton(catalog).click();
+
+        await expectResultCount(catalog, initialIds.length);
+
+        expect(await getProductIds(catalog)).toEqual(initialIds);
+
+        await expectNonInteractiveProductCards(catalog);
+      });
+
       test("renders a usable catalogue on mobile", async ({ page }) => {
-        await page.setViewportSize({
+        const viewport = {
           width: 390,
           height: 844,
-        });
+        };
+
+        await page.setViewportSize(viewport);
 
         const catalog = await navigateToCatalog(page, route);
 
@@ -507,31 +427,34 @@ test.describe("Product catalogue @products", () => {
 
         const cards = getCards(catalog);
 
-        await expect(cards.first()).toBeVisible();
+        const firstCard = cards.first();
 
-        const trigger = getDetailsTrigger(cards.first());
+        await expect(firstCard).toBeVisible();
 
-        const dialog = await openProductDialog(page, trigger);
+        await firstCard.scrollIntoViewIfNeeded();
 
-        const bounds = await dialog.boundingBox();
+        const bounds = await firstCard.boundingBox();
 
         expect(bounds).not.toBeNull();
 
         if (bounds) {
+          expect(bounds.width).toBeGreaterThan(0);
+          expect(bounds.height).toBeGreaterThan(0);
+
           expect(bounds.x).toBeGreaterThanOrEqual(-1);
 
-          expect(bounds.x + bounds.width).toBeLessThanOrEqual(391);
-
-          expect(bounds.y).toBeGreaterThanOrEqual(-1);
-
-          expect(bounds.y + bounds.height).toBeLessThanOrEqual(845);
+          expect(bounds.x + bounds.width).toBeLessThanOrEqual(
+            viewport.width + 1,
+          );
         }
 
-        await page.keyboard.press("Escape");
+        await expect(
+          firstCard.getByRole("heading", { level: 3 }),
+        ).not.toBeEmpty();
 
-        await expect(dialog).not.toBeVisible();
+        await expectNonInteractiveProductCards(catalog);
 
-        await expect(trigger).toBeFocused();
+        await expect(page.getByRole("dialog")).toHaveCount(0);
       });
     });
   }

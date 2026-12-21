@@ -1,3 +1,5 @@
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import { cva } from "class-variance-authority";
 
 export const mobileExperienceVariants = cva([
@@ -34,10 +36,9 @@ export const mobileExperienceHeaderVariants = cva([
   "border-b border-current/15 pb-4",
 ]);
 
-export const mobileExperienceLabelVariants = cva([
-  "text-[10px] font-semibold uppercase",
-  "tracking-[0.18em] sm:text-xs",
-]);
+export const mobileExperienceLabelVariants = cva(
+  eyebrowVariants({ tone: "strong" }),
+);
 
 export const mobileExperienceCounterVariants = cva([
   "shrink-0 text-xs font-medium tabular-nums",
@@ -153,9 +154,8 @@ export const mobileExperienceTabVariants = cva(
 export const mobileExperienceContentVariants = cva(["relative pt-8 sm:pt-10"]);
 
 export const mobileExperienceEyebrowVariants = cva([
-  "mb-3 text-[10px] font-semibold",
-  "uppercase tracking-[0.2em]",
-  "opacity-90 sm:text-xs",
+  eyebrowVariants({ tone: "strong" }),
+  "mb-3",
 ]);
 
 export const mobileExperienceTitleVariants = cva([

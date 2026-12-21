@@ -1,3 +1,5 @@
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import { cva } from "class-variance-authority";
 
 export const sourceClosingVariants = cva([
@@ -17,15 +19,9 @@ export const sourceClosingContentVariants = cva([
   "gap-6 md:gap-8",
 ]);
 
-export const sourceClosingEyebrowVariants = cva([
-  "flex items-center gap-3",
-  "text-xs font-semibold uppercase",
-  "tracking-[0.18em]",
-]);
-
-export const sourceClosingAccentVariants = cva([
-  "h-0.5 w-6 shrink-0 bg-brand-bronze",
-]);
+export const sourceClosingEyebrowVariants = cva(
+  eyebrowVariants({ tone: "inverse" }),
+);
 
 export const sourceClosingTitleVariants = cva([
   "max-w-3xl text-balance",

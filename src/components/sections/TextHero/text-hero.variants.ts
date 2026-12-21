@@ -1,3 +1,5 @@
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import { cva } from "class-variance-authority";
 
 export const textHeroVariants = cva(["relative isolate"]);
@@ -23,11 +25,7 @@ export const textHeroContentVariants = cva(
   },
 );
 
-export const textHeroEyebrowVariants = cva([
-  "flex items-center gap-3 uppercase",
-  "tracking-widest",
-  "before:h-px before:w-8 before:bg-current",
-]);
+export const textHeroEyebrowVariants = eyebrowVariants;
 
 export const textHeroTitleVariants = cva(["max-w-5xl text-balance"]);
 

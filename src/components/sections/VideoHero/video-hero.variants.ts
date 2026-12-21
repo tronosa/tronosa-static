@@ -1,3 +1,5 @@
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import { cva } from "class-variance-authority";
 
 export const videoHeroVariants = cva([
@@ -59,3 +61,7 @@ export const videoHeroCtaVariants = cva([
   "justify-between",
   "whitespace-normal sm:whitespace-nowrap",
 ]);
+
+export const videoHeroEyebrowVariants = cva(
+  eyebrowVariants({ tone: "inverse" }),
+);

@@ -1,5 +1,7 @@
 "use client";
 
+import { distributionMapEyebrowVariants } from "./distribution-map.variants";
+
 import { useId } from "react";
 
 import { LocationImage, LocationInformation } from "./MapPopup";
@@ -30,7 +32,9 @@ export function LocationDirectory({
   return (
     <div className="distribution-map__directory">
       <header className="distribution-map__directory-header">
-        <span className="distribution-map__eyebrow">{messages.eyebrow}</span>
+        <span className={distributionMapEyebrowVariants()}>
+          {messages.eyebrow}
+        </span>
 
         <h3 className="distribution-map__directory-title">{messages.list}</h3>
 

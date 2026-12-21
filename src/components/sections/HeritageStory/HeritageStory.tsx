@@ -54,10 +54,10 @@ export function HeritageStory({
           {eyebrow && (
             <Typography
               as="p"
-              variant="caption"
-              weight="semibold"
               align="center"
+              variant={null}
               tone={null}
+              weight={null}
               className={heritageEyebrowVariants()}
             >
               {eyebrow}

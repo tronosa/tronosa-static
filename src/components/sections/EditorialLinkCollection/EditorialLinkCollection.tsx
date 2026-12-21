@@ -24,7 +24,6 @@ import {
   editorialLinkCollectionLayoutVariants,
   editorialLinkCollectionHeaderVariants,
   editorialLinkCollectionEyebrowVariants,
-  editorialLinkCollectionMarkerVariants,
   editorialLinkCollectionTitleVariants,
   editorialLinkCollectionDescriptionVariants,
   editorialLinkCollectionGridVariants,
@@ -188,11 +187,15 @@ async function EditorialLinkCollectionContent({
     return null;
   }
 
-  const single = resolvedItems.length === 1;
+  const columns =
+    resolvedItems.length === 1 ? 1 : resolvedItems.length === 2 ? 2 : 3;
 
-  const sizes = single
-    ? IMAGE_SIZES.editorialLinkCollectionSingle
-    : IMAGE_SIZES.editorialLinkCollection;
+  const sizes =
+    columns === 1
+      ? IMAGE_SIZES.editorialLinkCollectionSingle
+      : columns === 2
+        ? IMAGE_SIZES.editorialLinkCollection
+        : IMAGE_SIZES.editorialLinkCollectionTriple;
 
   return (
     <Section
@@ -206,17 +209,12 @@ async function EditorialLinkCollectionContent({
             {eyebrow && (
               <Typography
                 as="p"
-                variant="caption"
-                tone="accent"
-                weight="semibold"
+                variant={null}
+                tone={null}
+                weight={null}
                 className={editorialLinkCollectionEyebrowVariants()}
               >
-                <span
-                  aria-hidden="true"
-                  className={editorialLinkCollectionMarkerVariants()}
-                />
-
-                <span>{eyebrow}</span>
+                {eyebrow}
               </Typography>
             )}
 
@@ -246,7 +244,7 @@ async function EditorialLinkCollectionContent({
           <ul
             role="list"
             className={editorialLinkCollectionGridVariants({
-              single,
+              columns,
             })}
           >
             {resolvedItems.map((item, index) => (

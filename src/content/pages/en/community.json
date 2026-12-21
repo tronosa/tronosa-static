@@ -27,10 +27,11 @@
         }
       },
       {
-        "id": "community-knowledge",
+        "id": "community-values",
         "type": "content-section",
         "content": {
-          "width": "medium",
+          "layout": "cards",
+          "width": "wide",
           "blocks": [
             {
               "type": "heading",
@@ -48,16 +49,7 @@
                   "text": "Supporting education and bringing young people together gives us an opportunity to contribute to the exchange of ideas and the creation of new opportunities. School, university student and youth initiatives, as well as professional gatherings aimed at improving educational and other opportunities for young people, have a special place in that story."
                 }
               ]
-            }
-          ]
-        }
-      },
-      {
-        "id": "community-culture",
-        "type": "content-section",
-        "content": {
-          "width": "medium",
-          "blocks": [
+            },
             {
               "type": "heading",
               "level": 2,
@@ -74,16 +66,7 @@
                   "text": "The heritage of our region is made up of more than landmarks. It is also shaped by the people who understand it, nurture it and pass it on. We want to support opportunities that keep culture part of a living experience."
                 }
               ]
-            }
-          ]
-        }
-      },
-      {
-        "id": "community-nature",
-        "type": "content-section",
-        "content": {
-          "width": "medium",
-          "blocks": [
+            },
             {
               "type": "heading",
               "level": 2,
@@ -100,16 +83,7 @@
                   "text": "Our relationship with nature begins with understanding that the spring and its surroundings are not inexhaustible resources. That is why it matters to us that the initiatives we support have a meaningful purpose and demonstrate a responsible approach to the place where we live. We also launch our own initiatives that preserve and nurture our region."
                 }
               ]
-            }
-          ]
-        }
-      },
-      {
-        "id": "community-people",
-        "type": "content-section",
-        "content": {
-          "width": "medium",
-          "blocks": [
+            },
             {
               "type": "heading",
               "level": 2,

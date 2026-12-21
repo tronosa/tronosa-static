@@ -5,6 +5,11 @@ import { pictureSchema } from "@/components/media/Picture/picture.schema";
 const cardCtaSchema = z.object({
   label: z.string().trim().min(1),
   pageId: z.string().trim().min(1),
+  sectionId: z
+    .string()
+    .trim()
+    .regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/)
+    .optional(),
 });
 
 const cardFields = {

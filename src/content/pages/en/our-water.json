@@ -54,7 +54,7 @@
             "image": {
               "alt": "Natural landscape surrounding Tronoša",
               "desktop": {
-                "src": "/images/tronosa-natural-landscape.webp",
+                "src": "/images/jug-bogan-spring-close.webp",
                 "width": 1200,
                 "height": 900
               }
@@ -68,54 +68,20 @@
       },
       {
         "id": "our-water-composition",
-        "type": "content-section",
+        "type": "editorial-statement",
         "content": {
-          "width": "medium",
-          "blocks": [
-            {
-              "type": "heading",
-              "level": 2,
-              "children": [
-                {
-                  "text": "What is in your glass?"
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "The composition of water is part of its natural identity. Its authentic composition, directly from the spring and preserved in every bottle, is what we are proud of."
-                }
-              ]
-            }
-          ]
+          "layout": "panel",
+          "title": "What is in your glass?",
+          "description": "The composition of water is part of its natural identity. Its authentic composition, directly from the spring and preserved in every bottle, is what we are proud of."
         }
       },
       {
         "id": "our-water-quality",
-        "type": "content-section",
+        "type": "editorial-statement",
         "content": {
-          "width": "medium",
-          "blocks": [
-            {
-              "type": "heading",
-              "level": 2,
-              "children": [
-                {
-                  "text": "Our care does not end at the spring."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "From the spring to the sealed packaging, quality is the responsibility of everyone involved in production. Technical and laboratory checks are part of the way we care for the product that carries our name every day."
-                }
-              ]
-            }
-          ]
+          "layout": "statement",
+          "title": "Our care does not end at the spring.",
+          "description": "From the spring to the sealed packaging, quality is the responsibility of everyone involved in production. Technical and laboratory checks are part of the way we care for the product that carries our name every day."
         }
       },
       {

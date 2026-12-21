@@ -8,7 +8,7 @@ export const sharedSectionRegistry = {
   "editorial-statement": async (section) => {
     const { EditorialStatement } = await import("../EditorialStatement");
 
-    return <EditorialStatement {...section.content} />;
+    return <EditorialStatement {...section.content} id={section.id} />;
   },
 
   "business-inquiry-form": async (section) => {

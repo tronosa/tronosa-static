@@ -10,7 +10,6 @@ import {
   journalOpeningVariants,
   journalOpeningHeaderVariants,
   journalOpeningEyebrowVariants,
-  journalOpeningAccentLineVariants,
   journalOpeningTitleVariants,
   journalOpeningTitleLineVariants,
   journalOpeningTitleAccentVariants,
@@ -37,14 +36,7 @@ export async function JournalOpening() {
     >
       <Container size="wide">
         <header className={journalOpeningHeaderVariants()}>
-          <p className={journalOpeningEyebrowVariants()}>
-            {t("eyebrow")}
-
-            <span
-              aria-hidden="true"
-              className={journalOpeningAccentLineVariants()}
-            />
-          </p>
+          <p className={journalOpeningEyebrowVariants()}>{t("eyebrow")}</p>
 
           <h1
             id="journal-opening-heading"

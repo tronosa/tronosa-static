@@ -13,7 +13,6 @@ import {
   relatedPostsVariants,
   relatedPostsHeaderVariants,
   relatedPostsEyebrowVariants,
-  relatedPostsAccentVariants,
   relatedPostsTitleVariants,
   relatedPostsListVariants,
 } from "./related-posts.variants";
@@ -54,8 +53,6 @@ export async function RelatedPosts({ slug, limit = 3 }: RelatedPostsProps) {
       <Container size="wide">
         <header className={relatedPostsHeaderVariants()}>
           <p className={relatedPostsEyebrowVariants()}>
-            <span aria-hidden="true" className={relatedPostsAccentVariants()} />
-
             {t("related.eyebrow")}
           </p>
 

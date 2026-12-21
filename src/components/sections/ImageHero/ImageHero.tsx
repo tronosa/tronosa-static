@@ -85,7 +85,13 @@ export async function ImageHero({
         <div className={imageHeroContentVariants({ align })}>
           <div className={imageHeroTextVariants()}>
             {eyebrow && (
-              <Typography as="span" className={imageHeroEyebrowVariants()}>
+              <Typography
+                as="span"
+                variant={null}
+                tone={null}
+                weight={null}
+                className={imageHeroEyebrowVariants()}
+              >
                 {eyebrow}
               </Typography>
             )}

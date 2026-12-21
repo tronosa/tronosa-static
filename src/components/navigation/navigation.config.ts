@@ -60,18 +60,17 @@ export const navigationItems = [
         descriptionKey: "distribution",
         icon: "truck",
       },
-      {
-        id: "contact",
-        translationKey: "contact",
-        icon: "mail",
-        placement: "secondary",
-      },
     ],
   },
   {
     kind: "link",
     id: "blog",
     translationKey: "blog",
+  },
+  {
+    kind: "link",
+    id: "contact",
+    translationKey: "contact",
   },
   {
     kind: "link",

@@ -1,3 +1,5 @@
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import { cva } from "class-variance-authority";
 
 export const featuredChapterVariants = cva([
@@ -12,16 +14,7 @@ export const featuredChapterHeaderVariants = cva([
   "pb-4 md:mb-8",
 ]);
 
-export const featuredChapterEyebrowVariants = cva([
-  "flex items-center gap-3",
-  "text-xs font-semibold uppercase",
-  "tracking-[0.16em]",
-]);
-
-export const featuredChapterAccentVariants = cva([
-  "h-0.5 w-6 shrink-0",
-  "bg-brand-bronze",
-]);
+export const featuredChapterEyebrowVariants = eyebrowVariants;
 
 export const featuredChapterLabelVariants = cva([
   "text-xs font-medium uppercase",

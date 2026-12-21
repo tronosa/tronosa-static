@@ -1,3 +1,5 @@
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import { cva } from "class-variance-authority";
 
 export const contactFormVariants = cva(["relative isolate", "text-foreground"]);
@@ -52,12 +54,7 @@ export const contactFormHeaderContentVariants = cva([
   "gap-3 md:gap-5",
 ]);
 
-export const contactFormEyebrowVariants = cva([
-  "flex items-center gap-3",
-  "uppercase tracking-widest",
-  "before:h-px before:w-6",
-  "before:shrink-0 before:bg-current",
-]);
+export const contactFormEyebrowVariants = eyebrowVariants;
 
 export const contactFormTitleVariants = cva(["max-w-xl text-balance"]);
 

@@ -18,7 +18,6 @@ import {
   editorialHeroContentVariants,
   editorialHeroHeadingVariants,
   editorialHeroEyebrowVariants,
-  editorialHeroEyebrowMarkerVariants,
   editorialHeroTitleVariants,
   editorialHeroDescriptionVariants,
   editorialHeroCtaVariants,
@@ -70,17 +69,12 @@ export function EditorialHero({
               {eyebrow && (
                 <Typography
                   as="p"
-                  variant="caption"
-                  tone="accent"
-                  weight="semibold"
+                  variant={null}
+                  tone={null}
+                  weight={null}
                   className={editorialHeroEyebrowVariants()}
                 >
-                  <span
-                    aria-hidden="true"
-                    className={editorialHeroEyebrowMarkerVariants()}
-                  />
-
-                  <span>{eyebrow}</span>
+                  {eyebrow}
                 </Typography>
               )}
 

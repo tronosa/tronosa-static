@@ -1,6 +1,7 @@
 import { hasLocale } from "next-intl";
 import { getLocale, getTranslations } from "next-intl/server";
 
+import { BrandWordmark } from "@/components/ui/BrandWordmark";
 import { Container } from "@/components/ui/Container";
 import { Typography } from "@/components/ui/Typography";
 
@@ -23,7 +24,6 @@ import {
   footerDescriptionVariants,
   footerLinkVariants,
   footerWordmarkVariants,
-  footerWordmarkSvgVariants,
   footerBottomVariants,
   footerLegalLinksVariants,
 } from "./footer.variants";
@@ -104,28 +104,7 @@ export async function Footer() {
           />
 
           <div aria-hidden="true" className={footerWordmarkVariants()}>
-            <svg
-              viewBox="0 0 1000 220"
-              aria-hidden="true"
-              focusable="false"
-              preserveAspectRatio="xMidYMid meet"
-              overflow="visible"
-              className={footerWordmarkSvgVariants()}
-            >
-              <text
-                x="500"
-                y="180"
-                textAnchor="middle"
-                fontFamily="Arial, sans-serif"
-                fontSize="174"
-                fontWeight="800"
-                letterSpacing="-8"
-                textLength="940"
-                lengthAdjust="spacingAndGlyphs"
-              >
-                {t("brand")}
-              </text>
-            </svg>
+            <BrandWordmark className="w-full" />
           </div>
 
           <div className={footerBottomVariants()}>

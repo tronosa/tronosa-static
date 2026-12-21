@@ -1,3 +1,5 @@
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import { cva } from "class-variance-authority";
 
 export const editorialLinkCollectionVariants = cva(["relative min-w-0"]);
@@ -12,16 +14,7 @@ export const editorialLinkCollectionHeaderVariants = cva([
   "gap-4 md:gap-5",
 ]);
 
-export const editorialLinkCollectionEyebrowVariants = cva([
-  "inline-flex items-center gap-3",
-  "uppercase tracking-[0.16em]",
-]);
-
-export const editorialLinkCollectionMarkerVariants = cva([
-  "h-px w-7 shrink-0",
-  "bg-current",
-  "md:w-10",
-]);
+export const editorialLinkCollectionEyebrowVariants = eyebrowVariants;
 
 export const editorialLinkCollectionTitleVariants = cva([
   "text-balance wrap-break-word",
@@ -34,29 +27,27 @@ export const editorialLinkCollectionDescriptionVariants = cva([
 
 export const editorialLinkCollectionGridVariants = cva(
   [
-    "grid min-w-0 grid-cols-1",
-    "list-none",
+    "grid min-w-0 grid-cols-1 list-none",
+    "items-stretch",
     "gap-x-8 gap-y-10",
-    "md:grid-cols-2",
-    "lg:gap-x-12 lg:gap-y-16",
-    "xl:gap-x-16",
+    "lg:gap-y-16",
   ],
   {
     variants: {
-      single: {
-        true: "md:grid-cols-1",
-        false: "",
+      columns: {
+        1: "",
+        2: "md:grid-cols-2",
+        3: "md:grid-cols-2 lg:grid-cols-3 xl:gap-x-10",
       },
     },
-
     defaultVariants: {
-      single: false,
+      columns: 2,
     },
   },
 );
 
 export const editorialLinkCollectionItemVariants = cva([
-  "flex min-w-0 flex-col",
+  "flex h-full min-w-0 flex-col",
 ]);
 
 export const editorialLinkCollectionCardVariants = cva(

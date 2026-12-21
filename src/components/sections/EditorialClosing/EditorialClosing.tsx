@@ -74,9 +74,9 @@ export async function EditorialClosing({
             {eyebrow && (
               <Typography
                 as="p"
-                variant="caption"
-                weight="semibold"
+                variant={null}
                 tone={null}
+                weight={null}
                 className={editorialClosingEyebrowVariants()}
               >
                 {eyebrow}

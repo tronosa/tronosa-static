@@ -52,9 +52,11 @@ export async function CardSlider({
       );
     }
 
+    const href = getContentHref(entry);
+
     return {
       card,
-      ctaHref: getContentHref(entry),
+      ctaHref: card.cta.sectionId ? `${href}#${card.cta.sectionId}` : href,
     };
   });
 

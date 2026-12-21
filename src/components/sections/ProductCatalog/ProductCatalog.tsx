@@ -15,10 +15,7 @@ import {
 import {
   getProductLabels,
   getProductCatalogLabels,
-  getProductDialogTriggerLabel,
 } from "@/lib/content/products/product-labels";
-
-import { toProductDetails } from "@/lib/content/products/product-details-adapter";
 
 import { formatProductVolume } from "@/lib/content/products/product-filters";
 
@@ -65,13 +62,6 @@ export async function ProductCatalog({
     products.map(async (product) => {
       const volumeLabel = formatProductVolume(product.volumeMl, locale);
 
-      const details = toProductDetails(product, locale, productLabels);
-
-      const triggerAccessible = await getProductDialogTriggerLabel(
-        locale,
-        details.title,
-      );
-
       return {
         id: product.id,
 
@@ -84,11 +74,6 @@ export async function ProductCatalog({
             product={product}
             volumeLabel={volumeLabel}
             categoryLabel={productLabels.categories[product.category]}
-            details={details}
-            dialogLabels={{
-              ...productLabels.dialog,
-              triggerAccessible,
-            }}
           />
         ),
       };
@@ -107,9 +92,9 @@ export async function ProductCatalog({
         <header className={catalogHeaderVariants()}>
           {eyebrow && (
             <Typography
-              variant="caption"
-              weight="semibold"
+              variant={null}
               tone={null}
+              weight={null}
               className={catalogEyebrowVariants()}
             >
               {eyebrow}

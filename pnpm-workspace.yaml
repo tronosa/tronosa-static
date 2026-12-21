@@ -1,6 +1,10 @@
+shellEmulator: true
 allowBuilds:
   "@parcel/watcher": true
   "@swc/core": true
   esbuild: true
   sharp: false
   unrs-resolver: false
+overrides:
+  "cross-spawn@7": "7.1.1"
+  "minimatch@11": "11.0.10"

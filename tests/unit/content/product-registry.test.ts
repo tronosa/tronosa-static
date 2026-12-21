@@ -407,19 +407,39 @@ describe("Product Registry", () => {
     });
 
     it.each(["declaration", "storageInstructions", "availability"] as const)(
-      "rejects published products without %s",
+      "accepts published products without optional %s",
       async (field) => {
-        Reflect.deleteProperty(
-          fixtures.translations.en[0],
+        Reflect.deleteProperty(fixtures.translations.en[0], field);
 
-          field,
+        const { getPublishedProducts } = await loadRegistry();
+
+        const product = getPublishedProducts("en").find(
+          ({ id }) => id === "product-a",
         );
 
-        const { getAllProducts } = await loadRegistry();
+        expect(product).toBeDefined();
+        expect(product?.status).toBe("published");
+        expect(product?.[field]).toBeUndefined();
+      },
+    );
 
-        expect(() => getAllProducts("en")).toThrow(
-          'Published product "product-a" is missing required product information',
-        );
+    it.each(["sr-Cyrl", "sr-Latn", "en"] as const)(
+      "publishes products without optional details for %s",
+      async (locale) => {
+        const translation = fixtures.translations[locale][0];
+
+        Reflect.deleteProperty(translation, "declaration");
+        Reflect.deleteProperty(translation, "storageInstructions");
+        Reflect.deleteProperty(translation, "availability");
+
+        const { getPublishedProducts } = await loadRegistry();
+
+        expect(
+          getPublishedProducts(locale).find(({ id }) => id === "product-a"),
+        ).toMatchObject({
+          id: "product-a",
+          status: "published",
+        });
       },
     );
 

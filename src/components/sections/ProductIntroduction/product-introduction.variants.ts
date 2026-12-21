@@ -1,3 +1,5 @@
+import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
+
 import { cva } from "class-variance-authority";
 
 export const productIntroductionVariants = cva(["text-product-foreground"]);
@@ -13,11 +15,7 @@ export const productIntroductionHeadingVariants = cva([
   "lg:col-span-6",
 ]);
 
-export const productIntroductionEyebrowVariants = cva([
-  "flex items-center gap-3 uppercase",
-  "text-product-accent",
-  "before:h-px before:w-8 before:bg-current",
-]);
+export const productIntroductionEyebrowVariants = eyebrowVariants;
 
 export const productIntroductionTitleVariants = cva(["max-w-2xl text-balance"]);
 
