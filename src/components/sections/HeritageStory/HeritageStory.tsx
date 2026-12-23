@@ -82,6 +82,7 @@ export function HeritageStory({
               {...image}
               ratio="fill"
               fit="cover"
+              className="[&_img]:object-top"
               quality={IMAGE_QUALITY.editorial}
               loading="lazy"
               sizes={IMAGE_SIZES.heritage}

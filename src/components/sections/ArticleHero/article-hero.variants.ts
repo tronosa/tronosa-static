@@ -4,7 +4,7 @@ import { cva } from "class-variance-authority";
 
 export const articleHeroVariants = cva([
   "relative isolate overflow-hidden",
-  "bg-brand-mineral-deep text-white",
+  "bg-brand-forest text-white",
 ]);
 
 export const articleHeroContentVariants = cva([

@@ -24,7 +24,7 @@
         "id": "corporate-water-statement",
         "type": "editorial-statement",
         "content": {
-          "layout": "panel",
+          "layout": "statement",
           "title": "For offices, teams and events",
           "description": "Smaller packaging formats can be practical for meetings, guests and events, while the 15-litre format is intended for the needs of a larger number of users. Let us discuss what suits your space and consumption."
         }

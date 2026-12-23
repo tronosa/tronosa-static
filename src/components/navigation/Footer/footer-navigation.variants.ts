@@ -2,7 +2,7 @@ import { cva } from "class-variance-authority";
 
 export const footerAccordionVariants = cva([
   "grid min-w-0 grid-cols-1",
-  "border-t border-brand-mineral-deep/25",
+  "border-t border-brand-forest/25",
   "lg:grid-cols-4",
   "lg:gap-x-10 lg:gap-y-12",
   "lg:py-14",
@@ -10,7 +10,7 @@ export const footerAccordionVariants = cva([
 
 export const footerAccordionItemVariants = cva([
   "min-w-0",
-  "border-b border-brand-mineral-deep/25",
+  "border-b border-brand-forest/25",
   "last:border-b-0",
   "lg:border-b-0",
 ]);

@@ -24,7 +24,7 @@
         "id": "corporate-water-statement",
         "type": "editorial-statement",
         "content": {
-          "layout": "panel",
+          "layout": "statement",
           "title": "Za kancelarije, timove i događaje",
           "description": "Manja pakovanja mogu biti praktična za sastanke, goste i događaje, dok je format od 15 litara namenjen potrebama većeg broja korisnika. Razgovarajmo o tome šta odgovara vašem prostoru i potrošnji."
         }

@@ -28,7 +28,7 @@ export const statsBannerItemVariants = cva([
 ]);
 
 export const statsBannerValueVariants = cva([
-  "text-[clamp(2.5rem,5vw,5rem)]",
+  "text-[clamp(2rem,5vw,2.2rem)]",
   "leading-none",
   "font-medium",
   "tracking-tight",

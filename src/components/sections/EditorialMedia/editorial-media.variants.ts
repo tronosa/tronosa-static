@@ -31,7 +31,7 @@ export const editorialMediaTextVariants = cva(
 export const editorialMediaEyebrowVariants = eyebrowVariants;
 
 export const editorialMediaTitleVariants = cva([
-  "max-w-2xl text-balance text-brand-mineral-deep",
+  "max-w-2xl text-balance text-brand-forest",
 ]);
 
 export const editorialMediaParagraphsVariants = cva([
@@ -39,7 +39,7 @@ export const editorialMediaParagraphsVariants = cva([
 ]);
 
 export const editorialMediaParagraphVariants = cva([
-  "text-base leading-relaxed text-foreground-muted",
+  "text-base leading-relaxed text-foreground",
   "md:text-lg",
 ]);
 
@@ -61,7 +61,7 @@ export const editorialMediaPlacementVariants = cva(
 export const editorialMediaVisualVariants = cva([
   "relative isolate aspect-4/3",
   "overflow-hidden rounded-2xl md:rounded-3xl",
-  "bg-brand-mineral-deep",
+  "bg-brand-forest",
 ]);
 
 export const editorialMediaVideoVariants = cva([
@@ -89,20 +89,20 @@ export const editorialMediaGalleryActionsVariants = cva([
 ]);
 
 export const editorialMediaGalleryCounterVariants = cva([
-  "text-sm tabular-nums text-brand-mineral-deep",
+  "text-sm tabular-nums text-brand-forest",
 ]);
 
 export const editorialMediaGalleryButtonVariants = cva([
   "inline-flex size-11 shrink-0",
   "items-center justify-center rounded-full",
-  "border border-brand-mineral-deep/30",
-  "text-brand-mineral-deep",
+  "border border-brand-forest/30",
+  "text-brand-forest",
   "cursor-pointer",
   "transition-colors duration-200",
-  "hover:bg-brand-mineral-deep hover:text-white",
+  "hover:bg-brand-forest hover:text-white",
   "focus-visible:outline-2",
   "focus-visible:outline-offset-2",
-  "focus-visible:outline-brand-mineral-deep",
+  "focus-visible:outline-brand-forest",
   "motion-reduce:transition-none",
   "disabled:cursor-not-allowed disabled:opacity-40",
 ]);

@@ -4,7 +4,7 @@ import { cva } from "class-variance-authority";
 
 export const footerVariants = cva([
   "relative isolate w-full",
-  "bg-brand-ivory text-brand-mineral-deep",
+  "bg-brand-ivory text-brand-forest",
 ]);
 
 export const footerInnerVariants = cva([
@@ -13,7 +13,7 @@ export const footerInnerVariants = cva([
 
 export const footerBrandRowVariants = cva([
   "flex flex-wrap items-center justify-between gap-4",
-  "border-b border-brand-mineral-deep/25 pb-6",
+  "border-b border-brand-forest/25 pb-6",
 ]);
 
 export const footerBrandIdentityVariants = cva([
@@ -23,7 +23,7 @@ export const footerBrandIdentityVariants = cva([
 
 export const footerBrandMarkVariants = cva([
   "flex size-9 items-center justify-center",
-  "rounded-full border border-brand-mineral-deep/40",
+  "rounded-full border border-brand-forest/40",
 ]);
 
 export const footerBrandDescriptionVariants = eyebrowVariants;
@@ -62,7 +62,7 @@ export const footerLinkVariants = cva([
   "focus-visible:rounded-sm",
   "focus-visible:outline-2",
   "focus-visible:outline-offset-4",
-  "focus-visible:outline-brand-mineral-deep",
+  "focus-visible:outline-brand-forest",
   "motion-reduce:transition-none",
 ]);
 
@@ -77,7 +77,7 @@ export const footerLinkArrowVariants = cva([
 ]);
 
 export const footerWordmarkVariants = cva([
-  "w-full border-t border-brand-mineral-deep/25",
+  "w-full border-t border-brand-forest/25",
   "pt-8 md:pt-12",
 ]);
 

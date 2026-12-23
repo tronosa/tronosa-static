@@ -28,7 +28,7 @@ export const heritageImageVariants = cva([
   "relative aspect-4/3",
   "overflow-hidden rounded-2xl md:rounded-3xl",
   "sm:aspect-video",
-  "lg:aspect-2/1",
+  "lg:aspect-[4/2.4]",
 ]);
 
 export const heritageCaptionVariants = cva(["mt-4 opacity-80"]);

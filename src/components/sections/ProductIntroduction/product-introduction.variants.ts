@@ -2,7 +2,7 @@ import { eyebrowVariants } from "@/components/ui/Typography/eyebrow.variants";
 
 import { cva } from "class-variance-authority";
 
-export const productIntroductionVariants = cva(["text-product-foreground"]);
+export const productIntroductionVariants = cva(["text-brand-forest"]);
 
 export const productIntroductionLayoutVariants = cva([
   "grid grid-cols-1 items-end",
@@ -27,7 +27,7 @@ export const productIntroductionDescriptionVariants = cva([
 
 export const productIntroductionDividerVariants = cva([
   "mt-10 flex items-center gap-5",
-  "text-brand-mineral",
+  "text-brand-forest",
   "md:mt-14 md:gap-8",
 ]);
 

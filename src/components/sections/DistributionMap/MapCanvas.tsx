@@ -143,6 +143,7 @@ export function MapCanvas({
 
           center: [longitude, latitude],
           zoom,
+          minZoom: 5,
 
           pitch: 0,
           bearing: 0,
