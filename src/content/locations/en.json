@@ -5,324 +5,1502 @@
     "title": "Tronoša – Production Facility",
     "description": "The place where the journey of Tronoša natural water begins.",
     "address": {
-      "city": "Tršić",
-      "postalCode": "15303",
+      "street": "Stefana Tronoškog 28",
+      "city": "Korenita",
+      "postalCode": "15302",
       "country": "Serbia"
     },
     "coordinates": {
-      "latitude": 44.4842,
-      "longitude": 19.2648
+      "latitude": 44.480368,
+      "longitude": 19.295917
     },
     "featured": true,
     "enabled": true
   },
   {
-    "id": "belgrade-new-belgrade",
-    "type": "distributor",
-    "title": "New Belgrade Distribution Centre",
-    "description": "Product distribution across the Belgrade area.",
-    "address": {
-      "street": "Bulevar Mihajla Pupina",
-      "city": "Belgrade",
-      "postalCode": "11070",
-      "country": "Serbia"
-    },
-    "coordinates": {
-      "latitude": 44.8186,
-      "longitude": 20.4208
-    },
-    "featured": true,
-    "enabled": true
-  },
-  {
-    "id": "belgrade-zemun",
+    "id": "doo-gomex-zrenjanin-02-01",
     "type": "retailer",
-    "title": "Zemun Retail Location",
-    "description": "A retail location offering Tronoša products.",
+    "title": "DOO GOMEX ZRENJANIN",
     "address": {
-      "street": "Glavna",
-      "city": "Belgrade",
-      "postalCode": "11080",
-      "country": "Serbia"
-    },
-    "coordinates": {
-      "latitude": 44.8458,
-      "longitude": 20.4113
-    },
-    "featured": false,
-    "enabled": true
-  },
-  {
-    "id": "belgrade-vracar",
-    "type": "retailer",
-    "title": "Vračar Retail Location",
-    "description": "Discover Tronoša products in the heart of Belgrade.",
-    "address": {
-      "street": "Bulevar kralja Aleksandra",
-      "city": "Belgrade",
-      "country": "Serbia"
-    },
-    "coordinates": {
-      "latitude": 44.8024,
-      "longitude": 20.4771
-    },
-    "featured": false,
-    "enabled": true
-  },
-  {
-    "id": "belgrade-vozdovac",
-    "type": "retailer",
-    "title": "Voždovac Retail Location",
-    "address": {
-      "street": "Vojvode Stepe",
-      "city": "Belgrade",
-      "country": "Serbia"
-    },
-    "coordinates": {
-      "latitude": 44.7751,
-      "longitude": 20.4784
-    },
-    "featured": false,
-    "enabled": true
-  },
-  {
-    "id": "belgrade-dorcol",
-    "type": "partner",
-    "title": "Tronoša Partner – Dorćol",
-    "description": "A partner operating in the hospitality sector.",
-    "address": {
-      "city": "Belgrade",
-      "country": "Serbia"
-    },
-    "coordinates": {
-      "latitude": 44.8248,
-      "longitude": 20.4641
-    },
-    "featured": false,
-    "enabled": true
-  },
-  {
-    "id": "belgrade-banovo-brdo",
-    "type": "retailer",
-    "title": "Banovo Brdo Retail Location",
-    "address": {
-      "street": "Požeška",
-      "city": "Belgrade",
-      "country": "Serbia"
-    },
-    "coordinates": {
-      "latitude": 44.7803,
-      "longitude": 20.4185
-    },
-    "featured": false,
-    "enabled": true
-  },
-  {
-    "id": "novi-sad-center",
-    "type": "retailer",
-    "title": "Novi Sad City Centre Retail Location",
-    "address": {
-      "city": "Novi Sad",
-      "postalCode": "21000",
-      "country": "Serbia"
-    },
-    "coordinates": {
-      "latitude": 45.2551,
-      "longitude": 19.8452
-    },
-    "featured": false,
-    "enabled": true
-  },
-  {
-    "id": "novi-sad-liman",
-    "type": "retailer",
-    "title": "Liman Retail Location",
-    "address": {
-      "street": "Bulevar cara Lazara",
-      "city": "Novi Sad",
-      "country": "Serbia"
-    },
-    "coordinates": {
-      "latitude": 45.2389,
-      "longitude": 19.8371
-    },
-    "featured": false,
-    "enabled": true
-  },
-  {
-    "id": "novi-sad-distribution",
-    "type": "distributor",
-    "title": "Novi Sad Distribution Centre",
-    "description": "Product distribution across the Vojvodina region.",
-    "address": {
-      "city": "Novi Sad",
-      "country": "Serbia"
-    },
-    "coordinates": {
-      "latitude": 45.2841,
-      "longitude": 19.8125
-    },
-    "featured": true,
-    "enabled": true
-  },
-  {
-    "id": "loznica",
-    "type": "retailer",
-    "title": "Loznica Retail Location",
-    "address": {
-      "city": "Loznica",
-      "postalCode": "15300",
-      "country": "Serbia"
-    },
-    "coordinates": {
-      "latitude": 44.5308,
-      "longitude": 19.2258
-    },
-    "featured": false,
-    "enabled": true
-  },
-  {
-    "id": "sabac",
-    "type": "distributor",
-    "title": "Šabac Distribution Centre",
-    "address": {
-      "city": "Šabac",
-      "postalCode": "15000",
-      "country": "Serbia"
-    },
-    "coordinates": {
-      "latitude": 44.7467,
-      "longitude": 19.6901
-    },
-    "featured": false,
-    "enabled": true
-  },
-  {
-    "id": "valjevo",
-    "type": "retailer",
-    "title": "Valjevo Retail Location",
-    "address": {
-      "city": "Valjevo",
-      "postalCode": "14000",
-      "country": "Serbia"
-    },
-    "coordinates": {
-      "latitude": 44.2708,
-      "longitude": 19.8841
-    },
-    "featured": false,
-    "enabled": true
-  },
-  {
-    "id": "nis",
-    "type": "distributor",
-    "title": "Niš Distribution Centre",
-    "description": "Product distribution across southern Serbia.",
-    "address": {
-      "city": "Niš",
-      "postalCode": "18000",
-      "country": "Serbia"
-    },
-    "coordinates": {
-      "latitude": 43.3209,
-      "longitude": 21.8958
-    },
-    "featured": true,
-    "enabled": true
-  },
-  {
-    "id": "kragujevac",
-    "type": "retailer",
-    "title": "Kragujevac Retail Location",
-    "address": {
-      "city": "Kragujevac",
-      "postalCode": "34000",
-      "country": "Serbia"
-    },
-    "coordinates": {
-      "latitude": 44.0128,
-      "longitude": 20.9114
-    },
-    "featured": false,
-    "enabled": true
-  },
-  {
-    "id": "subotica",
-    "type": "retailer",
-    "title": "Subotica Retail Location",
-    "address": {
-      "city": "Subotica",
-      "postalCode": "24000",
-      "country": "Serbia"
-    },
-    "coordinates": {
-      "latitude": 46.1005,
-      "longitude": 19.6652
-    },
-    "featured": false,
-    "enabled": true
-  },
-  {
-    "id": "zrenjanin",
-    "type": "partner",
-    "title": "Tronoša Partner – Zrenjanin",
-    "address": {
+      "street": "Beogradska 83A",
       "city": "Zrenjanin",
-      "postalCode": "23000",
       "country": "Serbia"
     },
     "coordinates": {
-      "latitude": 45.3816,
-      "longitude": 20.3686
+      "latitude": 45.3366546,
+      "longitude": 20.440166
     },
     "featured": false,
     "enabled": true
   },
   {
-    "id": "uzice",
+    "id": "pogled-temerin-03-01",
     "type": "retailer",
-    "title": "Užice Retail Location",
+    "title": "POGLED TEMERIN",
     "address": {
-      "city": "Užice",
-      "postalCode": "31000",
+      "street": "NIKOLE PAŠIĆA 146",
+      "city": "Temerin",
       "country": "Serbia"
     },
     "coordinates": {
-      "latitude": 43.8563,
-      "longitude": 19.8425
+      "latitude": 45.4150418,
+      "longitude": 19.8871507
     },
     "featured": false,
     "enabled": true
   },
   {
-    "id": "cacak",
+    "id": "univerexport-doo-04-01",
     "type": "retailer",
-    "title": "Čačak Retail Location",
+    "title": "UNIVEREXPORT DOO",
     "address": {
-      "city": "Čačak",
-      "postalCode": "32000",
+      "street": "Zrenjaninski put 32",
+      "city": "Novi Sad",
       "country": "Serbia"
     },
     "coordinates": {
-      "latitude": 43.8914,
-      "longitude": 20.3497
+      "latitude": 45.2980934,
+      "longitude": 19.8595307
     },
     "featured": false,
     "enabled": true
   },
   {
-    "id": "zlatibor",
-    "type": "partner",
-    "title": "Tronoša Partner – Zlatibor",
-    "description": "A partner operating in the tourism and hospitality sector.",
+    "id": "cash-carry-plus-doo-05-01",
+    "type": "retailer",
+    "title": "CASH & CARRY PLUS DOO",
     "address": {
-      "city": "Zlatibor",
-      "postalCode": "31315",
+      "street": "Autoput 18, Zmaj Shopping Centar",
+      "city": "Beograd (Zemun)",
       "country": "Serbia"
     },
     "coordinates": {
-      "latitude": 43.7264,
-      "longitude": 19.6981
+      "latitude": 44.8337214,
+      "longitude": 20.3661875
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "mile-prom-doo-06-01",
+    "type": "retailer",
+    "title": "MILE PROM DOO",
+    "address": {
+      "street": "Georgija Jakšića 14",
+      "city": "Loznica",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.5342367,
+      "longitude": 19.2141047
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "simanic-doo-07-01",
+    "type": "retailer",
+    "title": "SIMANIĆ DOO",
+    "address": {
+      "street": "Kneza Miloša 2",
+      "city": "Lešnica",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.651951,
+      "longitude": 19.311763
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-01",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Pavla Orlovića 19",
+      "city": "Bogatić",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.8321714,
+      "longitude": 19.4793494
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-02",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Vojvode Stepe 162",
+      "city": "Brdarice, Koceljeva",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.53887,
+      "longitude": 19.75277
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-03",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Kralja Petra I bb",
+      "city": "Lešnica",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.6531,
+      "longitude": 19.312
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-04",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Nemanjina 105",
+      "city": "Koceljeva",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.4684416,
+      "longitude": 19.8183134
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-05",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Pop Lukina 3",
+      "city": "Šabac",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7534436,
+      "longitude": 19.7005871
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-06",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Ćirila i Metodija 28",
+      "city": "Šabac",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7452107,
+      "longitude": 19.6955934
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-07",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Jeremije Maksimovića 2",
+      "city": "Petlovača, Šabac",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7270157,
+      "longitude": 19.4508532
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-08",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Kralja Petra Prvog 179",
+      "city": "Pocerski Pričinović",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.720692,
+      "longitude": 19.709491
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-09",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Vojvode Janka Stojićevića 40",
+      "city": "Šabac",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.744807,
+      "longitude": 19.706602
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-10",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Žike Popovića 53",
+      "city": "Šabac",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7458194,
+      "longitude": 19.6957067
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-11",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Karađorđeva 41",
+      "city": "Zminjak",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7503291,
+      "longitude": 19.4708882
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-13",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Karađorđeva bb",
+      "city": "Lipolist, Šabac",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.6982939,
+      "longitude": 19.5007482
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-15",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Karađorđeva 113",
+      "city": "Lipolist, Šabac",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.709481,
+      "longitude": 19.505474
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-16",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Cerska 47",
+      "city": "Ribari",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.705036,
+      "longitude": 19.427094
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-17",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Nemanjina 8",
+      "city": "Ribari",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.710123,
+      "longitude": 19.425238
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-18",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Kneza Mihaila 35",
+      "city": "Zminjak",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.77246,
+      "longitude": 19.47306
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-19",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Dr Arčibalda Rajsa 1",
+      "city": "Prnjavor",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.699191,
+      "longitude": 19.388707
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-20",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Vuka Karadžića 123",
+      "city": "Šabac",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7545138,
+      "longitude": 19.6833927
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-21",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Drinska 2",
+      "city": "Badovinci",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7861087,
+      "longitude": 19.3707589
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-22",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Beogradska 9",
+      "city": "Jelenča, Šabac",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.739335,
+      "longitude": 19.729669
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-23",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Pocerska bb",
+      "city": "Jevremovac",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7288777,
+      "longitude": 19.6693401
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-24",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Partizanski put 39",
+      "city": "Klenak",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7810554,
+      "longitude": 19.7115298
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-25",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Svetog Save 12",
+      "city": "Majur, Šabac",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7697261,
+      "longitude": 19.6568976
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "euro-sa-m-doo-lipolist-08-26",
+    "type": "retailer",
+    "title": "EURO ŠA.M DOO LIPOLIST",
+    "address": {
+      "street": "Hajduk Stanka 2",
+      "city": "Šabac",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7632584,
+      "longitude": 19.682436
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "doo-goga-export-import-09-01",
+    "type": "retailer",
+    "title": "DOO GOGA EXPORT-IMPORT",
+    "address": {
+      "street": "Orahova 10",
+      "city": "Novi Sad",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 45.2977114,
+      "longitude": 19.8255055
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "doo-goga-export-import-09-02",
+    "type": "retailer",
+    "title": "DOO GOGA EXPORT-IMPORT",
+    "address": {
+      "street": "Petefi Šandora 11",
+      "city": "Temerin",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 45.406564,
+      "longitude": 19.8898187
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "panama-fruit-doo-sabac-10-01",
+    "type": "retailer",
+    "title": "PANAMA - FRUIT DOO ŠABAC",
+    "address": {
+      "street": "Janka Veselinovića 64",
+      "city": "Šabac",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7622,
+      "longitude": 19.696547
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "tp-transkom-94-doo-11-01",
+    "type": "retailer",
+    "title": "TP TRANSKOM 94 DOO",
+    "address": {
+      "street": "Borivoja Jevtića 34",
+      "city": "Šabac",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7737979,
+      "longitude": 19.6755687
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "cvece-doo-curug-12-01",
+    "type": "retailer",
+    "title": "CVEĆE DOO Čurug",
+    "address": {
+      "street": "Arsenija III Čarnojevića 43",
+      "city": "Čurug",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 45.4707698,
+      "longitude": 20.0638902
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "str-ramada-13-01",
+    "type": "retailer",
+    "title": "STR RAMADA",
+    "address": {
+      "street": "Nušićeva 11",
+      "city": "Zrenjanin",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 45.3745544,
+      "longitude": 20.4036932
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "spajz-doo-14-01",
+    "type": "retailer",
+    "title": "ŠPAJZ DOO",
+    "address": {
+      "street": "Mala pruga 5",
+      "city": "Zemun Polje, Beograd",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.8653158,
+      "longitude": 20.3543605
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "dugi-plus-doo-15-01",
+    "type": "retailer",
+    "title": "DUGI PLUS DOO",
+    "address": {
+      "street": "Svetosavska 171 G",
+      "city": "Barajevo",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.5924814,
+      "longitude": 20.4130356
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "koka-mar-doo-16-01",
+    "type": "retailer",
+    "title": "KOKA MAR DOO",
+    "address": {
+      "street": "Bore Stankovića 18a",
+      "city": "Makiš, Beograd",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7448323,
+      "longitude": 20.3584481
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "str-djukic-17-01",
+    "type": "retailer",
+    "title": "STR ĐUKIĆ",
+    "address": {
+      "street": "Žiće Dimitrijevića 23",
+      "city": "Koceljeva",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.461744,
+      "longitude": 19.819605
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "cp-dolina-18-01",
+    "type": "retailer",
+    "title": "CP DOLINA",
+    "address": {
+      "street": "Rajka Mihailovića 30",
+      "city": "Ub",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.45709,
+      "longitude": 20.0635466
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "str-ivana-19-01",
+    "type": "retailer",
+    "title": "STR IVANA",
+    "address": {
+      "street": "Miloša Obrenovića 216",
+      "city": "Obrenovac",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.6553247,
+      "longitude": 20.2080721
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "vum-doo-sabac-20-01",
+    "type": "retailer",
+    "title": "VUM DOO ŠABAC",
+    "address": {
+      "street": "Stefana Prvovenčanog 77/1",
+      "city": "Šabac",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7438693019784,
+      "longitude": 19.6558750461153
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "str-rio-21-01",
+    "type": "retailer",
+    "title": "STR RIO",
+    "address": {
+      "street": "Draginje bb",
+      "city": "Draginje, Koceljeva",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.5397058,
+      "longitude": 19.7513955
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "tgr-nole-22-01",
+    "type": "retailer",
+    "title": "TGR NOLE",
+    "address": {
+      "street": "Vuka Karadžića 9A",
+      "city": "Mladenovac",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.44615,
+      "longitude": 20.70076
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "tgr-nole-22-04",
+    "type": "retailer",
+    "title": "TGR NOLE",
+    "address": {
+      "street": "Velibora Vasovića 10",
+      "city": "Mladenovac",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.4472288,
+      "longitude": 20.6931584
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "sl-co-doo-23-01",
+    "type": "retailer",
+    "title": "SL-CO DOO",
+    "address": {
+      "street": "21. septembra br. 2",
+      "city": "Krupanj",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.3695432,
+      "longitude": 19.3567243
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "sl-co-doo-23-02",
+    "type": "retailer",
+    "title": "SL-CO DOO",
+    "address": {
+      "street": "Mačkov kamen br. 1",
+      "city": "Krupanj",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.3650653,
+      "longitude": 19.3634741
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "sl-co-doo-23-03",
+    "type": "retailer",
+    "title": "SL-CO DOO",
+    "address": {
+      "street": "Cerska 31",
+      "city": "Loznica",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.535125,
+      "longitude": 19.234922
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "sztr-trgovina-milanovic-26-01",
+    "type": "retailer",
+    "title": "SZTR TRGOVINA MILANOVIĆ",
+    "address": {
+      "street": "Drinska bb",
+      "city": "Badovinci",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7820759,
+      "longitude": 19.3535509
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "lazic-promet-doo-27-01",
+    "type": "retailer",
+    "title": "LAZIĆ-PROMET DOO",
+    "address": {
+      "street": "Drinska bb",
+      "city": "Badovinci",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7811879,
+      "longitude": 19.3530026
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "str-jovana-28-01",
+    "type": "retailer",
+    "title": "STR JOVANA",
+    "address": {
+      "street": "Nikole Tesle 10",
+      "city": "Vladimirci",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.621613,
+      "longitude": 19.7867184
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "promeks-doo-sabac-29-01",
+    "type": "retailer",
+    "title": "PROMEKS DOO ŠABAC",
+    "address": {
+      "street": "Vojvode Putnika 64",
+      "city": "Šabac",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7665725,
+      "longitude": 19.6678813
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "la-birra-30-01",
+    "type": "retailer",
+    "title": "LA BIRRA",
+    "address": {
+      "street": "Svetog Save 45",
+      "city": "Majur, Šabac",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7686481,
+      "longitude": 19.66035
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "branko-jovanovic-pr-trgovinska-radnja-luka-i-laki-015-klupci-32-01",
+    "type": "retailer",
+    "title": "BRANKO JOVANOVIĆ PR TRGOVINSKA RADNJA LUKA I LAKI 015 KLUPCI",
+    "address": {
+      "street": "Drinske Divizije 84B",
+      "city": "Loznica",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.534133,
+      "longitude": 19.2549
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "tpr-divna-33-02",
+    "type": "retailer",
+    "title": "TPR DIVNA",
+    "address": {
+      "street": "Svetog Save 57",
+      "city": "Šid",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 45.1248521,
+      "longitude": 19.232844
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "tpr-divna-33-03",
+    "type": "retailer",
+    "title": "TPR DIVNA",
+    "address": {
+      "street": "Stojana Čupića 2 A",
+      "city": "Crnobarski Salaš",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.8263,
+      "longitude": 19.392234
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "tpr-divna-33-04",
+    "type": "retailer",
+    "title": "TPR DIVNA",
+    "address": {
+      "street": "Zmaj Jovina 1",
+      "city": "Kuzmin",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 45.0231081,
+      "longitude": 19.4026521
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "tpr-divna-33-05",
+    "type": "retailer",
+    "title": "TPR DIVNA",
+    "address": {
+      "street": "Miodraga Petrovića Ujke 4",
+      "city": "Crna Bara",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.876073,
+      "longitude": 19.39567
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "tpr-divna-33-06",
+    "type": "retailer",
+    "title": "TPR DIVNA",
+    "address": {
+      "street": "Vase Čarapića 97",
+      "city": "Badovinci",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7935786,
+      "longitude": 19.3723371
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "tpr-divna-33-07",
+    "type": "retailer",
+    "title": "TPR DIVNA",
+    "address": {
+      "street": "Desanke Maksimović 1A",
+      "city": "Kukujevci",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 45.0711472,
+      "longitude": 19.3400666
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "m-b-spremo-34-01",
+    "type": "retailer",
+    "title": "M&B SPREMO",
+    "address": {
+      "street": "Železnička bb",
+      "city": "Futog",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 45.253765,
+      "longitude": 19.699504
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "junior-md-36-01",
+    "type": "retailer",
+    "title": "JUNIOR MD",
+    "address": {
+      "street": "Žikice Jovanovića 3",
+      "city": "Loznica",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.5300152,
+      "longitude": 19.2239395
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "zeneva-evro-s-doo-37-04",
+    "type": "retailer",
+    "title": "ŽENEVA EVRO S DOO",
+    "address": {
+      "street": "Vuka Karadžića",
+      "city": "Jelav, Loznica",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.6202046,
+      "longitude": 19.2671415
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "zeneva-evro-s-doo-37-05",
+    "type": "retailer",
+    "title": "ŽENEVA EVRO S DOO",
+    "address": {
+      "street": "Korenita bb",
+      "city": "Korenita",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.493535,
+      "longitude": 19.3065103
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "zeneva-evro-s-doo-37-06",
+    "type": "retailer",
+    "title": "ŽENEVA EVRO S DOO",
+    "address": {
+      "street": "Kralja Petra I 14",
+      "city": "Lešnica, Loznica",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.652946,
+      "longitude": 19.31146
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "zeneva-evro-s-doo-37-08",
+    "type": "retailer",
+    "title": "ŽENEVA EVRO S DOO",
+    "address": {
+      "street": "Luke Stevića 26",
+      "city": "Loznica",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.540362,
+      "longitude": 19.2226442
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "zeneva-evro-s-doo-37-09",
+    "type": "retailer",
+    "title": "ŽENEVA EVRO S DOO",
+    "address": {
+      "street": "Maršala Tita 2",
+      "city": "Lipnički Šor",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.582572,
+      "longitude": 19.255571
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "zeneva-evro-s-doo-37-11",
+    "type": "retailer",
+    "title": "ŽENEVA EVRO S DOO",
+    "address": {
+      "street": "Vlade Zečevića 25",
+      "city": "Krupanj",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.3657441,
+      "longitude": 19.3653058
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "zeneva-evro-s-doo-37-12",
+    "type": "retailer",
+    "title": "ŽENEVA EVRO S DOO",
+    "address": {
+      "street": "Vlade Zečevića 157",
+      "city": "Krupanj",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.363838,
+      "longitude": 19.379741
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "zeneva-evro-s-doo-37-14",
+    "type": "retailer",
+    "title": "ŽENEVA EVRO S DOO",
+    "address": {
+      "street": "Zavlaka bb",
+      "city": "Zavlaka",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.4553271,
+      "longitude": 19.4837896
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "tpc-orasac-doo-39-01",
+    "type": "retailer",
+    "title": "TPC ORAŠAC DOO",
+    "address": {
+      "street": "Serdara Janka Vukotića 1a",
+      "city": "Beograd",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7274172,
+      "longitude": 20.4256338
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "tpc-orasac-doo-39-02",
+    "type": "retailer",
+    "title": "TPC ORAŠAC DOO",
+    "address": {
+      "street": "Luke Vojvodića 25n",
+      "city": "Beograd",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7481987,
+      "longitude": 20.4333002
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "tpc-orasac-doo-39-03",
+    "type": "retailer",
+    "title": "TPC ORAŠAC DOO",
+    "address": {
+      "street": "Vidikovački venac 79",
+      "city": "Beograd",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7393763,
+      "longitude": 20.4181055
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "tpc-orasac-doo-39-04",
+    "type": "retailer",
+    "title": "TPC ORAŠAC DOO",
+    "address": {
+      "street": "Kraljice Katarine 53",
+      "city": "Beograd",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7737002,
+      "longitude": 20.418348
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "danijela-bojic-pr-mb-93-40-01",
+    "type": "retailer",
+    "title": "DANIJELA BOJIĆ PR MB 93",
+    "address": {
+      "street": "Školska 2",
+      "city": "Jarak",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.875778,
+      "longitude": 19.7690341
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "danijela-bojic-pr-mb-93-40-02",
+    "type": "retailer",
+    "title": "DANIJELA BOJIĆ PR MB 93",
+    "address": {
+      "street": "Slavka Adamovića 5a",
+      "city": "Platičevo",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.822232,
+      "longitude": 19.794946
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "sr-dabar-41-01",
+    "type": "retailer",
+    "title": "SR DABAR",
+    "address": {
+      "street": "Kralja Petra I 14",
+      "city": "Belegiš",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 45.0207779,
+      "longitude": 20.335027
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "zi-na-sa-str-42-01",
+    "type": "retailer",
+    "title": "ZI-NA-SA STR",
+    "address": {
+      "street": "Beloševačka 46a",
+      "city": "Valjevo",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.269335,
+      "longitude": 19.942498
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "imc-doo-debrc-43-01",
+    "type": "retailer",
+    "title": "IMC DOO DEBRC",
+    "address": {
+      "street": "Braće Nastasijević 15",
+      "city": "Ledine, Novi Beograd",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.8032586,
+      "longitude": 20.3392534
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "tr-sam-45-01",
+    "type": "retailer",
+    "title": "TR SAM",
+    "address": {
+      "street": "Maršala Tita 61",
+      "city": "Krupanj",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.3687389,
+      "longitude": 19.3578179
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "tr-sam-45-02",
+    "type": "retailer",
+    "title": "TR SAM",
+    "address": {
+      "street": "Vlade Zečevića 45",
+      "city": "Krupanj",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.3659488,
+      "longitude": 19.367228
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "str-bibika-46-01",
+    "type": "retailer",
+    "title": "STR BIBIKA",
+    "address": {
+      "street": "Maršala Tita 3",
+      "city": "Obrež, Pećinci",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.7367818,
+      "longitude": 19.9707151
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "dejan-stefanovic-pr-prodavnica-hrane-pica-i-duvana-beli-2023-loznica-47-01",
+    "type": "retailer",
+    "title": "DEJAN STEFANOVIĆ PR PRODAVNICA HRANE, PIĆA I DUVANA BELI 2023 LOZNICA",
+    "address": {
+      "street": "BANJSKA 73V",
+      "city": "Loznica",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.5304062,
+      "longitude": 19.2105417
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "cerpromet-doo-48-01",
+    "type": "retailer",
+    "title": "CERPROMET DOO",
+    "address": {
+      "street": "Dunavska 47",
+      "city": "Viline Vode, Beograd",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.8226013183594,
+      "longitude": 20.4828796386719
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "dusanka-stjepanovic-preduzetnik-str-grozd-temerin-49-01",
+    "type": "retailer",
+    "title": "DUŠANKA STJEPANOVIĆ PREDUZETNIK, STR GROZD, TEMERIN",
+    "address": {
+      "street": "Novosadska 304",
+      "city": "Temerin",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 45.4053559,
+      "longitude": 19.8871547
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "miss-chilli-doo-beograd-50-01",
+    "type": "retailer",
+    "title": "MISS CHILLI DOO BEOGRAD",
+    "address": {
+      "street": "Svetosavska 378 m",
+      "city": "Barajevo",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.6110015,
+      "longitude": 20.414869
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "sztr-sjaj-51-01",
+    "type": "retailer",
+    "title": "SZTR SJAJ",
+    "address": {
+      "street": "Šabački Put bb",
+      "city": "Lozničko Polje, Loznica",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.5516522428868,
+      "longitude": 19.2314317481693
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "utr-lesa-52-01",
+    "type": "retailer",
+    "title": "UTR LESA",
+    "address": {
+      "street": "Voje Danilovića 8",
+      "city": "Čibutkovica, Lazarevac",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.2977096,
+      "longitude": 20.2640164
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "panmed-doo-padina-54-01",
+    "type": "retailer",
+    "title": "PANMED DOO PADINA",
+    "address": {
+      "street": "JNA 26",
+      "city": "Kovačica",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 45.116265,
+      "longitude": 20.617031
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "panmed-doo-padina-54-02",
+    "type": "retailer",
+    "title": "PANMED DOO PADINA",
+    "address": {
+      "street": "Janka Čmelika 13",
+      "city": "Padina",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 45.116014,
+      "longitude": 20.73177
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "sztr-zoran-osecina-55-01",
+    "type": "retailer",
+    "title": "SZTR ZORAN OSEČINA",
+    "address": {
+      "street": "Karađorđeva 116",
+      "city": "Osečina",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 44.3736335,
+      "longitude": 19.5983795
+    },
+    "featured": false,
+    "enabled": true
+  },
+  {
+    "id": "st-komerc-print-zabalj-56-01",
+    "type": "retailer",
+    "title": "ST KOMERC PRINT ŽABALJ",
+    "address": {
+      "street": "Nikole Tesle 54",
+      "city": "Žabalj",
+      "country": "Serbia"
+    },
+    "coordinates": {
+      "latitude": 45.3744839,
+      "longitude": 20.0624494
     },
     "featured": false,
     "enabled": true

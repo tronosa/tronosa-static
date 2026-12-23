@@ -360,50 +360,19 @@
       },
       {
         "id": "home-quality-production",
-        "type": "content-section",
+        "type": "editorial-closing",
         "content": {
-          "width": "medium",
-          "blocks": [
-            {
-              "type": "eyebrow",
-              "text": "OD IZVORA DO VAS"
-            },
-            {
-              "type": "heading",
-              "level": 2,
-              "children": [
-                {
-                  "text": "Poreklo koje poštujemo. Kvalitet o kojem brinemo."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Naš posao počinje poštovanjem vode i mesta iz kojeg dolazi. Nastavlja se pažnjom tokom proizvodnje, punjenja i kontrole kvaliteta, kako bi Tronoša do vas stigla sa svojstvima koja odgovaraju propisanim standardima, istovremeno čuvajući sve kvalitete i bogatstva koje nam priroda daruje."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Iza svakog pakovanja stoje ljudi, procesi i odgovornost prema proizvodu koji nosi naše ime."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "type": "link",
-                  "text": "Saznajte više o našoj vodi",
-                  "pageId": "our-story"
-                }
-              ]
-            }
-          ]
+          "eyebrow": "OD IZVORA DO VAS",
+          "title": "Poreklo koje poštujemo. Kvalitet o kojem brinemo.",
+          "description": "Naš posao počinje poštovanjem vode i mesta iz kojeg dolazi. Nastavlja se pažnjom tokom proizvodnje, punjenja i kontrole kvaliteta, kako bi Tronoša do vas stigla sa svojstvima koja odgovaraju propisanim standardima, istovremeno čuvajući sve kvalitete i bogatstva koje nam priroda daruje. Iza svakog pakovanja stoje ljudi, procesi i odgovornost prema proizvodu koji nosi naše ime.",
+          "cta": {
+            "label": "Saznajte više o našoj vodi",
+            "pageId": "our-water"
+          },
+          "appearance": {
+            "backgroundColor": "#173f35",
+            "accentColor": "#f8f6ef"
+          }
         }
       },
       {
@@ -522,19 +491,19 @@
           "description": "Iza svakog gutljaja stoje poreklo, iskustvo i posvećenost.",
           "statistics": [
             {
-              "value": "XX+",
+              "value": "20+",
               "label": "Godina iskustva"
             },
             {
-              "value": "XX",
+              "value": "14",
               "label": "Različitih pakovanja"
             },
             {
-              "value": "XXX",
+              "value": "12.000L/h",
               "label": "Proizvodni kapacitet na sat"
             },
             {
-              "value": "XX",
+              "value": "24",
               "label": "Gradova u kojima je Tronoša prisutna"
             }
           ]

@@ -360,50 +360,19 @@
       },
       {
         "id": "home-quality-production",
-        "type": "content-section",
+        "type": "editorial-closing",
         "content": {
-          "width": "medium",
-          "blocks": [
-            {
-              "type": "eyebrow",
-              "text": "FROM THE SPRING TO YOU"
-            },
-            {
-              "type": "heading",
-              "level": 2,
-              "children": [
-                {
-                  "text": "An origin we respect. Quality we care for."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Our work begins with respect for the water and the place it comes from. It continues with care throughout production, bottling and quality control, so that Tronoša reaches you with properties that meet the prescribed standards, while preserving all the qualities and richness that nature gives us."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Behind every package are people, processes and a responsibility towards the product that bears our name."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "type": "link",
-                  "text": "Learn more about our water",
-                  "pageId": "our-story"
-                }
-              ]
-            }
-          ]
+          "eyebrow": "FROM THE SPRING TO YOU",
+          "title": "An origin we respect. Quality we care for.",
+          "description": "Our work begins with respect for the water and the place it comes from. It continues with care throughout production, bottling and quality control, so that Tronoša reaches you with properties that meet the prescribed standards, while preserving all the qualities and richness that nature gives us. Behind every package are people, processes and a responsibility towards the product that bears our name.",
+          "cta": {
+            "label": "Learn more about our water",
+            "pageId": "our-water"
+          },
+          "appearance": {
+            "backgroundColor": "#173f35",
+            "accentColor": "#f8f6ef"
+          }
         }
       },
       {
@@ -522,19 +491,19 @@
           "description": "Behind every sip are our origins, experience and dedication.",
           "statistics": [
             {
-              "value": "XX+",
+              "value": "20+",
               "label": "Years of experience"
             },
             {
-              "value": "XX",
+              "value": "14",
               "label": "Packaging options"
             },
             {
-              "value": "XXX",
+              "value": "12.000L/h",
               "label": "Hourly production capacity"
             },
             {
-              "value": "XX",
+              "value": "24",
               "label": "Cities where Tronoša is available"
             }
           ]

@@ -179,7 +179,7 @@ export function EditorialMediaGallery({ media }: EditorialMediaGalleryProps) {
 
         <div className="flex items-center gap-3">
           <span
-            className="text-sm tabular-nums text-brand-mineral-deep"
+            className="text-sm tabular-nums text-brand-forest"
             aria-hidden="true"
           >
             {activeIndex + 1} / {media.images.length}

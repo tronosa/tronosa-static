@@ -1,6 +1,6 @@
 import type { DistributionLocation, DistributionMapInitialView } from "./types";
 
-export const MAP_STYLE_URL = "https://tiles.openfreemap.org/styles/positron";
+export const MAP_STYLE_URL = "/maps/positron-serbia.json";
 
 export const DEFAULT_MAP_VIEW: DistributionMapInitialView = {
   latitude: 44.05,
