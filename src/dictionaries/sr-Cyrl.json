@@ -31,6 +31,7 @@
     "copyright": "© {year} Троноша. {rights}",
     "navigationLabel": "Навигација у подножју",
     "legalNavigationLabel": "Правне информације",
+    "socialNavigationLabel": "Друштвене мреже",
     "groups": {
       "company": "Упознајте нас",
       "products": "Производи",

@@ -8,17 +8,12 @@
     "index": true,
     "follow": true,
     "openGraph": {
-      "title": "Tronoša – Prirodna izvorska voda sa karakterom",
-      "description": "Upoznajte Tronošu, prirodnu izvorsku vodu sa izvora Devet Jugovića. Otkrijte naše proizvode, poreklo, priče i mogućnosti poslovne saradnje.",
       "image": {
         "src": "/assets/og/home.webp",
         "alt": "Prirodna izvorska voda Tronoša",
         "width": 1200,
         "height": 630
       }
-    },
-    "twitter": {
-      "card": "summary_large_image"
     }
   },
   "content": {

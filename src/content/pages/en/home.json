@@ -8,17 +8,12 @@
     "index": true,
     "follow": true,
     "openGraph": {
-      "title": "Tronoša – Natural Spring Water with Character",
-      "description": "Discover Tronoša natural spring water from the Devet Jugovića spring. Explore our products, origins, stories and business partnership opportunities.",
       "image": {
         "src": "/assets/og/home.webp",
         "alt": "Tronoša natural spring water",
         "width": 1200,
         "height": 630
       }
-    },
-    "twitter": {
-      "card": "summary_large_image"
     }
   },
   "content": {
