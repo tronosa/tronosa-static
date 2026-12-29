@@ -33,8 +33,7 @@ export default defineConfig({
       NODE_ENV: "production",
       APP_ENV: "staging",
       SITE_URL: "https://example.com",
-      NEXT_PUBLIC_IMAGEKIT_URL_ENDPOINT:
-        "https://ik.imagekit.io/tronosastaging",
+      NEXT_PUBLIC_IMAGEKIT_URL_ENDPOINT: "https://ik.imagekit.io/tronosa",
     },
   },
 });

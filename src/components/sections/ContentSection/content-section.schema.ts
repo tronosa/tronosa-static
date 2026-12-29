@@ -6,11 +6,18 @@ export const contentSectionWidthSchema = z.enum(["narrow", "medium", "wide"]);
 
 export const contentSectionLayoutSchema = z.enum(["prose", "cards"]);
 
+export const contentSectionDocumentSchema = z.strictObject({
+  label: z.string().trim().min(1),
+
+  href: z.string().regex(/^\/documents\/[a-z0-9]+(?:-[a-z0-9]+)*\.(pdf|docx)$/),
+});
+
 export const contentSectionContentSchema = z
   .object({
     width: contentSectionWidthSchema.default("narrow"),
     layout: contentSectionLayoutSchema.optional(),
     blocks: richTextSchema,
+    document: contentSectionDocumentSchema.optional(),
   })
   .superRefine(({ layout, blocks }, context) => {
     if (layout !== "cards") {

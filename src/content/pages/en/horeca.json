@@ -95,7 +95,7 @@
             },
             {
               "question": "What information should I include in my inquiry?",
-              "answer": "Your establishment type, location, estimated quantity, preferred packaging formats and contact details."
+              "answer": "Your establishment type, location - place of delivery, estimated quantity, preferred packaging formats and contact details."
             },
             {
               "question": "How can I find out about partnership terms?",
@@ -111,7 +111,7 @@
             },
             {
               "question": "What information is needed for an initial discussion?",
-              "answer": "The intended use, preferred volume, water type, estimated quantity, market, timeframe and packaging expectations."
+              "answer": "The intended use, preferred volume, water type, estimated quantity, market, timeframe, packaging expectations and place of delivery."
             },
             {
               "question": "Does submitting an inquiry confirm production?",

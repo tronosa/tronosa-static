@@ -1,0 +1,21 @@
+[data-contact-form] form,
+[data-business-inquiry-form] form {
+  --background: var(--brand-forest-deep);
+  --foreground: var(--brand-ivory);
+  --foreground-muted: var(--brand-stone);
+  --foreground-bronze: var(--brand-bronze-light);
+  --foreground-inverse: var(--brand-ivory);
+
+  --primary: var(--brand-ivory);
+  --primary-foreground: var(--brand-forest);
+  --primary-hover: var(--brand-stone);
+  --primary-active: var(--brand-stone);
+
+  --surface: var(--brand-forest-deep);
+  --focus-ring: var(--brand-ivory);
+  --focus-ring-inverse: var(--brand-ivory);
+
+  --border: var(--brand-sage);
+
+  color: var(--foreground);
+}

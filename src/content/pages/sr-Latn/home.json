@@ -30,15 +30,15 @@
           "title": "I britka i pitka.",
           "description": "Voda jasnog porekla i prepoznatljive svežine. Direktno iz prirode, sa karakterom.",
           "video": {
-            "src": "https://ik.imagekit.io/tronosastaging/videos/tronosa-hero-balanced.mp4",
+            "src": "https://ik.imagekit.io/tronosa/videos/tronosa-hero-balanced.mp4",
             "poster": "/images/h-hero-thumbnail.webp",
             "type": "video/mp4",
             "mobile": {
-              "src": "https://ik.imagekit.io/tronosastaging/videos/tronosa-hero-mobile.mp4",
+              "src": "https://ik.imagekit.io/tronosa/videos/tronosa-hero-mobile.mp4",
               "type": "video/mp4"
             },
             "tablet": {
-              "src": "https://ik.imagekit.io/tronosastaging/videos/tronosa-hero-tablet.mp4",
+              "src": "https://ik.imagekit.io/tronosa/videos/tronosa-hero-tablet.mp4",
               "type": "video/mp4"
             }
           },
@@ -212,6 +212,22 @@
                   }
                 },
                 {
+                  "id": "still-8800ml",
+                  "title": "Negazirana voda",
+                  "description": "Pitkost i osećaj izvorske svežine, u pakovanju po vašoj meri.",
+                  "volume": "8,8 L",
+                  "image": {
+                    "src": "/products/still-water-8800ml.webp",
+                    "alt": "Tronoša negazirana voda u pakovanju od 8,8 litara",
+                    "width": 600,
+                    "height": 1200
+                  },
+                  "appearance": {
+                    "backgroundColor": "#E5EEE7",
+                    "accentColor": "#244D39"
+                  }
+                },
+                {
                   "id": "still-18900ml",
                   "title": "Negazirana voda",
                   "description": "Pitkost i osećaj izvorske svežine, u pakovanju po vašoj meri.",
@@ -309,6 +325,22 @@
               "id": "sport",
               "label": "Tronoša Sport",
               "products": [
+                {
+                  "id": "sport-500ml",
+                  "title": "Tronoša Sport",
+                  "description": "Prirodna hidratacija za odvažne.",
+                  "volume": "0,5 L",
+                  "image": {
+                    "src": "/products/tronosa-sport-500ml.webp",
+                    "alt": "Tronoša Sport voda u pakovanju od 0,5 litara",
+                    "width": 600,
+                    "height": 1200
+                  },
+                  "appearance": {
+                    "backgroundColor": "#DDEBE7",
+                    "accentColor": "#245A50"
+                  }
+                },
                 {
                   "id": "sport-880ml",
                   "title": "Tronoša Sport",
@@ -529,7 +561,19 @@
           "items": [
             {
               "question": "Kako mogu postati partner?",
-              "answer": "Za informacije o poslovnoj saradnji kontaktirajte naš tim."
+              "answer": [
+                {
+                  "text": "Za informacije o poslovnoj saradnji kontaktirajte "
+                },
+                {
+                  "type": "link",
+                  "text": "naš tim",
+                  "pageId": "contact"
+                },
+                {
+                  "text": "."
+                }
+              ]
             },
             {
               "question": "Kako mogu saznati više o proizvodima?",

@@ -3,11 +3,11 @@
     "id": "still-250ml",
     "slug": "still-water-250ml",
     "title": "Still Water",
-    "description": "Simple, pleasant to drink and recognisable for its sense of freshness. For the table, your bag, the road and all those moments in between.",
+    "description": "Simple, pleasant to drink and recognisable for its sense of freshness. Elegant on every table.",
     "imageAlt": "Tronoša still spring water in a 250 ml bottle",
     "seo": {
       "title": "Still Water | Tronoša",
-      "description": "Simple, pleasant to drink and recognisable for its sense of freshness. For the table, your bag, the road and all those moments in between."
+      "description": "Simple, pleasant to drink and recognisable for its sense of freshness. Elegant on every table."
     }
   },
   {
@@ -25,11 +25,11 @@
     "id": "still-750ml",
     "slug": "still-water-750ml",
     "title": "Still Water",
-    "description": "Simple, pleasant to drink and recognisable for its sense of freshness. For the table, your bag, the road and all those moments in between.",
+    "description": "Simple, pleasant to drink and recognisable for its sense of freshness. Elegant on every table.",
     "imageAlt": "Tronoša still spring water in a 750 ml bottle",
     "seo": {
       "title": "Still Water | Tronoša",
-      "description": "Simple, pleasant to drink and recognisable for its sense of freshness. For the table, your bag, the road and all those moments in between."
+      "description": "Simple, pleasant to drink and recognisable for its sense of freshness. Elegant on every table."
     },
     "highlights": [
       {
@@ -53,33 +53,47 @@
     "id": "still-880ml",
     "slug": "still-water-880ml",
     "title": "Still Water",
-    "description": "Simple, pleasant to drink and recognisable for its sense of freshness. For the table, your bag, the road and all those moments in between.",
+    "description": "Simple, pleasant to drink and recognisable for its sense of freshness. When you know you need intensive hydration.",
     "imageAlt": "Tronoša still spring water in an 880 ml bottle",
     "seo": {
       "title": "Still Water | Tronoša",
-      "description": "Simple, pleasant to drink and recognisable for its sense of freshness. For the table, your bag, the road and all those moments in between."
+      "description": "Simple, pleasant to drink and recognisable for its sense of freshness. When you know you need intensive hydration."
     }
   },
   {
     "id": "still-1500ml",
     "slug": "still-water-1500ml",
     "title": "Still Water",
-    "description": "Simple, pleasant to drink and recognisable for its sense of freshness. For the table, your bag, the road and all those moments in between.",
+    "description": "Simple, pleasant to drink and recognisable for its sense of freshness. Healthy hydration throughout the day.",
     "imageAlt": "Tronoša still spring water in a 1.5 litre bottle",
     "seo": {
       "title": "Still Water | Tronoša",
-      "description": "Simple, pleasant to drink and recognisable for its sense of freshness. For the table, your bag, the road and all those moments in between."
+      "description": "Simple, pleasant to drink and recognisable for its sense of freshness. Healthy hydration throughout the day."
     }
   },
   {
     "id": "still-6000ml",
     "slug": "still-water-6000ml",
     "title": "Still Water",
-    "description": "Simple, pleasant to drink and recognisable for its sense of freshness. For the table, your bag, the road and all those moments in between.",
+    "description": "Simple, pleasant to drink and recognisable for its sense of freshness. Water for the whole family and important gatherings.",
     "imageAlt": "Tronoša still spring water in a 6 litre container",
     "seo": {
       "title": "Still Water | Tronoša",
-      "description": "Simple, pleasant to drink and recognisable for its sense of freshness. For the table, your bag, the road and all those moments in between."
+      "description": "Simple, pleasant to drink and recognisable for its sense of freshness. Water for the whole family and important gatherings."
+    }
+  },
+  {
+    "id": "still-8800ml",
+    "slug": "still-water-8800ml",
+    "title": "Still Water",
+    "description": "When one small bottle is not enough. A larger format for spaces where water is shared and used throughout the day.",
+    "imageAlt": "Tronoša still spring water in an 8.8 litre container",
+    "declaration": "Natural still spring water, 8.8 L.",
+    "storageInstructions": "Store according to the instructions on the packaging.",
+    "availability": "Contact our team for information about availability.",
+    "seo": {
+      "title": "Still Water | Tronoša",
+      "description": "When one small bottle is not enough. A larger format for spaces where water is shared and used throughout the day."
     }
   },
   {
@@ -97,33 +111,33 @@
     "id": "sparkling-250ml",
     "slug": "sparkling-water-250ml",
     "title": "Sparkling Water",
-    "description": "A little more liveliness in your glass. Tronoša with bubbles, to enjoy with a meal or whenever you feel like a different kind of sip.",
+    "description": "A little more liveliness in your glass. Elegant on every table.",
     "imageAlt": "Tronoša sparkling water in a 250 ml bottle",
     "seo": {
       "title": "Sparkling Water | Tronoša",
-      "description": "A little more liveliness in your glass. Tronoša with bubbles, to enjoy with a meal or whenever you feel like a different kind of sip."
+      "description": "A little more liveliness in your glass. Elegant on every table."
     }
   },
   {
     "id": "sparkling-500ml",
     "slug": "sparkling-water-500ml",
     "title": "Sparkling Water",
-    "description": "A little more liveliness in your glass. Tronoša with bubbles, to enjoy with a meal or whenever you feel like a different kind of sip.",
+    "description": "A little more liveliness in your glass. Bubbles and freshness wherever and whenever you feel like it.",
     "imageAlt": "Tronoša sparkling water in a 500 ml bottle",
     "seo": {
       "title": "Sparkling Water | Tronoša",
-      "description": "A little more liveliness in your glass. Tronoša with bubbles, to enjoy with a meal or whenever you feel like a different kind of sip."
+      "description": "A little more liveliness in your glass. Bubbles and freshness wherever and whenever you feel like it."
     }
   },
   {
     "id": "sparkling-750ml",
     "slug": "sparkling-water-750ml",
     "title": "Sparkling Water",
-    "description": "A little more liveliness in your glass. Tronoša with bubbles, to enjoy with a meal or whenever you feel like a different kind of sip.",
+    "description": "A little more liveliness in your glass. Elegant on every table.",
     "imageAlt": "Tronoša sparkling water in a 750 ml bottle",
     "seo": {
       "title": "Sparkling Water | Tronoša",
-      "description": "A little more liveliness in your glass. Tronoša with bubbles, to enjoy with a meal or whenever you feel like a different kind of sip."
+      "description": "A little more liveliness in your glass. Elegant on every table."
     },
     "highlights": [
       {
@@ -152,6 +166,20 @@
     "seo": {
       "title": "Moja Boca | Tronoša",
       "description": "Big days begin with small steps. And little sips. Tronoša in a format designed for little everyday adventures."
+    }
+  },
+  {
+    "id": "sport-500ml",
+    "slug": "sport-500ml",
+    "title": "Tronoša Sport",
+    "description": "For days spent on the move. Take Tronoša to your workout, on a walk or on a trip, and truly refresh both body and spirit!",
+    "imageAlt": "Tronoša Sport water in a 500 ml bottle",
+    "declaration": "Natural still spring water, 0.5 L.",
+    "storageInstructions": "Store according to the instructions on the packaging.",
+    "availability": "Contact our team for information about availability.",
+    "seo": {
+      "title": "Tronoša Sport | Tronoša",
+      "description": "For days spent on the move. Take Tronoša to your workout, on a walk or on a trip, and truly refresh both body and spirit!"
     }
   },
   {

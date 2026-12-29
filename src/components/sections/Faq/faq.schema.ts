@@ -1,4 +1,5 @@
 import { z } from "@/lib/validation/zod";
+import { richTextInlineSchema } from "@/content/schemas/rich-text.schema";
 
 export const faqContentSchema = z.object({
   title: z.string().trim().min(1),
@@ -7,7 +8,7 @@ export const faqContentSchema = z.object({
     .array(
       z.object({
         question: z.string().trim().min(1),
-        answer: z.string().trim().min(1),
+        answer: z.union([z.string().trim().min(1), richTextInlineSchema]),
       }),
     )
     .min(1),

@@ -5,6 +5,7 @@ import { Container } from "@/components/ui/Container";
 import { Typography } from "@/components/ui/Typography";
 
 import { IMAGE_QUALITY } from "@/lib/media/image-quality";
+import { IMAGE_SIZES } from "@/lib/media/image-sizes";
 
 import type { EditorialCompositionContent } from "./editorial-composition.schema";
 
@@ -20,6 +21,7 @@ import {
   compositionContentVariants,
   compositionDecorationVariants,
   compositionParagraphsVariants,
+  compositionBelowImageParagraphsVariants,
   compositionSecondaryVariants,
   compositionStatementLayoutVariants,
   compositionStatementDecorationVariants,
@@ -27,7 +29,6 @@ import {
   compositionStatementMarkerVariants,
   compositionStatementVariants,
 } from "./editorial-composition.variants";
-import { IMAGE_SIZES } from "@/lib/media/image-sizes";
 
 const RIPPLE_RADII = [32, 52, 72, 92, 112, 132, 152, 172, 192] as const;
 
@@ -35,12 +36,15 @@ export function EditorialComposition({
   eyebrow,
   title,
   paragraphs,
+  paragraphsBelowPrimaryImage,
   statement,
   primaryImage,
   secondaryImage,
   caption,
   appearance,
 }: EditorialCompositionContent) {
+  const hasBelowImageParagraphs = Boolean(paragraphsBelowPrimaryImage?.length);
+
   return (
     <Section
       data-editorial-composition
@@ -58,8 +62,8 @@ export function EditorialComposition({
             <Typography
               as="p"
               variant={null}
-              tone={null}
               weight={null}
+              tone={null}
               className={compositionEyebrowVariants()}
             >
               {eyebrow}
@@ -77,7 +81,11 @@ export function EditorialComposition({
           </Typography>
         </header>
 
-        <div className={compositionLayoutVariants()}>
+        <div
+          className={compositionLayoutVariants({
+            hasBelowImageParagraphs,
+          })}
+        >
           <figure className={compositionPrimaryVariants()}>
             <div className={compositionPrimaryImageVariants()}>
               <Picture
@@ -102,7 +110,11 @@ export function EditorialComposition({
             )}
           </figure>
 
-          <div className={compositionContentVariants()}>
+          <div
+            className={compositionContentVariants({
+              hasBelowImageParagraphs,
+            })}
+          >
             <svg
               aria-hidden="true"
               focusable="false"
@@ -138,15 +150,20 @@ export function EditorialComposition({
               </div>
             )}
           </div>
+
+          {hasBelowImageParagraphs && (
+            <div className={compositionBelowImageParagraphsVariants()}>
+              {paragraphsBelowPrimaryImage?.map((paragraph, index) => (
+                <Typography key={index} as="p" variant="body" tone={null}>
+                  {paragraph}
+                </Typography>
+              ))}
+            </div>
+          )}
         </div>
 
         {statement && (
-          <div
-            className={compositionStatementLayoutVariants()}
-            style={{
-              backgroundColor: `${appearance.accentColor}0D`,
-            }}
-          >
+          <div className={compositionStatementLayoutVariants()}>
             <svg
               aria-hidden="true"
               focusable="false"

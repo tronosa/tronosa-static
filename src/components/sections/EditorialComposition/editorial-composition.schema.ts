@@ -8,6 +8,12 @@ export const editorialCompositionContentSchema = z.object({
 
   paragraphs: z.array(z.string().trim().min(1)).min(1).max(4),
 
+  paragraphsBelowPrimaryImage: z
+    .array(z.string().trim().min(1))
+    .min(1)
+    .max(4)
+    .optional(),
+
   statement: z.string().trim().min(1).optional(),
 
   primaryImage: pictureSchema,

@@ -20,7 +20,7 @@
           "image": {
             "alt": "",
             "desktop": {
-              "src": "/images/placeholder.webp",
+              "src": "/images/tronosa-monastery-dron.webp",
               "width": 1920,
               "height": 1080
             }
@@ -35,7 +35,10 @@
           "title": "Devet Jugovića",
           "paragraphs": [
             "U mestu Korenita, nadomak Loznice, nalazi se izvorište Devet Jugovića, odakle dolazi Tronoša. U njemu se susreću stvarno geografsko poreklo vode i predanja koja su oblikovala identitet mesta.",
-            "Izvor krasi upečatljiva česma sa deset glava – deset slapova – koje simbolizuju devet braće Jugovića i njihovog oca, Jug Bogdana. Prema predanju, ovu česmu su podigli Jugovići 1388. godine u slavu Bogu pred odlazak u Kosovski boj. Česma je vekovima nadograđivana i ulepšavana. Danas uz nju postoji i kapela svetog Pantelejmona, pa prolaznici i posetioci, pored okrepe za telo na izvoru, mogu pronaći i okrepu za dušu."
+            "Izvor krasi upečatljiva česma sa deset glava – deset slapova – koje simbolizuju devet braće Jugovića i njihovog oca, Jug Bogdana. Prema predanju, ovu česmu su podigli Jugovići 1388. godine u slavu Bogu pred odlazak u Kosovski boj."
+          ],
+          "paragraphsBelowPrimaryImage": [
+            "Česma je vekovima nadograđivana i ulepšavana. Danas uz nju postoji i kapela svetog Pantelejmona, pa prolaznici i posetioci, pored okrepe za telo na izvoru, mogu pronaći i okrepu za dušu."
           ],
           "statement": "Priroda ovde nije scenografija našeg brenda. Ona je njegovo polazište.",
           "primaryImage": {
@@ -55,8 +58,8 @@
             }
           },
           "appearance": {
-            "backgroundColor": "#F8F6EF",
-            "accentColor": "#173F35"
+            "backgroundColor": "#173F35",
+            "accentColor": "#F8F6EF"
           }
         }
       },
@@ -98,7 +101,7 @@
             {
               "alt": "",
               "desktop": {
-                "src": "/images/people-1.webp",
+                "src": "/images/people-1-v5.webp",
                 "width": 1920,
                 "height": 2880
               }
@@ -114,7 +117,7 @@
             {
               "alt": "",
               "desktop": {
-                "src": "/images/people-3.webp",
+                "src": "/images/people-3-v3.webp",
                 "width": 1920,
                 "height": 2880
               }

@@ -95,7 +95,7 @@
             },
             {
               "question": "Koje informacije treba da navedem u upitu?",
-              "answer": "Tip objekta, lokaciju, okvirnu količinu, željena pakovanja i kontakt podatke."
+              "answer": "Tip objekta, lokaciju - mesto isporuke, okvirnu količinu, željena pakovanja i kontakt podatke."
             },
             {
               "question": "Kako mogu da saznam uslove saradnje?",
@@ -111,7 +111,7 @@
             },
             {
               "question": "Koje informacije su potrebne za početni razgovor?",
-              "answer": "Namena proizvoda, željena zapremina, tip vode, okvirna količina, tržište, rok i očekivanja u vezi sa pakovanjem."
+              "answer": "Namena proizvoda, željena zapremina, tip vode, okvirna količina, tržište, rok i očekivanja u vezi sa pakovanjem, mesto isporuke."
             },
             {
               "question": "Da li poslati upit znači da je proizvodnja potvrđena?",

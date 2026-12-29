@@ -726,9 +726,9 @@ export function BusinessInquiryFormClient({
       <div>
         <Button
           type="submit"
-          variant="primary"
+          variant="outline"
           size="lg"
-          arrow={false}
+          arrow={!isBusy}
           disabled={disabled || !captchaToken}
           aria-busy={isBusy}
           className="w-full sm:w-auto"

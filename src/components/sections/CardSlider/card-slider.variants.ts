@@ -20,7 +20,7 @@ export const sliderCardVariants = cva(
   {
     variants: {
       kind: {
-        text: "bg-brand-stone text-primary",
+        text: "bg-brand-forest text-brand-stone",
         image: "bg-brand-forest text-white",
       },
     },

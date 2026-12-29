@@ -55,7 +55,7 @@
             },
             {
               "question": "Koje informacije treba da navedem u upitu?",
-              "answer": "Lokaciju, okvirnu potrošnju, željena pakovanja, učestalost nabavke i kontakt podatke."
+              "answer": "Tip objekta, lokaciju - mesto isporuke, okvirnu količinu, željena pakovanja i kontakt podatke."
             },
             {
               "question": "Kako se dogovaraju uslovi isporuke?",

@@ -10,16 +10,17 @@ export const heritageHeaderVariants = cva([
   "md:mb-14 md:gap-6",
 ]);
 
-export const heritageEyebrowVariants = eyebrowVariants;
+export const heritageEyebrowVariants = () =>
+  eyebrowVariants({ tone: "inverse" });
 
 export const heritageOrnamentVariants = cva(["flex items-center gap-3"]);
 
 export const heritageOrnamentLineVariants = cva([
-  "h-px w-10 bg-brand-bronze md:w-16",
+  "h-px w-10 bg-current md:w-16",
 ]);
 
 export const heritageOrnamentCenterVariants = cva([
-  "size-2 rotate-45 border border-brand-bronze",
+  "size-2 rotate-45 border border-current",
 ]);
 
 export const heritageTitleVariants = cva(["max-w-3xl text-balance"]);
@@ -28,7 +29,7 @@ export const heritageImageVariants = cva([
   "relative aspect-4/3",
   "overflow-hidden rounded-2xl md:rounded-3xl",
   "sm:aspect-video",
-  "lg:aspect-[4/2.4]",
+  "lg:aspect-2/1",
 ]);
 
 export const heritageCaptionVariants = cva(["mt-4 opacity-80"]);
