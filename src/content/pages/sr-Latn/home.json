@@ -9,8 +9,8 @@
     "follow": true,
     "openGraph": {
       "image": {
-        "src": "/assets/og/home.webp",
-        "alt": "Prirodna izvorska voda Tronoša",
+        "src": "/images/tronosa-from-sky.webp?tr=w-1200,h-630,c-maintain_ratio",
+        "alt": "Izvor Devet Jugovića u okolini Loznice",
         "width": 1200,
         "height": 630
       }

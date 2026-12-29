@@ -7,7 +7,15 @@
     "description": "Upoznajte mogućnosti nabavke Tronoše za kancelarije, poslovne prostore i događaje. Pronađite pakovanja koja odgovaraju potrebama vašeg poslovanja.",
     "canonical": null,
     "index": true,
-    "follow": true
+    "follow": true,
+    "openGraph": {
+      "image": {
+        "src": "/images/tronosa-from-sky.webp?tr=w-1200,h-630,c-maintain_ratio",
+        "alt": "Izvor Devet Jugovića u okolini Loznice",
+        "width": 1200,
+        "height": 630
+      }
+    }
   },
   "content": {
     "sections": [
@@ -26,7 +34,7 @@
         "content": {
           "layout": "statement",
           "title": "Za kancelarije, timove i događaje",
-          "description": "Manja pakovanja mogu biti praktična za sastanke, goste i događaje, dok je format od 15 litara namenjen potrebama većeg broja korisnika. Razgovarajmo o tome šta odgovara vašem prostoru i potrošnji."
+          "description": "Manja pakovanja mogu biti praktična za sastanke, goste i događaje, dok je format od 18,9 litara namenjen potrebama većeg broja korisnika. Razgovarajmo o tome šta odgovara vašem prostoru i potrošnji."
         }
       },
       {

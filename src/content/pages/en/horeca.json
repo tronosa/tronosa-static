@@ -7,7 +7,15 @@
     "description": "Discover Tronoša water for hospitality businesses, explore Private Label opportunities and submit a partnership inquiry.",
     "canonical": null,
     "index": true,
-    "follow": true
+    "follow": true,
+    "openGraph": {
+      "image": {
+        "src": "/images/tronosa-from-sky.webp?tr=w-1200,h-630,c-maintain_ratio",
+        "alt": "Devet Jugovića spring near Loznica, Serbia",
+        "width": 1200,
+        "height": 630
+      }
+    }
   },
   "content": {
     "sections": [

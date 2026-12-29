@@ -6,7 +6,15 @@
     "title": "Stories from the Spring | Tronoša",
     "description": "Read stories about water, nature, cultural heritage, people and news from Tronoša.",
     "index": true,
-    "follow": true
+    "follow": true,
+    "openGraph": {
+      "image": {
+        "src": "/images/tronosa-from-sky.webp?tr=w-1200,h-630,c-maintain_ratio",
+        "alt": "Devet Jugovića spring near Loznica, Serbia",
+        "width": 1200,
+        "height": 630
+      }
+    }
   },
   "content": {
     "sections": [

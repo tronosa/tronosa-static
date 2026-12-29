@@ -7,7 +7,15 @@
     "description": "Explore Tronoša water supply options for offices, business premises and events. Find packaging formats that suit your business needs.",
     "canonical": null,
     "index": true,
-    "follow": true
+    "follow": true,
+    "openGraph": {
+      "image": {
+        "src": "/images/tronosa-from-sky.webp?tr=w-1200,h-630,c-maintain_ratio",
+        "alt": "Devet Jugovića spring near Loznica, Serbia",
+        "width": 1200,
+        "height": 630
+      }
+    }
   },
   "content": {
     "sections": [
@@ -26,7 +34,7 @@
         "content": {
           "layout": "statement",
           "title": "For offices, teams and events",
-          "description": "Smaller packaging formats can be practical for meetings, guests and events, while the 15-litre format is intended for the needs of a larger number of users. Let us discuss what suits your space and consumption."
+          "description": "Smaller packaging formats can be practical for meetings, guests and events, while the 18.9-litre format is intended for the needs of a larger number of users. Let us discuss what suits your space and consumption."
         }
       },
       {

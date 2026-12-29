@@ -9,8 +9,8 @@
     "follow": true,
     "openGraph": {
       "image": {
-        "src": "/assets/og/home.webp",
-        "alt": "Природна изворска вода Троноша",
+        "src": "/images/tronosa-from-sky.webp?tr=w-1200,h-630,c-maintain_ratio",
+        "alt": "Извор Девет Југовића у околини Лознице",
         "width": 1200,
         "height": 630
       }

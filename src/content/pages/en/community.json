@@ -6,7 +6,15 @@
     "title": "Preserving What Matters | Tronoša",
     "description": "Learn more about Tronoša initiatives that support knowledge, culture, nature and the local community.",
     "index": true,
-    "follow": true
+    "follow": true,
+    "openGraph": {
+      "image": {
+        "src": "/images/tronosa-from-sky.webp?tr=w-1200,h-630,c-maintain_ratio",
+        "alt": "Devet Jugovića spring near Loznica, Serbia",
+        "width": 1200,
+        "height": 630
+      }
+    }
   },
   "content": {
     "sections": [

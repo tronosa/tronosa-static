@@ -6,7 +6,15 @@
     "title": "Tronoša – The Story of the Devet Jugovića Spring",
     "description": "Discover the origins of Tronoša, the natural surroundings of Korenita near Loznica, and the cultural heritage of the region it comes from.",
     "index": true,
-    "follow": true
+    "follow": true,
+    "openGraph": {
+      "image": {
+        "src": "/images/tronosa-from-sky.webp?tr=w-1200,h-630,c-maintain_ratio",
+        "alt": "Devet Jugovića spring near Loznica, Serbia",
+        "width": 1200,
+        "height": 630
+      }
+    }
   },
   "content": {
     "sections": [
