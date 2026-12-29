@@ -7,7 +7,15 @@
     "description": "Postanite potencijalni distributivni ili maloprodajni partner Tronoše. Pošaljite upit o asortimanu i uslovima saradnje.",
     "canonical": null,
     "index": true,
-    "follow": true
+    "follow": true,
+    "openGraph": {
+      "image": {
+        "src": "/images/tronosa-from-sky.webp?tr=w-1200,h-630,c-maintain_ratio",
+        "alt": "Izvor Devet Jugovića u okolini Loznice",
+        "width": 1200,
+        "height": 630
+      }
+    }
   },
   "content": {
     "sections": [

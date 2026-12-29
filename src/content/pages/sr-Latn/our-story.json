@@ -6,7 +6,15 @@
     "title": "Tronoša – priča o izvoru Devet Jugovića",
     "description": "Otkrijte poreklo Tronoše, prirodu Korenite kod Loznice i kulturno nasleđe kraja iz kojeg dolazi.",
     "index": true,
-    "follow": true
+    "follow": true,
+    "openGraph": {
+      "image": {
+        "src": "/images/tronosa-from-sky.webp?tr=w-1200,h-630,c-maintain_ratio",
+        "alt": "Izvor Devet Jugovića u okolini Loznice",
+        "width": 1200,
+        "height": 630
+      }
+    }
   },
   "content": {
     "sections": [

@@ -6,7 +6,15 @@
     "title": "Троноша – природна изворска вода | Порекло и квалитет",
     "description": "Упознајте карактер природне изворске воде Троноша, њено порекло, састав и начин на који бринемо о квалитету.",
     "index": true,
-    "follow": true
+    "follow": true,
+    "openGraph": {
+      "image": {
+        "src": "/images/tronosa-from-sky.webp?tr=w-1200,h-630,c-maintain_ratio",
+        "alt": "Извор Девет Југовића у околини Лознице",
+        "width": 1200,
+        "height": 630
+      }
+    }
   },
   "content": {
     "sections": [

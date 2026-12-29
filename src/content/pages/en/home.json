@@ -9,8 +9,8 @@
     "follow": true,
     "openGraph": {
       "image": {
-        "src": "/assets/og/home.webp",
-        "alt": "Tronoša natural spring water",
+        "src": "/images/tronosa-from-sky.webp?tr=w-1200,h-630,c-maintain_ratio",
+        "alt": "Devet Jugovića spring near Loznica, Serbia",
         "width": 1200,
         "height": 630
       }

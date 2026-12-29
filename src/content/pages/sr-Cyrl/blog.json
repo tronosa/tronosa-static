@@ -7,7 +7,15 @@
     "description": "Читајте приче о води, природи, културном наслеђу, људима и новостима из Троноше.",
     "canonical": null,
     "index": true,
-    "follow": true
+    "follow": true,
+    "openGraph": {
+      "image": {
+        "src": "/images/tronosa-from-sky.webp?tr=w-1200,h-630,c-maintain_ratio",
+        "alt": "Извор Девет Југовића у околини Лознице",
+        "width": 1200,
+        "height": 630
+      }
+    }
   },
   "content": {
     "sections": [

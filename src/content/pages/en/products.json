@@ -6,7 +6,15 @@
     "title": "Tronoša Products – Still, Sparkling and Sports Water",
     "description": "Find Tronoša for your rhythm: still and sparkling water, sports water and other available packaging formats.",
     "index": true,
-    "follow": true
+    "follow": true,
+    "openGraph": {
+      "image": {
+        "src": "/images/tronosa-from-sky.webp?tr=w-1200,h-630,c-maintain_ratio",
+        "alt": "Devet Jugovića spring near Loznica, Serbia",
+        "width": 1200,
+        "height": 630
+      }
+    }
   },
   "content": {
     "sections": [
