@@ -1,5 +1,3 @@
-"use client";
-
 import {
   Accordion,
   AccordionItem,
@@ -8,6 +6,8 @@ import {
   AccordionContent,
   AccordionIndicator,
 } from "@/components/ui/Accordion";
+
+import { RichTextInline } from "@/components/ui/RichText";
 
 import {
   faqAccordionVariants,
@@ -46,7 +46,13 @@ export function FaqAccordion({ items }: FaqAccordionProps) {
           </AccordionHeader>
 
           <AccordionContent>
-            <p className={faqAnswerVariants()}>{item.answer}</p>
+            <p className={faqAnswerVariants()}>
+              {typeof item.answer === "string" ? (
+                item.answer
+              ) : (
+                <RichTextInline content={item.answer} />
+              )}
+            </p>
           </AccordionContent>
         </AccordionItem>
       ))}

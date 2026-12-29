@@ -10,6 +10,7 @@ import { routing } from "@/i18n/routing";
 
 import { getFooterNavigation } from "./footer.server";
 import { FooterNavigation } from "./FooterNavigation";
+import { FooterSocialLinks } from "./FooterSocialLinks";
 
 import {
   footerVariants,
@@ -96,6 +97,8 @@ export async function Footer() {
                 {t("description")}
               </Typography>
             </div>
+
+            <FooterSocialLinks label={t("socialNavigationLabel")} />
           </div>
 
           <FooterNavigation

@@ -127,8 +127,20 @@
                   "text": "Quality Policy"
                 }
               ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Learn more about our quality and safety policy."
+                }
+              ]
             }
-          ]
+          ],
+          "document": {
+            "label": "Download document",
+            "href": "/documents/politika-kvaliteta-i-bezbednosti-proizvoda-2026.docx"
+          }
         }
       }
     ]

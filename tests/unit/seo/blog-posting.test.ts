@@ -12,7 +12,7 @@ import { SITE_URL } from "./seo.fixtures";
 
 const IMAGEKIT_ENV_KEY = "NEXT_PUBLIC_IMAGEKIT_URL_ENDPOINT";
 
-const STAGING_ENDPOINT = "https://ik.imagekit.io/tronosastaging";
+const STAGING_ENDPOINT = "https://ik.imagekit.io/tronosa";
 
 const ARTICLE_IMAGE = {
   src: "/images/article-preview.webp",

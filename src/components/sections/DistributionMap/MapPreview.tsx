@@ -15,7 +15,7 @@ export function MapPreview({ messages, onActivate }: MapPreviewProps) {
     <div className="distribution-map__map-area">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 overflow-hidden bg-brand-mineral-deep"
+        className="pointer-events-none absolute inset-0 overflow-hidden bg-brand-forest"
       >
         {Array.from({ length: 6 }, (_, index) => {
           const size = 160 + index * 110;
@@ -23,7 +23,7 @@ export function MapPreview({ messages, onActivate }: MapPreviewProps) {
           return (
             <div
               key={size}
-              className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/10"
+              className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full border border-brand-ivory/10"
               style={{
                 width: size,
                 height: size,
@@ -41,7 +41,7 @@ export function MapPreview({ messages, onActivate }: MapPreviewProps) {
         >
           <div
             aria-hidden="true"
-            className="flex size-16 items-center justify-center rounded-full bg-brand-mineral-deep text-white"
+            className="flex size-16 items-center justify-center rounded-full bg-brand-forest text-brand-ivory"
           >
             <svg
               width="30"
@@ -60,7 +60,7 @@ export function MapPreview({ messages, onActivate }: MapPreviewProps) {
 
           <h3
             id={headingId}
-            className="text-xl font-semibold text-brand-mineral-deep"
+            className="text-xl font-semibold text-brand-forest"
           >
             {messages.title}
           </h3>
@@ -76,7 +76,7 @@ export function MapPreview({ messages, onActivate }: MapPreviewProps) {
             type="button"
             aria-describedby={descriptionId}
             onClick={onActivate}
-            className="inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-3 rounded-full bg-brand-mineral-deep px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-brand-forest focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-mineral-deep motion-reduce:transition-none"
+            className="inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-3 rounded-full bg-brand-forest px-5 py-3 text-sm font-semibold text-brand-ivory transition-colors hover:bg-brand-forest-deep focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-forest motion-reduce:transition-none"
           >
             {messages.button}
 

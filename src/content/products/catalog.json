@@ -108,6 +108,24 @@
     "sortOrder": 50
   },
   {
+    "id": "still-8800ml",
+    "category": "large-format",
+    "waterType": "still",
+    "volumeMl": 8800,
+    "status": "published",
+    "image": {
+      "src": "/products/still-water-8800ml.webp",
+      "width": 600,
+      "height": 1200
+    },
+    "appearance": {
+      "backgroundColor": "#E5EEE7",
+      "accentColor": "#244D39"
+    },
+    "featured": false,
+    "sortOrder": 55
+  },
+  {
     "id": "still-18900ml",
     "category": "large-format",
     "waterType": "still",
@@ -196,6 +214,24 @@
     },
     "featured": false,
     "sortOrder": 90
+  },
+  {
+    "id": "sport-500ml",
+    "category": "sport",
+    "waterType": "still",
+    "volumeMl": 500,
+    "status": "published",
+    "image": {
+      "src": "/products/tronosa-sport-500ml.webp",
+      "width": 600,
+      "height": 1200
+    },
+    "appearance": {
+      "backgroundColor": "#DDEBE7",
+      "accentColor": "#245A50"
+    },
+    "featured": false,
+    "sortOrder": 95
   },
   {
     "id": "sport-880ml",

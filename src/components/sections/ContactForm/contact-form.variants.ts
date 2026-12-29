@@ -35,7 +35,7 @@ export const contactFormHeaderVariants = cva(
         editorial: [
           "overflow-hidden",
           "rounded-2xl md:rounded-3xl",
-          "bg-primary text-primary-foreground",
+          "bg-brand-forest-deep text-brand-ivory",
           "p-6 sm:p-8 lg:p-10 xl:p-12",
           "lg:col-span-5",
         ],
@@ -112,8 +112,8 @@ export const contactFormBodyVariants = cva("min-w-0", {
 export const contactFormPanelVariants = cva([
   "flex min-w-0 flex-col gap-6",
   "rounded-2xl md:rounded-3xl",
-  "border border-current/15",
-  "bg-background",
+  "border border-brand-ivory/20",
+  "bg-brand-forest-deep text-brand-ivory",
   "p-5 sm:p-8 lg:p-10",
 ]);
 
@@ -124,7 +124,9 @@ export const contactFormFieldGridVariants = cva([
 
 export const contactFormFieldVariants = cva(["flex min-w-0 flex-col gap-2"]);
 
-export const contactFormLabelVariants = cva(["text-sm font-medium"]);
+export const contactFormLabelVariants = cva([
+  "text-sm font-medium text-brand-ivory",
+]);
 
 export const contactFormControlVariants = cva(
   [
@@ -142,7 +144,7 @@ export const contactFormControlVariants = cva(
   {
     variants: {
       invalid: {
-        true: "border-red-600",
+        true: "border-red-300",
         false: "border-foreground/60",
       },
     },
@@ -155,7 +157,7 @@ export const contactFormControlVariants = cva(
 
 export const contactFormTextareaVariants = cva(["min-h-40 resize-y"]);
 
-export const contactFormErrorVariants = cva(["text-sm text-red-700"]);
+export const contactFormErrorVariants = cva(["text-sm text-red-200"]);
 
 export const contactFormHintVariants = cva([
   "text-xs leading-relaxed opacity-80",
@@ -168,8 +170,8 @@ export const contactFormStatusVariants = cva(
       status: {
         idle: "",
         submitting: "",
-        success: "text-green-700",
-        error: "text-red-700",
+        success: "text-green-200",
+        error: "text-red-200",
       },
     },
 

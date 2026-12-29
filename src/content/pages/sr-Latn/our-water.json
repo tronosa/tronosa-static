@@ -127,8 +127,20 @@
                   "text": "Politika kvaliteta"
                 }
               ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Upoznajte se sa našom politikom kvaliteta i bezbednosti."
+                }
+              ]
             }
-          ]
+          ],
+          "document": {
+            "label": "Preuzmite dokument",
+            "href": "/documents/politika-kvaliteta-i-bezbednosti-proizvoda-2026.docx"
+          }
         }
       }
     ]

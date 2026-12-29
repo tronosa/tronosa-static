@@ -3,11 +3,11 @@
     "id": "still-250ml",
     "slug": "negazirana-voda-250ml",
     "title": "Negazirana voda",
-    "description": "Jednostavna, pitka i prepoznatljiva po osećaju svežine. Za sto, torbu, put i sve one trenutke između.",
+    "description": "Jednostavna, pitka i prepoznatljiva po osećaju svežine. Elegantna na svakom stolu.",
     "imageAlt": "Tronoša negazirana voda u pakovanju od 0,25 litara",
     "seo": {
       "title": "Negazirana voda | Tronoša",
-      "description": "Jednostavna, pitka i prepoznatljiva po osećaju svežine. Za sto, torbu, put i sve one trenutke između."
+      "description": "Jednostavna, pitka i prepoznatljiva po osećaju svežine. Elegantna na svakom stolu."
     }
   },
   {
@@ -25,11 +25,11 @@
     "id": "still-750ml",
     "slug": "negazirana-voda-750ml",
     "title": "Negazirana voda",
-    "description": "Jednostavna, pitka i prepoznatljiva po osećaju svežine. Za sto, torbu, put i sve one trenutke između.",
+    "description": "Jednostavna, pitka i prepoznatljiva po osećaju svežine. Elegantna na svakom stolu.",
     "imageAlt": "Tronoša negazirana voda u pakovanju od 0,75 litara",
     "seo": {
       "title": "Negazirana voda | Tronoša",
-      "description": "Jednostavna, pitka i prepoznatljiva po osećaju svežine. Za sto, torbu, put i sve one trenutke između."
+      "description": "Jednostavna, pitka i prepoznatljiva po osećaju svežine. Elegantna na svakom stolu."
     },
     "highlights": [
       {
@@ -53,33 +53,47 @@
     "id": "still-880ml",
     "slug": "negazirana-voda-880ml",
     "title": "Negazirana voda",
-    "description": "Jednostavna, pitka i prepoznatljiva po osećaju svežine. Za sto, torbu, put i sve one trenutke između.",
+    "description": "Jednostavna, pitka i prepoznatljiva po osećaju svežine. Kada znaš da ti je potrebna intenzivna hidratacija.",
     "imageAlt": "Tronoša negazirana voda u pakovanju od 0,88 litara",
     "seo": {
       "title": "Negazirana voda | Tronoša",
-      "description": "Jednostavna, pitka i prepoznatljiva po osećaju svežine. Za sto, torbu, put i sve one trenutke između."
+      "description": "Jednostavna, pitka i prepoznatljiva po osećaju svežine. Kada znaš da ti je potrebna intenzivna hidratacija."
     }
   },
   {
     "id": "still-1500ml",
     "slug": "negazirana-voda-1500ml",
     "title": "Negazirana voda",
-    "description": "Jednostavna, pitka i prepoznatljiva po osećaju svežine. Za sto, torbu, put i sve one trenutke između.",
+    "description": "Jednostavna, pitka i prepoznatljiva po osećaju svežine. Zdrava hidratacija tokom celog dana.",
     "imageAlt": "Tronoša negazirana voda u pakovanju od 1,5 litara",
     "seo": {
       "title": "Negazirana voda | Tronoša",
-      "description": "Jednostavna, pitka i prepoznatljiva po osećaju svežine. Za sto, torbu, put i sve one trenutke između."
+      "description": "Jednostavna, pitka i prepoznatljiva po osećaju svežine. Zdrava hidratacija tokom celog dana."
     }
   },
   {
     "id": "still-6000ml",
     "slug": "negazirana-voda-6000ml",
     "title": "Negazirana voda",
-    "description": "Jednostavna, pitka i prepoznatljiva po osećaju svežine. Za sto, torbu, put i sve one trenutke između.",
+    "description": "Jednostavna, pitka i prepoznatljiva po osećaju svežine. Voda za celu porodicu i bitna okupljanja.",
     "imageAlt": "Tronoša negazirana voda u pakovanju od 6 litara",
     "seo": {
       "title": "Negazirana voda | Tronoša",
-      "description": "Jednostavna, pitka i prepoznatljiva po osećaju svežine. Za sto, torbu, put i sve one trenutke između."
+      "description": "Jednostavna, pitka i prepoznatljiva po osećaju svežine. Voda za celu porodicu i bitna okupljanja."
+    }
+  },
+  {
+    "id": "still-8800ml",
+    "slug": "negazirana-voda-8800ml",
+    "title": "Negazirana voda",
+    "description": "Kada jedna flašica nije dovoljna. Veće pakovanje za prostore u kojima se voda deli i koristi tokom celog dana.",
+    "imageAlt": "Tronoša negazirana voda u pakovanju od 8,8 litara",
+    "declaration": "Prirodna izvorska negazirana voda, 8,8 L.",
+    "storageInstructions": "Čuvati prema uputstvu na ambalaži.",
+    "availability": "Za informacije o dostupnosti kontaktirajte naš tim.",
+    "seo": {
+      "title": "Negazirana voda | Tronoša",
+      "description": "Kada jedna flašica nije dovoljna. Veće pakovanje za prostore u kojima se voda deli i koristi tokom celog dana."
     }
   },
   {
@@ -97,33 +111,33 @@
     "id": "sparkling-250ml",
     "slug": "gazirana-voda-250ml",
     "title": "Gazirana voda",
-    "description": "Malo više živosti u čaši. Tronoša sa mehurićima, za uživanje uz obrok ili kad vam prija drugačiji gutljaj.",
+    "description": "Malo više živosti u čaši. Elegantna na svakom stolu.",
     "imageAlt": "Tronoša gazirana voda u pakovanju od 0,25 litara",
     "seo": {
       "title": "Gazirana voda | Tronoša",
-      "description": "Malo više živosti u čaši. Tronoša sa mehurićima, za uživanje uz obrok ili kad vam prija drugačiji gutljaj."
+      "description": "Malo više živosti u čaši. Elegantna na svakom stolu."
     }
   },
   {
     "id": "sparkling-500ml",
     "slug": "gazirana-voda-500ml",
     "title": "Gazirana voda",
-    "description": "Malo više živosti u čaši. Tronoša sa mehurićima, za uživanje uz obrok ili kad vam prija drugačiji gutljaj.",
+    "description": "Malo više živosti u čaši. Mehurići i svežina gde god i kad god vam to prija.",
     "imageAlt": "Tronoša gazirana voda u pakovanju od 0,5 litara",
     "seo": {
       "title": "Gazirana voda | Tronoša",
-      "description": "Malo više živosti u čaši. Tronoša sa mehurićima, za uživanje uz obrok ili kad vam prija drugačiji gutljaj."
+      "description": "Malo više živosti u čaši. Mehurići i svežina gde god i kad god vam to prija."
     }
   },
   {
     "id": "sparkling-750ml",
     "slug": "gazirana-voda-750ml",
     "title": "Gazirana voda",
-    "description": "Malo više živosti u čaši. Tronoša sa mehurićima, za uživanje uz obrok ili kad vam prija drugačiji gutljaj.",
+    "description": "Malo više živosti u čaši. Elegantna na svakom stolu.",
     "imageAlt": "Tronoša gazirana voda u pakovanju od 0,75 litara",
     "seo": {
       "title": "Gazirana voda | Tronoša",
-      "description": "Malo više živosti u čaši. Tronoša sa mehurićima, za uživanje uz obrok ili kad vam prija drugačiji gutljaj."
+      "description": "Malo više živosti u čaši. Elegantna na svakom stolu."
     },
     "highlights": [
       {
@@ -152,6 +166,20 @@
     "seo": {
       "title": "Moja boca | Tronoša",
       "description": "Veliki dani počinju malim koracima. I malim gutljajima. Tronoša u pakovanju namenjenom malim svakodnevnim avanturama."
+    }
+  },
+  {
+    "id": "sport-500ml",
+    "slug": "sport-500ml",
+    "title": "Tronoša Sport",
+    "description": "Za dane koji se ne odvijaju u mestu. Ponesite Tronošu na trening, u šetnju ili na put i zaista okrepite i duh i telo!",
+    "imageAlt": "Tronoša Sport voda u pakovanju od 0,5 litara",
+    "declaration": "Prirodna izvorska negazirana voda, 0,5 L.",
+    "storageInstructions": "Čuvati prema uputstvu na ambalaži.",
+    "availability": "Za informacije o dostupnosti kontaktirajte naš tim.",
+    "seo": {
+      "title": "Tronoša Sport | Tronoša",
+      "description": "Za dane koji se ne odvijaju u mestu. Ponesite Tronošu na trening, u šetnju ili na put i zaista okrepite i duh i telo!"
     }
   },
   {

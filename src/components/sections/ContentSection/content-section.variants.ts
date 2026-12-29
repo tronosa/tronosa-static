@@ -10,6 +10,7 @@ export const contentSectionContainerVariants = cva("mx-auto w-full", {
       wide: "max-w-5xl",
     },
   },
+
   defaultVariants: {
     width: "narrow",
   },
@@ -34,4 +35,8 @@ export const contentSectionCardBodyVariants = cva([
   "space-y-5",
   "wrap-break-word",
   "[&_h2]:text-balance",
+]);
+
+export const contentSectionDocumentVariants = cva([
+  "mt-6 flex flex-wrap items-center",
 ]);

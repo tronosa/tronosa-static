@@ -8,17 +8,12 @@
     "index": true,
     "follow": true,
     "openGraph": {
-      "title": "Tronoša – Natural Spring Water with Character",
-      "description": "Discover Tronoša natural spring water from the Devet Jugovića spring. Explore our products, origins, stories and business partnership opportunities.",
       "image": {
         "src": "/assets/og/home.webp",
         "alt": "Tronoša natural spring water",
         "width": 1200,
         "height": 630
       }
-    },
-    "twitter": {
-      "card": "summary_large_image"
     }
   },
   "content": {
@@ -30,15 +25,15 @@
           "title": "Crisp and refreshing.",
           "description": "Spring water with a clear origin and distinctive freshness. Straight from nature, with character.",
           "video": {
-            "src": "https://ik.imagekit.io/tronosastaging/videos/tronosa-hero-balanced.mp4",
+            "src": "https://ik.imagekit.io/tronosa/videos/tronosa-hero-balanced.mp4",
             "poster": "/images/h-hero-thumbnail.webp",
             "type": "video/mp4",
             "mobile": {
-              "src": "https://ik.imagekit.io/tronosastaging/videos/tronosa-hero-mobile.mp4",
+              "src": "https://ik.imagekit.io/tronosa/videos/tronosa-hero-mobile.mp4",
               "type": "video/mp4"
             },
             "tablet": {
-              "src": "https://ik.imagekit.io/tronosastaging/videos/tronosa-hero-tablet.mp4",
+              "src": "https://ik.imagekit.io/tronosa/videos/tronosa-hero-tablet.mp4",
               "type": "video/mp4"
             }
           },
@@ -212,6 +207,22 @@
                   }
                 },
                 {
+                  "id": "still-8800ml",
+                  "title": "Still Water",
+                  "description": "The refreshing taste of natural spring water, in a size that suits you.",
+                  "volume": "8.8 L",
+                  "image": {
+                    "src": "/products/still-water-8800ml.webp",
+                    "alt": "Tronoša still spring water in an 8.8 litre container",
+                    "width": 600,
+                    "height": 1200
+                  },
+                  "appearance": {
+                    "backgroundColor": "#E5EEE7",
+                    "accentColor": "#244D39"
+                  }
+                },
+                {
                   "id": "still-18900ml",
                   "title": "Still Water",
                   "description": "The refreshing taste of natural spring water, in a size that suits you.",
@@ -309,6 +320,22 @@
               "id": "sport",
               "label": "Tronoša Sport",
               "products": [
+                {
+                  "id": "sport-500ml",
+                  "title": "Tronoša Sport",
+                  "description": "Natural hydration for the adventurous.",
+                  "volume": "0.5 L",
+                  "image": {
+                    "src": "/products/tronosa-sport-500ml.webp",
+                    "alt": "Tronoša Sport water in a 500 ml bottle",
+                    "width": 600,
+                    "height": 1200
+                  },
+                  "appearance": {
+                    "backgroundColor": "#DDEBE7",
+                    "accentColor": "#245A50"
+                  }
+                },
                 {
                   "id": "sport-880ml",
                   "title": "Tronoša Sport",
@@ -529,7 +556,19 @@
           "items": [
             {
               "question": "How can I become a partner?",
-              "answer": "Contact our team for information about business collaboration."
+              "answer": [
+                {
+                  "text": "Contact "
+                },
+                {
+                  "type": "link",
+                  "text": "our team",
+                  "pageId": "contact"
+                },
+                {
+                  "text": " for information about business collaboration."
+                }
+              ]
             },
             {
               "question": "How can I learn more about the products?",

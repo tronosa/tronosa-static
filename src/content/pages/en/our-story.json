@@ -20,7 +20,7 @@
           "image": {
             "alt": "",
             "desktop": {
-              "src": "/images/placeholder.webp",
+              "src": "/images/tronosa-monastery-dron.webp",
               "width": 1920,
               "height": 1080
             }
@@ -35,7 +35,10 @@
           "title": "Devet Jugovića",
           "paragraphs": [
             "In the village of Korenita, near Loznica, lies the Devet Jugovića spring, where Tronoša comes from. Here, the actual geographical origin of the water meets the legends that have shaped the identity of the place.",
-            "The spring is adorned with a striking fountain featuring ten heads – ten streams of water – symbolising the nine Jugović brothers and their father, Jug Bogdan. According to legend, the Jugović brothers built this fountain in 1388 in glory to God before departing for the Battle of Kosovo. Over the centuries, the fountain has been expanded and embellished. Today, the Chapel of Saint Panteleimon stands beside it, allowing passers-by and visitors to find refreshment not only for the body at the spring, but also for the soul."
+            "The spring is adorned with a striking fountain featuring ten heads – ten streams of water – symbolising the nine Jugović brothers and their father, Jug Bogdan. According to legend, the Jugović brothers built this fountain in 1388 in glory to God before departing for the Battle of Kosovo."
+          ],
+          "paragraphsBelowPrimaryImage": [
+            "Over the centuries, the fountain has been expanded and embellished. Today, the Chapel of Saint Panteleimon stands beside it, allowing passers-by and visitors to find refreshment not only for the body at the spring, but also for the soul."
           ],
           "statement": "Nature here is not a backdrop for our brand. It is its starting point.",
           "primaryImage": {
@@ -55,8 +58,8 @@
             }
           },
           "appearance": {
-            "backgroundColor": "#F8F6EF",
-            "accentColor": "#173F35"
+            "backgroundColor": "#173F35",
+            "accentColor": "#F8F6EF"
           }
         }
       },
@@ -98,7 +101,7 @@
             {
               "alt": "",
               "desktop": {
-                "src": "/images/people-1.webp",
+                "src": "/images/people-1-v5.webp",
                 "width": 1920,
                 "height": 2880
               }
@@ -114,7 +117,7 @@
             {
               "alt": "",
               "desktop": {
-                "src": "/images/people-3.webp",
+                "src": "/images/people-3-v3.webp",
                 "width": 1920,
                 "height": 2880
               }

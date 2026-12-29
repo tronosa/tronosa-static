@@ -4,7 +4,7 @@
   "status": "published",
   "seo": {
     "title": "Voda za kompanije i kancelarije | Tronoša",
-    "description": "Upoznajte mogućnosti nabavke Tronoše za kancelarije, poslovne prostore i događaje, uključujući pakovanje od 15 litara.",
+    "description": "Upoznajte mogućnosti nabavke Tronoše za kancelarije, poslovne prostore i događaje. Pronađite pakovanja koja odgovaraju potrebama vašeg poslovanja.",
     "canonical": null,
     "index": true,
     "follow": true
@@ -55,7 +55,7 @@
             },
             {
               "question": "Koje informacije treba da navedem u upitu?",
-              "answer": "Lokaciju, okvirnu potrošnju, željena pakovanja, učestalost nabavke i kontakt podatke."
+              "answer": "Tip objekta, lokaciju - mesto isporuke, okvirnu količinu, željena pakovanja i kontakt podatke."
             },
             {
               "question": "Kako se dogovaraju uslovi isporuke?",

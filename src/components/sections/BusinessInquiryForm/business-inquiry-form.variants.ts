@@ -44,7 +44,8 @@ export const businessInquiryFormPanelVariants = cva([
   "flex min-w-0 flex-col",
   "gap-6 md:gap-8",
   "rounded-2xl md:rounded-3xl",
-  "border border-border",
+  "border border-brand-ivory/20",
+  "bg-brand-forest-deep text-brand-ivory",
   "p-5 sm:p-8 xl:p-10",
 ]);
 
@@ -60,6 +61,7 @@ export const businessInquiryFormFieldVariants = cva([
 
 export const businessInquiryFormLabelVariants = cva([
   "text-sm font-medium leading-relaxed",
+  "text-brand-ivory",
 ]);
 
 export const businessInquiryFormOptionalVariants = cva([
@@ -87,8 +89,8 @@ export const businessInquiryFormControlVariants = cva(
   {
     variants: {
       invalid: {
-        true: "border-red-600",
-        false: "border-current/25",
+        true: "border-red-300",
+        false: "border-current/60",
       },
     },
 
@@ -101,7 +103,7 @@ export const businessInquiryFormControlVariants = cva(
 export const businessInquiryFormTextareaVariants = cva(["min-h-36 resize-y"]);
 
 export const businessInquiryFormErrorVariants = cva([
-  "text-sm leading-relaxed text-red-700",
+  "text-sm leading-relaxed text-red-200",
 ]);
 
 export const businessInquiryFormHintVariants = cva([
@@ -120,8 +122,8 @@ export const businessInquiryFormStatusVariants = cva(
       status: {
         idle: "",
         submitting: "",
-        success: "text-green-700",
-        error: "text-red-700",
+        success: "text-green-200",
+        error: "text-red-200",
       },
     },
 

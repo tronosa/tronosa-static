@@ -312,7 +312,7 @@ export function ProductExperienceMobile({
                     active: index === currentIndex,
                   })}
                 >
-                  {product.volume}
+                  {product.title}
                 </button>
               ))}
             </div>
